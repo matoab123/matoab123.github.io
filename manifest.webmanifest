@@ -1,0 +1,16 @@
+{
+  "name": "GMAT mỗi ngày",
+  "short_name": "GMAT",
+  "description": "Luyện GMAT Focus mỗi ngày: đề đủ độ dài, chấm điểm, giải thích từng câu.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#16171d",
+  "theme_color": "#16171d",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

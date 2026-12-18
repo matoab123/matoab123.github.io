@@ -6,6 +6,14 @@
 <title>GMAT mỗi ngày</title>
 <meta name="claude:search" content="Trang luyện GMAT Focus bằng tiếng Việt: mỗi ngày một đề mới gồm 10 câu Toán, 10 câu Verbal và 10 câu Data Insights. Làm bài ngay trên trang với đồng hồ đếm ngược từng phần, nộp bài để chấm, quy đổi ra điểm ước tính 60–90 mỗi phần và tổng 205–805 kèm phần trăm thí sinh, xem giải thích từng câu, kho đề cũ và biểu đồ tiến bộ. Giao diện tối kiểu trang xem phim, có hàng đề như danh sách tập phim.">
 <script type="application/json" id="claude-artifacts-manifest">{"permissions":[]}</script>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16171d">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GMAT">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -217,6 +225,7 @@ mark.bf .bfn{display:inline-grid;place-items:center;width:1.5em;height:1.5em;mar
   <div class="c-screen"><small id="c-expr"></small><div id="c-disp">0</div><i id="c-m" hidden>M</i></div>
   <div class="c-keys" id="c-keys"></div>
 </div>
+<div class="modal" id="pmodal" hidden><div class="panel"><p><b>Bạn tên là gì?</b><br><span class="mute">Tên chỉ để lưu lịch sử làm bài riêng của bạn trên thiết bị này. Không cần mật khẩu.</span></p><input id="p-in" maxlength="30" autocomplete="nickname" placeholder="Nhập tên của bạn" style="width:100%;box-sizing:border-box;padding:12px 14px;margin:6px 0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit"><div class="row"><button class="pri" id="p-ok">Bắt đầu</button><button id="p-cancel" hidden>Hủy</button></div></div></div>
 <div class="modal" id="modal" hidden><div class="panel"><p id="m-text"></p><div class="row"><button class="pri" id="m-yes">Nộp bài</button><button id="m-no">Làm tiếp</button></div></div></div>
 
 <script>
@@ -259,7 +268,26 @@ async function loadTest(id){if(TESTS[id])return TESTS[id];const e=INDEX.find(x=>
 function pickToday(){const t=today();const ok=INDEX.filter(x=>x.id.slice(0,10)<=t);return (ok.length?ok:INDEX).slice(-1)[0]}
 
 let uid=null,userNS=null,isOwner=false;
-const lsKey=()=>'gm-results'+(uid?'-'+uid:'');
+let PROF=ls.get('gm-prof',null);
+const lsKey=()=>'gm-results'+(uid?'-'+uid:PROF?'-p-'+PROF.id:'');
+const slug=n=>n.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,30)||'user';
+function askName(canCancel){return new Promise(res=>{
+  const m=$('pmodal'),inp=$('p-in');inp.value=canCancel&&PROF?PROF.name:'';$('p-cancel').hidden=!canCancel;m.hidden=false;setTimeout(()=>inp.focus(),50);
+  const done=v=>{m.hidden=true;$('p-ok').onclick=$('p-cancel').onclick=inp.onkeydown=null;res(v)};
+  const ok=()=>{const n=inp.value.trim();if(!n){inp.focus();return}done({name:n,id:slug(n)})};
+  $('p-ok').onclick=ok;$('p-cancel').onclick=()=>done(null);inp.onkeydown=e=>{if(e.key==='Enter')ok()};
+})}
+async function applyProfile(){
+  const k=lsKey(),profs=ls.get('gm-profs',[]);
+  if(localStorage.getItem(k)===null&&!profs.length){const legacy=ls.get('gm-results',{});if(Object.keys(legacy).length)ls.set(k,legacy)}
+  if(!profs.includes(PROF.id)){profs.push(PROF.id);ls.set('gm-profs',profs)}
+  ls.set('gm-prof',PROF);RESULTS=ls.get(k,{});
+  const w=$('who');w.hidden=false;w.textContent='Đang học: '+PROF.name+' · đổi tên';w.style.cursor='pointer';w.title='Đổi người học';
+  w.onclick=async()=>{if(!$('exam').hidden)return;const p=await askName(true);if(p){PROF=p;await applyProfile()}};
+  $('savenote').textContent='Kết quả của "'+PROF.name+'" được lưu trên thiết bị này. Đổi điện thoại hoặc xóa dữ liệu trình duyệt thì sẽ mất.';
+  for(const x of INDEX)if(['Q','V','DI'].some(q=>RESULTS[x.id+'_'+q])&&!TESTS[x.id])await loadTest(x.id).catch(()=>{});
+  renderHome();
+}
 async function pushResults(){if(!db||!uid)return false;try{await db.doc('ket-qua/'+uid).set({results:RESULTS,capNhat:new Date().toISOString()});return true}catch{return false}}
 async function saveResult(r){
   const key=r.test+'_'+r.sec;RESULTS[key]=r;ls.set(lsKey(),RESULTS);
@@ -269,7 +297,7 @@ async function connectDb(){
   try{[db,userNS]=await Promise.all([window.claude?.use?.('db'),window.claude?.use?.('user')])}catch{}
   if(userNS){try{uid=await userNS.id()}catch{}try{isOwner=!!(await userNS.isOwner())}catch{}
     try{const me=await userNS.me();if(me&&me.name){$('who').hidden=false;$('who').textContent='Đang học: '+me.name}}catch{}}
-  if(!db||!uid){$('savenote').textContent='Kết quả đang lưu trên trình duyệt này.';return}
+  if(!db||!uid){if(!PROF){PROF=await askName(false)}await applyProfile();return}
   try{
     const snap=await db.doc('ket-qua/'+uid).get();
     const remote=snap.exists?((snap.data()||{}).results||{}):{};
@@ -540,6 +568,16 @@ function drawIcon(){const c=document.createElement('canvas');c.width=c.height=25
   const st=await d.install.state();const b=$('install');
   const offer=s=>{if(s==='available'){b.hidden=false;b.textContent='Cài làm app';b.onclick=()=>d.install.request().then(offer,()=>{})}else if(s==='installed'&&d.install.open){b.hidden=false;b.textContent='Mở app';b.onclick=()=>d.install.open().catch(()=>{})}else if(s!=='cancelled')b.hidden=true};
   offer(st)}catch{}})();
+
+/* ---------- PWA: service worker + nút cài app (khi chạy ngoài Claude) ---------- */
+if(!window.claude){
+  if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});
+  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  const b=$('install');let ev=null;
+  addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;if(!standalone){b.hidden=false;b.textContent='Cài làm app';b.onclick=async()=>{ev.prompt();await ev.userChoice.catch(()=>{});ev=null;b.hidden=true}}});
+  addEventListener('appinstalled',()=>{b.hidden=true});
+  if(!standalone&&/iphone|ipad|ipod/i.test(navigator.userAgent)){b.hidden=false;b.textContent='Cài làm app';b.onclick=()=>alert('Trên iPhone: bấm nút Chia sẻ (hình vuông có mũi tên) ở Safari, chọn "Thêm vào MH chính".')}
+}
 
 /* ---------- boot ---------- */
 (async()=>{
