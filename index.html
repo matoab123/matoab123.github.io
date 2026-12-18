@@ -188,6 +188,7 @@ mark.bf .bfn{display:inline-grid;place-items:center;width:1.5em;height:1.5em;mar
       <ol class="weak" id="weak"><li class="mute">Chưa có dữ liệu. Làm xong một phần để thấy.</li></ol>
     </div>
     <p class="mute" id="savenote" style="margin-top:12px;font-size:14px"></p>
+    <div class="row" id="io" hidden><button id="io-imp">Nhập kết quả từ file</button><button id="io-exp">Xuất kết quả ra file</button><input type="file" id="io-file" accept=".json,application/json" hidden></div>
     <div class="panel" id="learners" hidden style="margin-top:14px"><h3>Người học khác (chỉ bạn thấy)</h3><div class="scroll"><table><thead><tr><th>Người học</th><th>Số phần đã làm</th><th>Tỉ lệ đúng</th><th>Lần làm gần nhất</th></tr></thead><tbody id="l-body"></tbody></table></div></div>
   </div></section>
   <section class="band" id="thang-diem"><div class="wrap">
@@ -286,7 +287,17 @@ async function applyProfile(){
   ls.set('gm-prof',PROF);RESULTS=ls.get(k,{});
   const w=$('who');w.hidden=false;w.textContent='Đang học: '+PROF.name+' · đổi tên';w.style.cursor='pointer';w.title='Đổi người học';
   w.onclick=async()=>{if(!$('exam').hidden)return;const p=await askName(true);if(p){PROF=p;await applyProfile()}};
-  $('savenote').textContent='Kết quả của "'+PROF.name+'" được lưu trên thiết bị này. Đổi điện thoại hoặc xóa dữ liệu trình duyệt thì sẽ mất.';
+  $('savenote').textContent='Kết quả của "'+PROF.name+'" được lưu trên thiết bị này. Đổi điện thoại hoặc xóa dữ liệu trình duyệt thì sẽ mất. Dùng nút bên dưới để chuyển kết quả giữa các thiết bị.';
+  $('io').hidden=false;
+  $('io-imp').onclick=()=>$('io-file').click();
+  $('io-exp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({results:RESULTS},null,1)],{type:'application/json'}));a.download='ket-qua-gmat-'+PROF.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+  $('io-file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
+    try{let j=JSON.parse(await f.text());if(j&&j.data&&j.data.results)j=j.data;const src=j.results||j;let n=0;
+      for(const [k,v] of Object.entries(src))if(/^\d{4}-\d{2}-\d{2}\w*_(Q|V|DI)$/.test(k)&&v&&typeof v==='object'&&(!RESULTS[k]||(v.at||'')>(RESULTS[k].at||''))){RESULTS[k]=v;n++}
+      ls.set(lsKey(),RESULTS);
+      for(const x of INDEX)if(['Q','V','DI'].some(q=>RESULTS[x.id+'_'+q])&&!TESTS[x.id])await loadTest(x.id).catch(()=>{});
+      renderHome();$('savenote').textContent=n?'Đã nhập '+n+' kết quả cho "'+PROF.name+'".':'File không có kết quả mới nào để nhập.'}
+    catch{$('savenote').textContent='Không đọc được file này. Hãy chọn file kết quả do app xuất ra.'}};
   for(const x of INDEX)if(['Q','V','DI'].some(q=>RESULTS[x.id+'_'+q])&&!TESTS[x.id])await loadTest(x.id).catch(()=>{});
   renderHome();
 }
