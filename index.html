@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GMAT mỗi ngày</title>
+<title>GMAT</title>
 <meta name="claude:search" content="Trang luyện GMAT Focus bằng tiếng Việt: mỗi ngày một đề mới gồm 10 câu Toán, 10 câu Verbal và 10 câu Data Insights. Làm bài ngay trên trang với đồng hồ đếm ngược từng phần, nộp bài để chấm, quy đổi ra điểm ước tính 60–90 mỗi phần và tổng 205–805 kèm phần trăm thí sinh, xem giải thích từng câu, kho đề cũ và biểu đồ tiến bộ. Giao diện tối kiểu trang xem phim, có hàng đề như danh sách tập phim.">
 <script type="application/json" id="claude-artifacts-manifest">{"permissions":[]}</script>
 <link rel="manifest" href="manifest.webmanifest">
@@ -151,7 +151,7 @@ mark.bf .bfn{display:inline-grid;place-items:center;width:1.5em;height:1.5em;mar
 </head>
 <body>
 <nav><div class="wrap band" style="padding-block:8px">
-  <div class="logo"><i>G</i>GMAT mỗi ngày</div>
+  <div class="logo"><i>G</i>GMAT</div>
   <a href="#hom-nay" id="n-home">Đề hôm nay</a>
   <a href="#kho-de" id="n-kho">Kho đề</a>
   <a href="#tien-bo" id="n-tb">Tiến bộ</a>
@@ -193,12 +193,12 @@ mark.bf .bfn{display:inline-grid;place-items:center;width:1.5em;height:1.5em;mar
   </div></section>
   <section class="band" id="thang-diem"><div class="wrap">
     <h2>Thang điểm GMAT Focus</h2>
-    <p class="lead" style="margin-top:0">Mỗi phần chấm từ 60 đến 90, tổng từ 205 đến 805. Thanh dưới đây là phần trăm thí sinh có điểm thấp hơn mỗi mức tổng, theo bảng chính thức của GMAC. Mục tiêu của bạn được tô cam.</p>
+    <p class="lead" style="margin-top:0">Mỗi phần chấm từ 60 đến 90, tổng từ 205 đến 805. Thanh dưới đây là phần trăm thí sinh có điểm thấp hơn mỗi mức tổng, theo bảng chính thức của GMAC. Mục tiêu của bạn là <b>755 trở lên</b>, được tô đậm màu xanh. Muốn đạt mức đó, mỗi phần cần khoảng 87–88 điểm.</p>
     <div class="panel"><div class="bars" id="scale"></div></div>
     <div class="prog" style="margin-top:14px">
       <div class="panel"><h3>Trang này tính điểm thế nào</h3><p>Câu khó được tính 1,5 điểm, câu trung bình 1 điểm. Tỉ lệ điểm đạt được đổi ra vị trí của bạn so với thí sinh khác, rồi tra bảng phần trăm chính thức để ra điểm 60–90 của từng phần. Làm đúng hết một phần được 90, làm sai hết được 60.</p></div>
       <div class="panel"><h3>Điểm tổng</h3><p>Ba phần có trọng số bằng nhau. Tổng = 205 + (Toán + Verbal + DI − 180) × 20/3, làm tròn đến số tận cùng là 5, rồi tra phần trăm theo bảng tổng của GMAC.</p></div>
-      <div class="panel"><h3>Độ chính xác</h3><p>Đây là điểm <b>ước tính</b>. Đề đủ độ dài (Toán 21, Verbal 23, Data Insights 20 câu) cho sai số nhỏ hơn đề 10 câu, nhưng vẫn khoảng ±3 điểm mỗi phần và ±40 điểm tổng. Bài thi thật thích ứng theo độ khó, nên hãy xem xu hướng qua nhiều đề hơn là một con số.</p></div>
+      <div class="panel"><h3>Độ chính xác</h3><p>Đây là điểm <b>ước tính</b>. Từ đề ngày 19/12, mỗi đề đủ độ dài chuẩn (Toán 21, Verbal 23, Data Insights 20 câu) và nghiêng về câu khó để bám mục tiêu 755+. Sai số vẫn khoảng ±3 điểm mỗi phần và ±40 điểm tổng, nên một đề đạt 755 chưa chắc chắn. Hãy xem trung bình 3 đề gần nhất: đạt 755 trở lên liên tục mới là dấu hiệu vững. Bài thi thật thích ứng theo độ khó nên con số này chỉ để luyện tập.</p></div>
     </div>
     <p class="mute" style="font-size:14px;margin-top:12px">Nguồn: bảng phần trăm Total, Quant, Verbal của GMAC tháng 8/2026 (dữ liệu 7/2021–6/2026): <a href="https://go.gmac.com/hubfs/07.Assessments/GMAT%20Exam/GMAT_Total_Concordance_Aug2026.pdf">Total</a>, <a href="https://go.gmac.com/hubfs/07.Assessments/GMAT%20Exam/GMAT_Quant_Concordance_Aug2026.pdf">Quant</a>, <a href="https://go.gmac.com/hubfs/07.Assessments/GMAT%20Exam/GMAT_Verbal_Concordance_Aug2026.pdf">Verbal</a>. Data Insights: bảng GMAC 2020–2025 do <a href="https://magoosh.com/gmat/gmat-focus-score-chart-percentiles/">Magoosh</a> tổng hợp, vì GMAC chưa công bố bảng mới cho phần này.</p>
   </div></section>
@@ -414,7 +414,7 @@ function renderHome(){
     const c=done.reduce((a,r)=>a+r.correct,0),n=done.reduce((a,r)=>a+r.total,0);const hue=(x.so*47)%360;
     return `<button class="poster" data-go="${esc(x.id)}" style="--c1:hsl(${hue} 70% 48%);--c2:hsl(${(hue+40)%360} 60% 24%)"><div class="art"><small>${esc(x.ngay)}</small><span>Đề ${esc(x.so)}</span></div><div class="meta"><b>${testTotal(x.id)?'Ước tính '+testTotal(x.id).t:n?c+'/'+n+' câu đúng':'Chưa làm'}</b>${done.length}/3 phần đã làm</div></button>`}).join('');
   renderProg();
-  $('scale').innerHTML=[455,505,555,605,655,705,755].map(t=>{const p=TOT[(t-205)/10],g=t===605;return `<div class="bar" style="grid-template-columns:4em minmax(0,1fr) 7.5em"><b style="color:${g?'var(--acc)':'var(--ink)'}">${t}</b><div style="height:18px"><i style="width:${p}%;background:${g?'var(--acc)':'var(--sky)'}"></i></div><span>${g?'<b style="color:var(--acc)">mục tiêu · </b>':''}${fp(p)}%</span></div>`}).join('');
+  $('scale').innerHTML=[505,555,605,655,705,755,805].map(t=>{const p=TOT[(t-205)/10],g=t===755;return `<div class="bar" style="grid-template-columns:4em minmax(0,1fr) 7.5em"><b style="color:${g?'var(--acc)':'var(--ink)'}">${t}</b><div style="height:18px"><i style="width:${p}%;background:${g?'var(--acc)':'var(--sky)'}"></i></div><span>${g?'<b style="color:var(--acc)">mục tiêu 755+ · </b>':''}${fp(p)}%</span></div>`}).join('');
 }
 function renderProg(){
   const all=Object.values(RESULTS);
