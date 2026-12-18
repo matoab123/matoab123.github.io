@@ -1,0 +1,703 @@
+{
+"id": "2026-12-16",
+"so": 1,
+"ngay": "16/12/2026",
+"sections": [
+{
+"key": "Q",
+"ten": "Toán",
+"ten_en": "Quantitative",
+"phut": 21,
+"ghichu": "Không dùng máy tính. Đọc kỹ chữ in đậm.",
+"items": [
+{
+"id": "Q1",
+"type": "mc",
+"chude": "Trung bình cộng",
+"stem": "Trung bình cộng của 5 số là 18. Khi bỏ đi một số, trung bình cộng của 4 số còn lại là 16. Số bị bỏ đi là bao nhiêu?",
+"choices": [
+"2",
+"18",
+"22",
+"26",
+"34"
+],
+"answer": "D",
+"explain": "Tổng 5 số = 5 × 18 = 90. Tổng 4 số còn lại = 4 × 16 = 64. Số bị bỏ = 90 − 64 = 26.",
+"kho": 2
+},
+{
+"id": "Q2",
+"type": "mc",
+"chude": "Giá trị tuyệt đối",
+"stem": "Nếu x là **số nguyên** và |x − 3| < 5, thì có bao nhiêu giá trị của x?",
+"choices": [
+"8",
+"9",
+"10",
+"11",
+"12"
+],
+"answer": "B",
+"explain": "|x − 3| < 5 ⇔ −5 < x − 3 < 5 ⇔ −2 < x < 8. Dấu “<” là **nhỏ hơn hẳn**, nên không lấy −2 và 8. Các số nguyên: −1, 0, 1, …, 7 → 9 giá trị. Bẫy: lấy cả hai đầu mút thành 11.",
+"kho": 2
+},
+{
+"id": "Q3",
+"type": "mc",
+"chude": "Lũy thừa",
+"stem": "Nếu 2^x · 4^(x+1) = 16^5 thì x bằng bao nhiêu?",
+"choices": [
+"5",
+"6",
+"8",
+"9",
+"10"
+],
+"answer": "B",
+"explain": "Đưa về cơ số 2: 4^(x+1) = 2^(2x+2), 16^5 = 2^20. Vậy 2^(x + 2x + 2) = 2^20 → 3x + 2 = 20 → x = 6. Bẫy: viết nhầm 4^(x+1) = 2^(x+2) sẽ ra x = 9.",
+"kho": 2
+},
+{
+"id": "Q4",
+"type": "mc",
+"chude": "Bội số, loại trừ",
+"stem": "Có bao nhiêu số nguyên dương **nhỏ hơn 100** chia hết cho 6 nhưng **không** chia hết cho 9?",
+"choices": [
+"5",
+"10",
+"11",
+"12",
+"16"
+],
+"answer": "C",
+"explain": "Bội của 6 nhỏ hơn 100: 6, 12, …, 96 → 16 số. Số chia hết cho cả 6 và 9 là bội của 18: 18, 36, 54, 72, 90 → 5 số. Còn lại 16 − 5 = 11. Bẫy: quên trừ (16) hoặc chỉ đếm phần bị trừ (5).",
+"kho": 2
+},
+{
+"id": "Q5",
+"type": "mc",
+"chude": "Năng suất (vòi nước)",
+"stem": "Vòi A làm đầy một bể rỗng trong 4 giờ, vòi B trong 6 giờ. Lỗ thoát C làm cạn một bể đầy trong 12 giờ. Nếu mở cả A, B và C cùng lúc khi bể đang rỗng, sau bao lâu bể đầy?",
+"choices": [
+"2,4 giờ",
+"3 giờ",
+"3,6 giờ",
+"4 giờ",
+"5 giờ"
+],
+"answer": "B",
+"explain": "Mỗi giờ: A đổ 1/4, B đổ 1/6, C rút 1/12 bể. Tổng = 3/12 + 2/12 − 1/12 = 4/12 = 1/3 bể/giờ → 3 giờ. Bẫy: quên lỗ thoát C → 2,4 giờ.",
+"kho": 2
+},
+{
+"id": "Q6",
+"type": "mc",
+"chude": "Tập hợp hai nhóm",
+"stem": "Trong một nhóm 50 sinh viên, 32 người học tiếng Anh, 25 người học tiếng Pháp và 7 người không học ngôn ngữ nào trong hai thứ tiếng này. Có bao nhiêu người học **chỉ** tiếng Anh?",
+"choices": [
+"11",
+"14",
+"18",
+"21",
+"25"
+],
+"answer": "C",
+"explain": "Số người học ít nhất một thứ tiếng: 50 − 7 = 43. Học cả hai: 32 + 25 − 43 = 14. Chỉ tiếng Anh: 32 − 14 = 18. Bẫy: chọn 14 (là số học cả hai) vì không đọc chữ “chỉ”.",
+"kho": 3
+},
+{
+"id": "Q7",
+"type": "mc",
+"chude": "Tỉ lệ",
+"stem": "Tỉ lệ nam : nữ trong một lớp là 3 : 5. Sau khi có thêm 6 bạn nam chuyển đến (số nữ không đổi), tỉ lệ nam : nữ là 3 : 4. Lúc **ban đầu** lớp có bao nhiêu học sinh?",
+"choices": [
+"40",
+"48",
+"56",
+"64",
+"72"
+],
+"answer": "D",
+"explain": "Gọi nam = 3k, nữ = 5k. (3k + 6)/5k = 3/4 → 12k + 24 = 15k → k = 8. Ban đầu: 8k = 64. Kiểm tra: 24 + 6 = 30 nam, 40 nữ → 30 : 40 = 3 : 4. Bẫy: trả lời số học sinh sau khi thêm (70, không có trong đáp án) hoặc số nữ (40).",
+"kho": 3
+},
+{
+"id": "Q8",
+"type": "mc",
+"chude": "Số dư",
+"stem": "Số nguyên dương n chia cho 6 dư 4. Số dư khi chia n² + 3n cho 6 là bao nhiêu?",
+"choices": [
+"0",
+"1",
+"2",
+"3",
+"4"
+],
+"answer": "E",
+"explain": "Cách nhanh: thử n = 4 → 16 + 12 = 28, 28 chia 6 dư 4. Thử thêm n = 10 → 100 + 30 = 130, 130 = 126 + 4, dư 4. Tổng quát: n ≡ 4 → n² ≡ 16 ≡ 4, 3n ≡ 12 ≡ 0 (mod 6) → dư 4.",
+"kho": 3
+},
+{
+"id": "Q9",
+"type": "mc",
+"chude": "Xác suất “ít nhất”",
+"stem": "Một túi có 4 bi đỏ và 6 bi xanh. Lấy ngẫu nhiên cùng lúc 2 bi. Xác suất lấy được **ít nhất** 1 bi đỏ là bao nhiêu?",
+"choices": [
+"1/3",
+"2/5",
+"8/15",
+"3/5",
+"2/3"
+],
+"answer": "E",
+"explain": "Dùng phần bù: P(không có bi đỏ) = C(6,2)/C(10,2) = 15/45 = 1/3. Vậy P(ít nhất 1 đỏ) = 1 − 1/3 = 2/3. Bẫy: 8/15 là xác suất **đúng 1** bi đỏ.",
+"kho": 3
+},
+{
+"id": "Q10",
+"type": "mc",
+"chude": "Hoán vị có điều kiện",
+"stem": "Có bao nhiêu cách xếp 5 người A, B, C, D, E thành một hàng ngang sao cho A và B **không** đứng cạnh nhau?",
+"choices": [
+"24",
+"48",
+"60",
+"72",
+"96"
+],
+"answer": "D",
+"explain": "Tổng số cách: 5! = 120. A, B đứng cạnh: coi AB là một khối → 4! = 24 cách, nhân 2 (AB hoặc BA) = 48. Không cạnh nhau: 120 − 48 = 72. Bẫy: chọn 48 (là số cách đứng cạnh).",
+"kho": 3
+}
+]
+},
+{
+"key": "V",
+"ten": "Verbal",
+"ten_en": "Verbal",
+"phut": 20,
+"ghichu": "6 câu Lập luận (CR) + 4 câu Đọc hiểu (RC).",
+"passages": {
+"p1": [
+"(1) Trong vài năm gần đây, nhiều quốc gia đã yêu cầu doanh nghiệp công bố khung lương trong tin tuyển dụng. Những người ủng hộ cho rằng minh bạch lương sẽ thu hẹp khoảng cách thu nhập giữa nam và nữ, vì ứng viên nữ, vốn được ghi nhận là ít đàm phán lương hơn, sẽ có thông tin để đòi mức lương công bằng.",
+"(2) Tuy nhiên, bằng chứng thực nghiệm phức tạp hơn dự đoán. Một nghiên cứu tại Đan Mạch cho thấy sau khi luật minh bạch có hiệu lực, khoảng cách lương theo giới giảm khoảng 2 điểm phần trăm. Nhưng sự thu hẹp này chủ yếu đến từ việc lương của nam giới tăng chậm lại, chứ không phải lương của nữ giới tăng nhanh hơn. Nói cách khác, sự công bằng đạt được phần lớn nhờ “kéo xuống” thay vì “nâng lên”.",
+"(3) Một số nhà kinh tế giải thích hiện tượng này bằng vị thế đàm phán: khi mức lương được công khai, doanh nghiệp khó chấp nhận trả cao cho một cá nhân vì lo phải tăng lương cho cả nhóm. Do đó, doanh nghiệp trở nên cứng rắn hơn trong mọi cuộc đàm phán. Dù vậy, các tác giả nghiên cứu nhấn mạnh rằng tổng quỹ lương của doanh nghiệp không giảm, và nhân viên cho biết họ thấy việc trả lương công bằng hơn.",
+"(4) Những kết quả này không có nghĩa là minh bạch lương thất bại. Chúng gợi ý rằng chính sách này nên được đánh giá dựa trên nhiều mục tiêu (công bằng, mức độ hài lòng và thu nhập tuyệt đối) thay vì chỉ một con số về khoảng cách lương."
+]
+},
+"items": [
+{
+"id": "V1",
+"type": "mc",
+"chude": "CR · Làm yếu (nhân quả)",
+"stem": "Năm 2025, thành phố X lắp thêm đèn đường ở quận A. Cũng trong năm đó, số vụ trộm xe máy ở quận A giảm 30% so với năm 2024. Hội đồng thành phố kết luận rằng đèn đường đã làm giảm trộm cắp và đề xuất lắp thêm đèn ở mọi quận.\n\nĐiều nào sau đây, nếu đúng, làm **yếu** kết luận của hội đồng nhiều nhất?",
+"choices": [
+"Chi phí lắp đèn cho mọi quận sẽ vượt ngân sách năm 2026 của thành phố.",
+"Trước năm 2025, phần lớn các vụ trộm xe ở quận A xảy ra vào ban đêm.",
+"Một số cư dân quận A phàn nàn rằng đèn đường mới quá sáng.",
+"Năm 2025, quận A cũng được tăng gấp đôi số lượt tuần tra của cảnh sát, trong khi các quận khác giữ nguyên.",
+"Ở một số thành phố khác đã lắp thêm đèn đường, số vụ trộm xe cũng giảm."
+],
+"answer": "D",
+"explain": {
+"dang": "Làm yếu một kết luận nhân quả (A xảy ra cùng lúc B → A gây ra B).",
+"ketluan": "Đèn đường là nguyên nhân làm trộm xe giảm.",
+"lohong": "Hai việc chỉ xảy ra cùng thời điểm; có thể một nguyên nhân khác gây ra việc giảm trộm.",
+"dapan": "(D) đưa ra nguyên nhân khác (tuần tra tăng gấp đôi chỉ ở quận A) → làm yếu. (A), (C) không nói gì về nhân quả. (B) và (E) lại làm mạnh."
+},
+"kho": 2
+},
+{
+"id": "V2",
+"type": "mc",
+"chude": "CR · Giả định",
+"stem": "Công ty Minh Phát chuyển sang chế độ làm việc 4 ngày/tuần cho nhân viên văn phòng. Ban giám đốc lập luận: vì nhân viên có nhiều thời gian nghỉ hơn, họ sẽ ít nghỉ việc hơn, nhờ đó công ty giảm được chi phí tuyển dụng.\n\nLập luận của ban giám đốc dựa trên giả định nào sau đây?",
+"choices": [
+"Năng suất của nhân viên không giảm khi chuyển sang làm 4 ngày/tuần.",
+"Ít nhất một số nhân viên nghỉ việc ở Minh Phát có lý do liên quan đến việc thiếu thời gian nghỉ ngơi.",
+"Các công ty đối thủ của Minh Phát chưa áp dụng chế độ 4 ngày/tuần.",
+"Chi phí tuyển dụng là khoản chi lớn nhất của Minh Phát.",
+"Nhân viên văn phòng chiếm đa số trong tổng số nhân viên của Minh Phát."
+],
+"answer": "B",
+"explain": {
+"dang": "Tìm giả định (điều bắt buộc phải đúng để lập luận đứng vững). Mẹo: phủ định từng đáp án, đáp án nào phủ định làm sụp lập luận là đúng.",
+"ketluan": "Làm 4 ngày/tuần → nhân viên ít nghỉ việc → giảm chi phí tuyển dụng.",
+"lohong": "Lập luận ngầm cho rằng thời gian nghỉ có liên quan đến việc nhân viên rời đi.",
+"dapan": "(B). Phủ định: “Không ai nghỉ việc vì thiếu thời gian nghỉ” → thêm ngày nghỉ chẳng giữ chân được ai → lập luận sụp. (A) nói về năng suất, không phải chi phí tuyển dụng. (C), (D), (E) phủ định đi thì lập luận vẫn đứng."
+},
+"kho": 2
+},
+{
+"id": "V3",
+"type": "mc",
+"chude": "CR · Làm mạnh (nhân quả)",
+"stem": "Một nghiên cứu tại một trường đại học cho thấy sinh viên ngồi ở các bàn đầu có điểm thi cuối kỳ cao hơn trung bình 15% so với sinh viên ngồi ở các bàn cuối. Một giảng viên kết luận rằng ngồi bàn đầu giúp sinh viên học tốt hơn.\n\nĐiều nào sau đây, nếu đúng, làm **mạnh** kết luận của giảng viên nhiều nhất?",
+"choices": [
+"Nhiều sinh viên có thành tích cao thường chủ động chọn ngồi bàn đầu.",
+"Giảng viên thực hiện nghiên cứu này dạy môn Thống kê.",
+"Một số sinh viên ngồi bàn cuối vẫn đạt điểm cao nhất lớp.",
+"Sinh viên ngồi bàn đầu thường đi học đầy đủ hơn sinh viên ngồi bàn cuối.",
+"Trong nghiên cứu, chỗ ngồi của sinh viên được xếp bằng bốc thăm ngẫu nhiên vào đầu học kỳ và không được đổi."
+],
+"answer": "E",
+"explain": {
+"dang": "Làm mạnh một kết luận nhân quả.",
+"ketluan": "Ngồi bàn đầu là nguyên nhân giúp học tốt hơn.",
+"lohong": "Có thể ngược lại: sinh viên giỏi/chăm tự chọn ngồi đầu (tự chọn), nên ghế không phải nguyên nhân.",
+"dapan": "(E) chỗ ngồi được bốc thăm → loại bỏ khả năng tự chọn → làm mạnh. (A) và (D) đưa ra nguyên nhân khác → làm yếu. (B), (C) không liên quan (C nói vài trường hợp lẻ, không ảnh hưởng trung bình)."
+},
+"kho": 2
+},
+{
+"id": "V4",
+"type": "mc",
+"chude": "CR · Làm yếu kế hoạch",
+"stem": "Để tăng lợi nhuận, chuỗi cà phê Sáng Sớm dự định giảm giá mọi loại cà phê 20%. Quản lý tin rằng giá thấp hơn sẽ thu hút thêm nhiều khách từ các quán xung quanh, nên lợi nhuận sẽ tăng.\n\nĐiều nào sau đây, nếu đúng, cho thấy kế hoạch **khó đạt** mục tiêu nhất?",
+"choices": [
+"Các quán cà phê cạnh tranh trong khu vực đã tuyên bố sẽ giảm giá tương ứng nếu Sáng Sớm giảm giá.",
+"Khách đến Sáng Sớm thường mua thêm bánh ngọt, loại sản phẩm có biên lợi nhuận cao.",
+"Giá hạt cà phê nguyên liệu dự kiến giảm trong năm tới.",
+"Các cửa hàng của Sáng Sớm hiện vẫn còn nhiều chỗ ngồi trống vào giờ cao điểm.",
+"Sáng Sớm có thương hiệu được nhiều người trẻ biết đến."
+],
+"answer": "A",
+"explain": {
+"dang": "Làm yếu một kế hoạch (plan): tìm lý do kế hoạch không đạt mục tiêu.",
+"ketluan": "Giảm giá 20% → hút khách từ quán khác → lợi nhuận tăng.",
+"lohong": "Kế hoạch giả định đối thủ đứng yên, không phản ứng.",
+"dapan": "(A) đối thủ giảm giá theo → khách không có lý do chuyển sang → Sáng Sớm chỉ mất 20% doanh thu mỗi ly. (B), (C), (D) đều giúp kế hoạch thành công hơn. (E) không liên quan."
+},
+"kho": 3
+},
+{
+"id": "V5",
+"type": "mc",
+"chude": "CR · Lỗi lập luận (nhân quả ngược)",
+"stem": "Một khảo sát ở tỉnh Y cho thấy người sống trong các hộ có nuôi chó có tỉ lệ cao huyết áp thấp hơn người sống trong các hộ không nuôi chó. Vì vậy, nuôi chó giúp làm giảm huyết áp.\n\nLập luận trên dễ bị phê phán nhất vì nó",
+"choices": [
+"không nêu rõ mỗi hộ nuôi bao nhiêu con chó.",
+"giả định rằng mọi người nuôi chó đều dắt chó đi dạo hằng ngày.",
+"bỏ qua khả năng chính tình trạng sức khỏe của một người ảnh hưởng đến việc người đó có nuôi chó hay không.",
+"coi một điều kiện cần như thể đó là điều kiện đủ.",
+"dùng từ “huyết áp” với hai nghĩa khác nhau."
+],
+"answer": "C",
+"explain": {
+"dang": "Tìm lỗi lập luận (flaw).",
+"ketluan": "Nuôi chó là nguyên nhân làm giảm huyết áp.",
+"lohong": "Chỉ có tương quan. Có thể nhân quả ngược: người khỏe mạnh mới đủ sức nuôi chó, còn người bệnh thì tránh nuôi.",
+"dapan": "(C) chỉ ra đúng khả năng nhân quả ngược. (B) lập luận không hề giả định chuyện dắt chó. (A), (D), (E) không có trong lập luận."
+},
+"kho": 3
+},
+{
+"id": "V6",
+"type": "mc",
+"chude": "CR · Đánh giá lập luận",
+"stem": "Sau khi Trường Đại học Z đưa môn “Kỹ năng phỏng vấn” thành môn bắt buộc từ năm 2024, tỉ lệ sinh viên có việc làm trong vòng 6 tháng sau tốt nghiệp tăng từ 70% lên 82%. Hiệu trưởng cho rằng môn học mới đã giúp sinh viên dễ tìm được việc hơn.\n\nThông tin nào sau đây **hữu ích nhất** để đánh giá lập luận của hiệu trưởng?",
+"choices": [
+"Học phí của môn “Kỹ năng phỏng vấn” là bao nhiêu.",
+"Có bao nhiêu giảng viên tham gia dạy môn học này.",
+"Sinh viên có đánh giá môn học này là thú vị hay không.",
+"Tỉ lệ có việc làm của sinh viên tốt nghiệp các trường khác cùng khu vực trong cùng giai đoạn có tăng tương tự hay không.",
+"Mức lương khởi điểm trung bình của sinh viên Đại học Z sau tốt nghiệp là bao nhiêu."
+],
+"answer": "D",
+"explain": {
+"dang": "Đánh giá lập luận (evaluate): tìm câu hỏi mà câu trả lời “có” và “không” dẫn đến hai kết luận ngược nhau.",
+"ketluan": "Môn học mới là nguyên nhân tỉ lệ có việc tăng.",
+"lohong": "Có thể thị trường việc làm chung tốt lên, không nhờ môn học.",
+"dapan": "(D): nếu trường khác cũng tăng tương tự → do thị trường, lập luận yếu; nếu không tăng → môn học có vẻ có tác dụng. (A), (B), (C), (E) không ảnh hưởng đến quan hệ nhân quả."
+},
+"kho": 3
+},
+{
+"id": "V7",
+"type": "mc",
+"passage": "p1",
+"chude": "RC · Ý chính",
+"stem": "Mục đích chính của đoạn văn là",
+"choices": [
+"chứng minh rằng luật minh bạch lương đã thất bại ở Đan Mạch.",
+"giới thiệu một chính sách, chỉ ra rằng tác động thực tế của nó phức tạp hơn kỳ vọng, và đề xuất một cách đánh giá toàn diện hơn.",
+"giải thích vì sao phụ nữ ít đàm phán lương hơn nam giới.",
+"so sánh hiệu quả của luật minh bạch lương giữa Đan Mạch và các quốc gia khác.",
+"kêu gọi các quốc gia bãi bỏ yêu cầu công bố khung lương."
+],
+"answer": "B",
+"explain": {
+"dang": "RC, câu hỏi ý chính: đáp án phải bao trùm cả 4 đoạn.",
+"ketluan": "Đoạn 1 nêu chính sách, đoạn 2–3 cho thấy kết quả phức tạp, đoạn 4 đề xuất đánh giá theo nhiều mục tiêu.",
+"lohong": "Bẫy thường gặp: chọn ý chỉ đúng một đoạn, hoặc ý quá mạnh.",
+"dapan": "(B) khớp cả cấu trúc. (A) và (E) trái với đoạn 4 (“không có nghĩa là thất bại”). (C) chỉ là chi tiết ở đoạn 1. (D) bài không so sánh với nước khác."
+},
+"kho": 2
+},
+{
+"id": "V8",
+"type": "mc",
+"passage": "p1",
+"chude": "RC · Chi tiết",
+"stem": "Theo đoạn văn, khoảng cách lương theo giới ở Đan Mạch thu hẹp **chủ yếu** là do",
+"choices": [
+"lương của nam giới tăng chậm lại.",
+"lương của nữ giới tăng nhanh hơn trước.",
+"phụ nữ bắt đầu đàm phán lương nhiều hơn.",
+"tổng quỹ lương của doanh nghiệp giảm.",
+"doanh nghiệp tuyển nhiều nữ hơn vào các vị trí lương cao."
+],
+"answer": "A",
+"explain": {
+"dang": "RC, câu hỏi chi tiết: tìm đúng câu trong bài.",
+"ketluan": "Đoạn 2: “chủ yếu đến từ việc lương của nam giới tăng chậm lại”.",
+"lohong": "Bẫy (B) là điều bài nói rõ là KHÔNG phải nguyên nhân chính.",
+"dapan": "(A). (D) trái với đoạn 3 (quỹ lương không giảm). (C), (E) bài không nói."
+},
+"kho": 2
+},
+{
+"id": "V9",
+"type": "mc",
+"passage": "p1",
+"chude": "RC · Suy luận",
+"stem": "Có thể suy ra từ đoạn (3) rằng, **trước khi** luật minh bạch có hiệu lực, doanh nghiệp",
+"choices": [
+"có tổng quỹ lương cao hơn hiện nay.",
+"hoàn toàn không đàm phán lương với nhân viên.",
+"trả lương cho nữ giới cao hơn nam giới.",
+"bị nhân viên đánh giá là trả lương hoàn toàn bất công.",
+"dễ chấp nhận trả mức lương cao hơn cho một cá nhân trong đàm phán riêng hơn so với sau khi luật có hiệu lực."
+],
+"answer": "E",
+"explain": {
+"dang": "RC, suy luận: điều chắc chắn đúng dựa trên bài, không đi quá xa.",
+"ketluan": "Đoạn 3: sau khi công khai, doanh nghiệp “khó chấp nhận trả cao cho một cá nhân” và “cứng rắn hơn”.",
+"lohong": "Bẫy là các đáp án có từ tuyệt đối (“hoàn toàn”) hoặc trái với bài.",
+"dapan": "(E): “cứng rắn hơn” sau luật ⇒ trước đó dễ chấp nhận trả cao hơn. (A) trái bài (quỹ lương không giảm). (B), (D) quá tuyệt đối. (C) trái đoạn 1."
+},
+"kho": 3
+},
+{
+"id": "V10",
+"type": "mc",
+"passage": "p1",
+"chude": "RC · Vai trò câu văn",
+"stem": "Câu “Dù vậy, các tác giả nghiên cứu nhấn mạnh rằng tổng quỹ lương của doanh nghiệp không giảm...” ở đoạn (3) có vai trò gì?",
+"choices": [
+"Đưa ra bằng chứng chính cho kết luận ở đoạn (1).",
+"Bác bỏ hoàn toàn cách giải thích về vị thế đàm phán.",
+"Đưa ra thông tin làm giảm bớt cách hiểu tiêu cực về kết quả vừa được nêu.",
+"Giới thiệu một nghiên cứu mới mâu thuẫn với nghiên cứu ở Đan Mạch.",
+"Giải thích vì sao lương của nữ giới tăng nhanh hơn."
+],
+"answer": "C",
+"explain": {
+"dang": "RC, vai trò (function) của một câu.",
+"ketluan": "Câu trước nói doanh nghiệp cứng rắn hơn (tiêu cực); “Dù vậy” mở ra mặt tích cực.",
+"lohong": "Từ nối “Dù vậy” là chìa khóa: báo hiệu sự tương phản, không phải bác bỏ.",
+"dapan": "(C). (B) quá mạnh, câu này không bác bỏ lời giải thích. (D) vẫn là cùng nghiên cứu. (A), (E) sai nội dung."
+},
+"kho": 3
+}
+]
+},
+{
+"key": "DI",
+"ten": "Data Insights",
+"ten_en": "Data Insights",
+"phut": 23,
+"ghichu": "Được dùng máy tính. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+"items": [
+{
+"id": "DI1",
+"type": "ds",
+"chude": "DS · Chia hết",
+"stem": "x là số nguyên dương. x có chia hết cho 6 không?",
+"s1": "x chia hết cho 3.",
+"s2": "x² chia hết cho 9.",
+"answer": "E",
+"explain": "(1): x = 3 → không; x = 6 → có → chưa đủ. (2): x² chia hết cho 9 ⇔ x chia hết cho 3 (vì x nguyên), nên giống hệt (1) → chưa đủ. Gộp lại vẫn chỉ biết x chia hết cho 3, không biết có chẵn không → (E).",
+"kho": 2
+},
+{
+"id": "DI2",
+"type": "ds",
+"chude": "DS · Trung bình",
+"stem": "Trung bình cộng của a, b, c là bao nhiêu?",
+"s1": "2a + 2b + 2c = 30.",
+"s2": "a = b = 3.",
+"answer": "A",
+"explain": "(1): a + b + c = 15 → trung bình = 5 → đủ. (2): chưa biết c → chưa đủ. Đáp án (A). Bẫy: (2) trông “cụ thể” nên dễ tưởng là đủ.",
+"kho": 2
+},
+{
+"id": "DI3",
+"type": "ds",
+"chude": "DS · Dấu của số",
+"stem": "k là số thực. k có lớn hơn 0 không?",
+"s1": "k² > k.",
+"s2": "k³ > k².",
+"answer": "B",
+"explain": "(1): k² > k ⇔ k(k − 1) > 0 ⇔ k > 1 hoặc k < 0 → có thể có hoặc không → chưa đủ. (2): k³ > k² ⇔ k²(k − 1) > 0 → k ≠ 0 và k > 1 → chắc chắn k > 0 → đủ. Đáp án (B).",
+"kho": 3
+},
+{
+"id": "DI4",
+"type": "ds",
+"chude": "DS · Tập hợp",
+"stem": "Trong một nhóm 40 người, mỗi người có thể uống trà, cà phê, cả hai hoặc không uống loại nào. Có bao nhiêu người uống cả trà và cà phê?",
+"s1": "25 người uống trà và 20 người uống cà phê.",
+"s2": "5 người không uống loại nào.",
+"answer": "C",
+"explain": "(1): chưa biết bao nhiêu người không uống gì → số uống cả hai có thể từ 5 đến 20 → chưa đủ. (2) một mình không đủ. Gộp: 35 người uống ít nhất một loại → cả hai = 25 + 20 − 35 = 10 → đủ. Đáp án (C).",
+"kho": 3
+},
+{
+"id": "DI5",
+"type": "tf",
+"data": "t1",
+"chude": "Phân tích bảng",
+"stem": "Với mỗi ý, chọn **Đúng** hoặc **Sai** theo bảng.",
+"statements": [
+"Phòng có lương trung bình cao nhất cũng là phòng có tỉ lệ nghỉ việc thấp nhất.",
+"Số người nghỉ việc ở phòng Kinh doanh nhiều hơn ở phòng Sản xuất.",
+"Tỉ lệ nghỉ việc chung của toàn Công ty K là 18%."
+],
+"answer": [
+"S",
+"S",
+"D"
+],
+"explain": "(a) Lương cao nhất là IT (28) nhưng tỉ lệ nghỉ việc thấp nhất là Kế toán (10%) → Sai. (b) Kinh doanh: 25% × 120 = 30; Sản xuất: 16% × 225 = 36 → Sai (bẫy: tỉ lệ cao hơn không có nghĩa là số người nhiều hơn). (c) Tổng nghỉ việc: 30 + 9 + 3 + 3 + 9 + 36 = 90; tổng nhân viên 500 → 18% → Đúng.",
+"kho": 2
+},
+{
+"id": "DI6",
+"type": "tf",
+"data": "t1",
+"chude": "Phân tích bảng",
+"stem": "Với mỗi ý, chọn **Đúng** hoặc **Sai** theo bảng.",
+"statements": [
+"Phòng có số nhân viên nhiều thứ hai có lương trung bình cao hơn phòng có số nhân viên nhiều nhất.",
+"Hơn một nửa tổng số người nghỉ việc đến từ hai phòng Kinh doanh và Sản xuất.",
+"Tổng quỹ lương tháng của phòng IT lớn hơn của phòng Kinh doanh."
+],
+"answer": [
+"D",
+"D",
+"S"
+],
+"explain": "(a) Nhiều nhất là Sản xuất (225, lương 11), nhiều thứ hai là Kinh doanh (120, lương 18) → Đúng. (b) 30 + 36 = 66 trên 90 người (73%) → Đúng. (c) IT: 60 × 28 = 1.680 triệu; Kinh doanh: 120 × 18 = 2.160 triệu → Sai.",
+"kho": 3
+},
+{
+"id": "DI7",
+"type": "blanks",
+"data": "c1",
+"chude": "Đọc biểu đồ",
+"stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+"blanks": [
+{
+"label": "Doanh thu Q4 cao hơn Q3 khoảng",
+"options": [
+"15%",
+"25%",
+"33,3%",
+"50%"
+],
+"answer": "33,3%"
+},
+{
+"label": "Quý có mức tăng doanh thu theo phần trăm so với quý liền trước cao nhất là",
+"options": [
+"Q2",
+"Q3",
+"Q4"
+],
+"answer": "Q4"
+}
+],
+"explain": "(1) (60 − 45)/45 = 1/3 ≈ 33,3%. Bẫy: chia cho 60 ra 25%. (2) Q2: (50 − 40)/40 = 25%; Q3: giảm 10%; Q4: 33,3% → Q4.",
+"kho": 2
+},
+{
+"id": "DI8",
+"type": "blanks",
+"data": "c2",
+"chude": "Đọc biểu đồ",
+"stem": "Ngân sách đào tạo năm 2026 của Công ty M là 800 triệu đồng, phân bổ như biểu đồ. Chọn đáp án cho từng chỗ trống.",
+"blanks": [
+{
+"label": "Ngân sách cho Ngoại ngữ năm 2026 (triệu đồng)",
+"options": [
+"80",
+"100",
+"120",
+"150"
+],
+"answer": "120"
+},
+{
+"label": "Nếu năm 2027 tổng ngân sách tăng 25% và tỉ lệ Chuyên môn giữ nguyên, ngân sách Chuyên môn năm 2027 nhiều hơn năm 2026 (triệu đồng)",
+"options": [
+"25",
+"80",
+"100",
+"320"
+],
+"answer": "80"
+}
+],
+"explain": "(1) 15% × 800 = 120. (2) Năm 2026: 40% × 800 = 320. Năm 2027: tổng = 1.000, Chuyên môn = 400. Chênh lệch = 80. Cách nhanh: 320 × 25% = 80.",
+"kho": 3
+},
+{
+"id": "DI9",
+"type": "twopart",
+"chude": "Two-part · Hệ phương trình",
+"stem": "Công ty trả thưởng cuối năm gồm một khoản cố định F triệu đồng cho mỗi nhân viên, cộng thêm v triệu đồng cho mỗi dự án nhân viên hoàn thành. Một nhân viên hoàn thành 3 dự án nhận tổng 14 triệu; một nhân viên hoàn thành 7 dự án nhận tổng 26 triệu. Chọn **một** giá trị cho F và **một** giá trị cho v.",
+"explain": "F + 3v = 14 và F + 7v = 26. Trừ vế: 4v = 12 → v = 3, F = 14 − 9 = 5.",
+"kho": 2,
+"cols": [
+"F",
+"v"
+],
+"options": [
+"2",
+"3",
+"4",
+"5",
+"6",
+"7"
+],
+"answer": [
+"5",
+"3"
+]
+},
+{
+"id": "DI10",
+"type": "twopart",
+"chude": "Two-part · Làm mạnh / làm yếu",
+"stem": "Phòng nhân sự cho rằng chương trình kèm cặp (mentoring) cho nhân viên mới là nguyên nhân khiến tỉ lệ nghỉ việc của nhân viên mới năm 2026 giảm từ 30% xuống 18%.\n\nChọn **một** thông tin làm mạnh lập luận nhất và **một** thông tin làm yếu lập luận nhất.",
+"explain": "Dạng: nhân quả (mentoring → ít nghỉ việc). Ý 1 so sánh nhóm có và không có mentoring trong cùng năm: nhóm không tham gia vẫn 30% → làm mạnh. Ý 2 một nguyên nhân khác xảy ra cùng lúc (tăng lương) → làm yếu. Ba ý còn lại không ảnh hưởng nhân quả.",
+"kho": 3,
+"cols": [
+"Làm mạnh",
+"Làm yếu"
+],
+"options": [
+"Năm 2026, nhân viên mới không tham gia mentoring có tỉ lệ nghỉ việc khoảng 30%, người tham gia khoảng 12%.",
+"Năm 2026, công ty tăng lương khởi điểm 20% cho mọi nhân viên mới.",
+"Chương trình mentoring tốn khoảng 200 triệu đồng mỗi năm.",
+"Phần lớn người kèm cặp là quản lý cấp trung.",
+"Mỗi nhân viên mới gặp người kèm cặp trung bình 2 lần mỗi tháng."
+],
+"answer": [
+"Năm 2026, nhân viên mới không tham gia mentoring có tỉ lệ nghỉ việc khoảng 30%, người tham gia khoảng 12%.",
+"Năm 2026, công ty tăng lương khởi điểm 20% cho mọi nhân viên mới."
+]
+}
+],
+"data": {
+"t1": {
+"kind": "table",
+"title": "Nhân sự Công ty K năm 2026",
+"head": [
+"Phòng ban",
+"Số nhân viên",
+"Lương TB (triệu đ/tháng)",
+"Tỉ lệ nghỉ việc"
+],
+"rows": [
+[
+"Kinh doanh",
+"120",
+"18",
+"25%"
+],
+[
+"Marketing",
+"45",
+"20",
+"20%"
+],
+[
+"Kế toán",
+"30",
+"17",
+"10%"
+],
+[
+"Nhân sự",
+"20",
+"16",
+"15%"
+],
+[
+"IT",
+"60",
+"28",
+"15%"
+],
+[
+"Sản xuất",
+"225",
+"11",
+"16%"
+]
+],
+"note": "Tỉ lệ nghỉ việc = số người nghỉ việc trong năm ÷ số nhân viên của phòng."
+},
+"c1": {
+"kind": "bars",
+"title": "Doanh thu theo quý năm 2026 của Công ty Q (tỷ đồng)",
+"bars": [
+[
+"Q1",
+40
+],
+[
+"Q2",
+50
+],
+[
+"Q3",
+45
+],
+[
+"Q4",
+60
+]
+],
+"unit": ""
+},
+"c2": {
+"kind": "bars",
+"title": "Phân bổ ngân sách đào tạo 2026 của Công ty M (tổng 800 triệu đồng)",
+"bars": [
+[
+"Chuyên môn",
+40
+],
+[
+"Kỹ năng mềm",
+35
+],
+[
+"Ngoại ngữ",
+15
+],
+[
+"Khác",
+10
+]
+],
+"unit": "%"
+}
+}
+}
+]
+}

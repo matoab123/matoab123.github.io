@@ -1,0 +1,1493 @@
+{
+    "id":  "2026-12-19",
+    "so":  5,
+    "ngay":  "19/12/2026",
+    "sections":  [
+                     {
+                         "key":  "Q",
+                         "ten":  "Toán",
+                         "phut":  45,
+                         "ghichu":  "Đề đủ độ dài GMAT Focus: 21 câu, 45 phút. Không dùng máy tính. Đọc kỹ chữ in đậm.",
+                         "items":  [
+                                       {
+                                           "id":  "Q1",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Chuyển động ngược chiều",
+                                           "stem":  "Hai người cùng xuất phát từ hai đầu của một đoạn đường dài 30 km và đi ngược chiều nhau, với vận tốc lần lượt là 4 km/h và 6 km/h. Sau bao lâu thì họ gặp nhau?",
+                                           "choices":  [
+                                                           "2 giờ",
+                                                           "2,5 giờ",
+                                                           "3 giờ",
+                                                           "5 giờ",
+                                                           "15 giờ"
+                                                       ],
+                                           "answer":  "C",
+                                           "explain":  "Vận tốc lại gần nhau = 4 + 6 = 10 km/h → 30 ÷ 10 = 3 giờ. Bẫy: đi ngược chiều thì **cộng** vận tốc; trừ (6 − 4 = 2) sẽ ra 15 giờ."
+                                       },
+                                       {
+                                           "id":  "Q2",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Tuổi",
+                                           "stem":  "Hiện nay tuổi của người cha gấp 3 lần tuổi của con. Sau 12 năm nữa, tuổi cha gấp 2 lần tuổi con. Hiện nay người con bao nhiêu tuổi?",
+                                           "choices":  [
+                                                           "6",
+                                                           "8",
+                                                           "10",
+                                                           "12",
+                                                           "15"
+                                                       ],
+                                           "answer":  "D",
+                                           "explain":  "Gọi tuổi con là x: 3x + 12 = 2(x + 12) → x = 12. Kiểm tra: con 12, cha 36; sau 12 năm là 24 và 48 (gấp đôi)."
+                                       },
+                                       {
+                                           "id":  "Q3",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Tổng các bội số",
+                                           "stem":  "Tổng của tất cả các số nguyên dương **không vượt quá 100** và chia hết cho 7 là bao nhiêu?",
+                                           "choices":  [
+                                                           "700",
+                                                           "735",
+                                                           "770",
+                                                           "805",
+                                                           "840"
+                                                       ],
+                                           "answer":  "B",
+                                           "explain":  "Các số là 7, 14, ..., 98 = 7 × (1 + 2 + ... + 14) = 7 × 105 = 735. Bẫy: 105 (14·15/2) là tổng 1..14, phải nhân thêm 7."
+                                       },
+                                       {
+                                           "id":  "Q4",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Bất phương trình",
+                                           "stem":  "Tổng của tất cả các số nguyên x thỏa mãn đồng thời 3x − 7 \u003c 2x + 5 và x \u003e 4 là bao nhiêu?",
+                                           "choices":  [
+                                                           "49",
+                                                           "52",
+                                                           "56",
+                                                           "60",
+                                                           "68"
+                                                       ],
+                                           "answer":  "C",
+                                           "explain":  "3x − 7 \u003c 2x + 5 → x \u003c 12. Kết hợp x \u003e 4: x = 5, 6, ..., 11 (7 số, trung bình 8) → tổng 56. Bẫy: đưa 4 vào (60) hoặc 12 vào (68)."
+                                       },
+                                       {
+                                           "id":  "Q5",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Nghiệm phương trình",
+                                           "stem":  "Gọi p và q là hai nghiệm của phương trình x² − 5x + 6 = 0. Giá trị của p² + q² là bao nhiêu?",
+                                           "choices":  [
+                                                           "5",
+                                                           "6",
+                                                           "11",
+                                                           "12",
+                                                           "13"
+                                                       ],
+                                           "answer":  "E",
+                                           "explain":  "x² − 5x + 6 = (x − 2)(x − 3) → nghiệm 2 và 3 → 4 + 9 = 13. Bẫy: 5 là tổng, 6 là tích."
+                                       },
+                                       {
+                                           "id":  "Q6",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Lãi kép và lãi đơn",
+                                           "stem":  "Bạn gửi 20 triệu đồng với lãi suất 10% mỗi năm trong 2 năm. Chênh lệch giữa tiền lãi khi tính lãi **kép** (lãi nhập gốc mỗi năm) và khi tính lãi **đơn** là bao nhiêu?",
+                                           "choices":  [
+                                                           "100 nghìn đồng",
+                                                           "150 nghìn đồng",
+                                                           "200 nghìn đồng",
+                                                           "400 nghìn đồng",
+                                                           "2 triệu đồng"
+                                                       ],
+                                           "answer":  "C",
+                                           "explain":  "Lãi đơn: 20 × 10% × 2 = 4 triệu. Lãi kép: 20 × 1,1² − 20 = 24,2 − 20 = 4,2 triệu. Chênh 0,2 triệu = 200 nghìn đồng."
+                                       },
+                                       {
+                                           "id":  "Q7",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Hằng đẳng thức",
+                                           "stem":  "Cho x và y là các số dương thỏa mãn x + y = 10 và x² − y² = 40. Giá trị của xy là bao nhiêu?",
+                                           "choices":  [
+                                                           "9",
+                                                           "12",
+                                                           "15",
+                                                           "18",
+                                                           "21"
+                                                       ],
+                                           "answer":  "E",
+                                           "explain":  "x² − y² = (x − y)(x + y) → x − y = 4. Cùng x + y = 10 → x = 7, y = 3 → xy = 21."
+                                       },
+                                       {
+                                           "id":  "Q8",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Lũy thừa",
+                                           "stem":  "Nếu 2^(x+1) + 2^x = 24 thì x bằng bao nhiêu?",
+                                           "choices":  [
+                                                           "2",
+                                                           "3",
+                                                           "4",
+                                                           "5",
+                                                           "6"
+                                                       ],
+                                           "answer":  "B",
+                                           "explain":  "2^(x+1) + 2^x = 2·2^x + 2^x = 3·2^x = 24 → 2^x = 8 → x = 3."
+                                       },
+                                       {
+                                           "id":  "Q9",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Trung bình và loại bỏ giá trị",
+                                           "stem":  "Điểm trung bình của 5 bài kiểm tra là 8,2. Sau khi bỏ bài có điểm **thấp nhất**, điểm trung bình của 4 bài còn lại là 8,5. Điểm của bài thấp nhất là bao nhiêu?",
+                                           "choices":  [
+                                                           "5",
+                                                           "5,5",
+                                                           "6",
+                                                           "6,5",
+                                                           "7"
+                                                       ],
+                                           "answer":  "E",
+                                           "explain":  "Tổng 5 bài = 5 × 8,2 = 41. Tổng 4 bài = 4 × 8,5 = 34. Bài thấp nhất = 41 − 34 = 7."
+                                       },
+                                       {
+                                           "id":  "Q10",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Xác suất tung đồng xu",
+                                           "stem":  "Tung 4 đồng xu cân đối. Xác suất để có **đúng 2** đồng xu ngửa là bao nhiêu?",
+                                           "choices":  [
+                                                           "3/8",
+                                                           "1/2",
+                                                           "5/8",
+                                                           "11/16",
+                                                           "3/4"
+                                                       ],
+                                           "answer":  "A",
+                                           "explain":  "Số cách có đúng 2 ngửa = C(4,2) = 6 trên tổng 2⁴ = 16 → 6/16 = 3/8."
+                                       },
+                                       {
+                                           "id":  "Q11",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Hợp kim",
+                                           "stem":  "Hợp kim A chứa 30% đồng, hợp kim B chứa 50% đồng. Trộn x kg hợp kim A với y kg hợp kim B được hợp kim mới chứa 42% đồng. Tỉ lệ x : y là bao nhiêu?",
+                                           "choices":  [
+                                                           "2 : 3",
+                                                           "3 : 2",
+                                                           "1 : 2",
+                                                           "5 : 3",
+                                                           "3 : 5"
+                                                       ],
+                                           "answer":  "A",
+                                           "explain":  "30x + 50y = 42(x + y) → 8y = 12x → x : y = 8 : 12 = 2 : 3. Cách nhanh: 42 gần 50 hơn nên B nhiều hơn A."
+                                       },
+                                       {
+                                           "id":  "Q12",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Hình vuông và hình tròn nội tiếp",
+                                           "stem":  "Một hình vuông cạnh 10 cm có một hình tròn nội tiếp. Diện tích phần của hình vuông nằm **ngoài** hình tròn là bao nhiêu cm²?",
+                                           "choices":  [
+                                                           "100 − 5π",
+                                                           "100 − 10π",
+                                                           "100 − 20π",
+                                                           "100 − 25π",
+                                                           "100 − 30π"
+                                                       ],
+                                           "answer":  "D",
+                                           "explain":  "Hình tròn nội tiếp có đường kính bằng cạnh = 10 → bán kính 5 → diện tích 25π. Phần còn lại = 100 − 25π."
+                                       },
+                                       {
+                                           "id":  "Q13",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Đếm số chẵn",
+                                           "stem":  "Từ các chữ số 1, 2, 3, 4, 5, có thể lập được bao nhiêu số **chẵn** có ba chữ số khác nhau?",
+                                           "choices":  [
+                                                           "6",
+                                                           "12",
+                                                           "18",
+                                                           "24",
+                                                           "60"
+                                                       ],
+                                           "answer":  "D",
+                                           "explain":  "Chữ số hàng đơn vị: 2 hoặc 4 (2 cách). Hàng trăm: 4 cách. Hàng chục: 3 cách → 2 × 4 × 3 = 24. Bẫy: 60 là tất cả số có ba chữ số khác nhau."
+                                       },
+                                       {
+                                           "id":  "Q14",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "Đường thẳng",
+                                           "stem":  "Đường thẳng đi qua hai điểm (2, 1) và (4, 5) cắt trục hoành tại điểm có hoành độ bằng bao nhiêu?",
+                                           "choices":  [
+                                                           "1",
+                                                           "3/2",
+                                                           "2",
+                                                           "5/2",
+                                                           "3"
+                                                       ],
+                                           "answer":  "B",
+                                           "explain":  "Hệ số góc = (5 − 1)/(4 − 2) = 2 → y − 1 = 2(x − 2) → y = 2x − 3. Cắt trục hoành khi y = 0 → x = 3/2. Bẫy: −3 là tung độ giao điểm với trục tung."
+                                       },
+                                       {
+                                           "id":  "Q15",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "Chạy trên đường vòng",
+                                           "stem":  "Hai người cùng xuất phát tại một điểm trên đường chạy hình tròn dài 400 m, cùng chiều, với vận tốc 8 km/h và 6 km/h. Sau ít nhất bao nhiêu phút thì người nhanh hơn lại gặp người chậm hơn?",
+                                           "choices":  [
+                                                           "6 phút",
+                                                           "8 phút",
+                                                           "10 phút",
+                                                           "12 phút",
+                                                           "15 phút"
+                                                       ],
+                                           "answer":  "D",
+                                           "explain":  "Người nhanh hơn phải hơn người chậm đúng một vòng: 0,4 km. Hiệu vận tốc 2 km/h → 0,4 ÷ 2 = 0,2 giờ = 12 phút."
+                                       },
+                                       {
+                                           "id":  "Q16",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "Số dư của lũy thừa",
+                                           "stem":  "Số dư khi chia 7^100 cho 5 là bao nhiêu?",
+                                           "choices":  [
+                                                           "0",
+                                                           "1",
+                                                           "2",
+                                                           "3",
+                                                           "4"
+                                                       ],
+                                           "answer":  "B",
+                                           "explain":  "7 chia 5 dư 2 → xét 2^100. Chu kỳ của 2^n mod 5 là 2, 4, 3, 1 (lặp lại sau 4). 100 chia hết cho 4 → 2^100 ≡ 1 (mod 5)."
+                                       },
+                                       {
+                                           "id":  "Q17",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "Đường cao tam giác vuông",
+                                           "stem":  "Một tam giác vuông có hai cạnh góc vuông dài 9 và 12. Độ dài đường cao hạ từ đỉnh góc vuông xuống cạnh huyền là bao nhiêu?",
+                                           "choices":  [
+                                                           "6",
+                                                           "6,8",
+                                                           "7,2",
+                                                           "7,5",
+                                                           "9"
+                                                       ],
+                                           "answer":  "C",
+                                           "explain":  "Cạnh huyền = √(81 + 144) = 15. Diện tích = 9·12/2 = 54 = 15·h/2 → h = 108/15 = 7,2."
+                                       },
+                                       {
+                                           "id":  "Q18",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "Xác suất lấy bi không hoàn lại",
+                                           "stem":  "Hộp có 5 bi đỏ và 3 bi xanh. Lấy ngẫu nhiên 2 bi cùng lúc. Xác suất để hai bi **cùng màu** là bao nhiêu?",
+                                           "choices":  [
+                                                           "5/14",
+                                                           "3/8",
+                                                           "13/28",
+                                                           "1/2",
+                                                           "15/28"
+                                                       ],
+                                           "answer":  "C",
+                                           "explain":  "Cùng màu = C(5,2) + C(3,2) = 10 + 3 = 13 trên tổng C(8,2) = 28 → 13/28."
+                                       },
+                                       {
+                                           "id":  "Q19",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "Giá trị lớn nhất có thể",
+                                           "stem":  "Một tập gồm 7 số nguyên dương **khác nhau** có trung bình cộng là 6. Số lớn nhất trong tập có thể lớn nhất là bao nhiêu?",
+                                           "choices":  [
+                                                           "21",
+                                                           "24",
+                                                           "30",
+                                                           "36",
+                                                           "42"
+                                                       ],
+                                           "answer":  "A",
+                                           "explain":  "Tổng = 7 × 6 = 42. Để một số lớn nhất, 6 số còn lại phải nhỏ nhất và khác nhau: 1 + 2 + ... + 6 = 21. Số lớn nhất = 42 − 21 = 21."
+                                       },
+                                       {
+                                           "id":  "Q20",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "Khối lập phương sơn",
+                                           "stem":  "Một khối lập phương cạnh 3 cm được sơn toàn bộ mặt ngoài, rồi cắt thành 27 khối lập phương nhỏ cạnh 1 cm. Có bao nhiêu khối nhỏ có **đúng hai** mặt được sơn?",
+                                           "choices":  [
+                                                           "8",
+                                                           "12",
+                                                           "18",
+                                                           "24",
+                                                           "27"
+                                                       ],
+                                           "answer":  "B",
+                                           "explain":  "Khối ở đỉnh (8 khối) có 3 mặt sơn; khối ở giữa cạnh (12 khối, mỗi cạnh 1) có đúng 2 mặt; khối ở giữa mặt (6 khối) có 1 mặt; khối ở tâm (1 khối) không sơn. Đáp án 12."
+                                       },
+                                       {
+                                           "id":  "Q21",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "Lợi nhuận khi giá nhập tăng",
+                                           "stem":  "Một cửa hàng bán một mặt hàng với giá lãi 20% so với **giá nhập**. Sau đó giá nhập tăng 25% nhưng cửa hàng giữ nguyên giá bán. So với giá nhập **mới**, cửa hàng bây giờ lãi hay lỗ bao nhiêu phần trăm?",
+                                           "choices":  [
+                                                           "Lãi 4%",
+                                                           "Lỗ 5%",
+                                                           "Lỗ 20%",
+                                                           "Lỗ 4%",
+                                                           "Hòa vốn"
+                                                       ],
+                                           "answer":  "D",
+                                           "explain":  "Giá nhập cũ = c → giá bán = 1,2c. Giá nhập mới = 1,25c. Lỗ = 1,25c − 1,2c = 0,05c. Tính trên giá nhập mới: 0,05c / 1,25c = 4% lỗ. Bẫy: chia cho c (ra 5%)."
+                                       }
+                                   ]
+                     },
+                     {
+                         "key":  "V",
+                         "ten":  "Verbal",
+                         "phut":  45,
+                         "ghichu":  "Đề đủ độ dài GMAT Focus: 23 câu, 45 phút gồm 13 câu Lập luận (CR) và 10 câu Đọc hiểu (RC, 3 đoạn văn).",
+                         "passages":  {
+                                          "p1":  [
+                                                     "(1) Điện mặt trời áp mái cho phép hộ gia đình tự sản xuất điện và bán phần dư cho lưới. Khi chính sách mua điện với giá cao được áp dụng, số hộ lắp đặt tăng nhanh, và nhiều người coi đó là bằng chứng chính sách thành công.",
+                                                     "(2) Tuy nhiên, các nhà vận hành lưới điện chỉ ra một chi phí ẩn. Vào buổi trưa, khi nắng gắt, lượng điện áp mái đẩy lên lưới rất lớn trong khi nhu cầu của hộ gia đình lại thấp. Đến chiều tối, khi mọi người về nhà bật điều hòa, điện mặt trời sụt giảm nhanh và các nhà máy truyền thống phải tăng công suất gấp. Việc điều chỉnh liên tục này làm tăng chi phí vận hành, và phần chi phí đó cuối cùng được chia cho tất cả khách hàng, kể cả những hộ không lắp pin mặt trời.",
+                                                     "(3) Một số nước đã điều chỉnh bằng cách giảm dần giá mua điện và khuyến khích hộ lắp kèm pin lưu trữ để dùng điện vào buổi tối. Các nhà phân tích cho rằng giải pháp này giảm áp lực lên lưới, song làm tăng chi phí đầu tư ban đầu của mỗi hộ, nên có thể làm chậm tốc độ lắp đặt."
+                                                 ],
+                                          "p2":  [
+                                                     "(1) Ở nhiều khu chung cư, cư dân lập nhóm “mua chung” để đặt thực phẩm trực tiếp từ nông trại. Nhờ mua số lượng lớn, mỗi hộ trả giá thấp hơn so với siêu thị, và nông dân có đầu ra ổn định.",
+                                                     "(2) Song mô hình này gặp khó khăn khi nhóm mở rộng. Một người phải đảm nhiệm việc tổng hợp đơn, thu tiền và chia hàng; khi số hộ tăng từ vài chục lên vài trăm, công việc này vượt quá khả năng của một tình nguyện viên. Nhiều nhóm vì vậy thuê người làm có trả lương, nhưng khoản lương làm giá mỗi sản phẩm tăng lên, thu hẹp lợi thế so với siêu thị.",
+                                                     "(3) Một số nhóm giải quyết bằng cách chia nhỏ: mỗi tầng hoặc mỗi tòa lập một nhóm nhỏ riêng, rồi các nhóm cùng đặt chung một đơn lớn với nông trại. Cách này giữ khối lượng công việc ở mức mà tình nguyện viên làm được, nhưng đòi hỏi phối hợp giữa các nhóm."
+                                                 ],
+                                          "p3":  [
+                                                     "(1) Khi các công ty logistics đưa robot vào kho, dự báo phổ biến là số nhân viên kho sẽ giảm mạnh. Thực tế ở nhiều kho lớn lại cho thấy một kết quả khác: tổng số nhân viên không giảm mà chỉ dịch chuyển công việc từ nhặt hàng sang vận hành robot, kiểm tra chất lượng và xử lý các đơn bất thường.",
+                                                     "(2) Lý do là robot rất giỏi những tác vụ lặp lại trong môi trường ổn định, nhưng gặp khó với các tình huống bất thường như kiện hàng móp méo hay nhãn bị rách. Trong khi đó, nhờ robot làm nhanh hơn, kho xử lý được nhiều đơn hơn, và khối lượng đơn bất thường cũng tăng theo, nên cần thêm người xử lý.",
+                                                     "(3) Điều này không có nghĩa là mọi người lao động đều được lợi. Công việc mới đòi hỏi kỹ năng khác, và những nhân viên lớn tuổi, ít được đào tạo lại, có thể không chuyển sang được. Vì vậy, kết quả tích cực về tổng số việc làm có thể che giấu khó khăn của một nhóm cụ thể."
+                                                 ]
+                                      },
+                         "items":  [
+                                       {
+                                           "id":  "V1",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "CR · Làm yếu",
+                                           "stem":  "Thành phố P lắp 200 camera phạt nguội tại các ngã tư. Năm sau đó, số vụ tai nạn giao thông ở P giảm 15%. Sở Giao thông kết luận: “Camera phạt nguội là nguyên nhân làm tai nạn giảm.”\n\nThông tin nào sau đây **làm yếu** kết luận của Sở Giao thông nhiều nhất?",
+                                           "choices":  [
+                                                           "Nhiều tài xế ở P cho biết họ lái xe cẩn thận hơn ở những ngã tư có camera.",
+                                                           "Số tiền phạt thu được trong năm cao hơn dự kiến.",
+                                                           "Trong năm đó, một tuyến vành đai lớn của P bị đóng để thi công, khiến lưu lượng xe trên toàn thành phố giảm mạnh.",
+                                                           "Camera chỉ được lắp ở 200 trong tổng số hơn 1.500 ngã tư của P.",
+                                                           "Trước khi lắp camera, số vụ tai nạn ở P đã giảm đều khoảng 3% mỗi năm."
+                                                       ],
+                                           "answer":  "C",
+                                           "explain":  {
+                                                           "dang":  "Làm yếu lập luận nhân quả. Tìm nguyên nhân khác giải thích được kết quả.",
+                                                           "ketluan":  "Lắp camera phạt nguội → tai nạn giảm 15%.",
+                                                           "lohong":  "Có thể một yếu tố khác (ít xe đi lại) mới làm tai nạn giảm.",
+                                                           "dapan":  "(C) đưa ra nguyên nhân thay thế đủ mạnh. (A) củng cố. (B), (D) không liên quan đến nguyên nhân. (E) chỉ giải thích được 3% trong 15%, vẫn còn phần lớn có thể do camera."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V2",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "CR · Củng cố",
+                                           "stem":  "Siêu thị M chuyển các mặt hàng thiết yếu (gạo, dầu ăn, sữa) từ gần cửa vào xuống cuối cửa hàng. Quản lý dự đoán doanh thu các mặt hàng **không thiết yếu** sẽ tăng, vì khách phải đi ngang qua các quầy đó để tới quầy thiết yếu.\n\nThông tin nào sau đây **củng cố** dự đoán của quản lý nhiều nhất?",
+                                           "choices":  [
+                                                           "Phần lớn khách của M đều mua mặt hàng thiết yếu mỗi lần ghé, và họ thường mua thêm món ngoài dự định khi nhìn thấy trên đường đi.",
+                                                           "Khách mua đồ thiết yếu thường đã có danh sách và chỉ mua đúng những món trong danh sách.",
+                                                           "Các mặt hàng thiết yếu chiếm hơn một nửa doanh thu của M.",
+                                                           "Nhiều siêu thị lớn khác cũng đặt mặt hàng thiết yếu ở cuối cửa hàng.",
+                                                           "Chi phí di chuyển hàng hóa trong kho của M tăng sau khi đổi vị trí."
+                                                       ],
+                                           "answer":  "A",
+                                           "explain":  {
+                                                           "dang":  "Củng cố dự đoán.",
+                                                           "ketluan":  "Khách đi ngang quầy không thiết yếu → doanh thu các mặt hàng đó tăng.",
+                                                           "lohong":  "Cần chứng minh khách thật sự mua thêm khi đi ngang.",
+                                                           "dapan":  "(A) nối thẳng hai vế: khách nào cũng đi qua quầy và hay mua thêm. (B) làm yếu. (C), (E) không liên quan. (D) chỉ là việc người khác làm, không chứng minh hiệu quả."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V3",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "CR · Giả định",
+                                           "stem":  "Một công ty giao hàng thay 40 xe máy xăng bằng xe máy điện. Giám đốc nói: “Chi phí vận hành mỗi tháng của chúng ta sẽ giảm, vì tiền sạc điện cho mỗi km rẻ hơn nhiều so với tiền xăng.”\n\nLập luận của giám đốc dựa vào giả định nào sau đây?",
+                                           "choices":  [
+                                                           "Giá xăng sẽ tăng trong năm tới.",
+                                                           "Xe máy điện chạy nhanh hơn xe máy xăng.",
+                                                           "Mọi nhân viên giao hàng đều thích xe điện hơn xe xăng.",
+                                                           "Các khoản chi khác của xe điện, như thay pin và bảo dưỡng, không lớn hơn phần tiền nhiên liệu tiết kiệm được.",
+                                                           "Xe điện được sạc ngay tại kho của công ty."
+                                                       ],
+                                           "answer":  "D",
+                                           "explain":  {
+                                                           "dang":  "Tìm giả định cần thiết (phủ định để kiểm tra).",
+                                                           "ketluan":  "Đổi sang xe điện → tổng chi phí vận hành giảm.",
+                                                           "lohong":  "Lập luận chỉ so sánh nhiên liệu, bỏ qua các chi phí khác.",
+                                                           "dapan":  "(D). Phủ định: chi phí pin và bảo dưỡng lớn hơn khoản tiết kiệm → tổng chi phí không giảm → lập luận sụp. (A), (B), (C) không cần. (E) chỉ ảnh hưởng thuận tiện, không quyết định kết luận."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V4",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "CR · Lỗi lập luận",
+                                           "stem":  "Một nghiên cứu cho thấy những người dùng liên tục một ứng dụng thiền hơn 30 ngày ngủ ngon hơn những người khác. Nhà phát triển ứng dụng kết luận: “Dùng ứng dụng giúp cải thiện giấc ngủ.”\n\nLập luận trên mắc lỗi nào sau đây?",
+                                           "choices":  [
+                                                           "Xem điều kiện cần là điều kiện đủ.",
+                                                           "Rút ra kết luận chung từ một mẫu quá nhỏ.",
+                                                           "Dựa vào ý kiến của người không có chuyên môn.",
+                                                           "Dùng một từ với hai nghĩa khác nhau trong cùng lập luận.",
+                                                           "Cho rằng một tương quan là nhân quả mà không loại trừ khả năng những người ngủ ngon vốn dễ duy trì thói quen dùng ứng dụng hơn."
+                                                       ],
+                                           "answer":  "E",
+                                           "explain":  {
+                                                           "dang":  "Tìm lỗ hổng lập luận (flaw).",
+                                                           "ketluan":  "Người dùng ứng dụng lâu ngủ ngon → ứng dụng cải thiện giấc ngủ.",
+                                                           "lohong":  "Nhân quả có thể đảo ngược: người ngủ ngon mới có sức duy trì thói quen (chọn lọc), hoặc cả hai do yếu tố thứ ba.",
+                                                           "dapan":  "(E) đúng. (A), (C), (D) không xảy ra trong đoạn. (B) đoạn không nói cỡ mẫu nhỏ."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V5",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "passage":  "p1",
+                                           "chude":  "RC · Ý chính",
+                                           "stem":  "Ý chính của đoạn văn là gì?",
+                                           "choices":  [
+                                                           "Chính sách mua điện giá cao là sai lầm và nên bãi bỏ ngay.",
+                                                           "Điện mặt trời áp mái có lợi nhưng tạo ra chi phí vận hành lưới mà chính sách phải xử lý, và các giải pháp đều có đánh đổi.",
+                                                           "Pin lưu trữ giải quyết hoàn toàn vấn đề biến động của điện mặt trời.",
+                                                           "Các nhà máy điện truyền thống sẽ sớm bị thay thế hoàn toàn bằng điện mặt trời.",
+                                                           "Hộ gia đình không nên lắp điện mặt trời áp mái."
+                                                       ],
+                                           "answer":  "B",
+                                           "explain":  {
+                                                           "dang":  "RC, ý chính.",
+                                                           "ketluan":  "Đoạn 1 nêu lợi ích, đoạn 2 nêu chi phí ẩn, đoạn 3 nêu giải pháp và đánh đổi.",
+                                                           "lohong":  "Bẫy: đáp án quá mạnh (“sai lầm”, “hoàn toàn”, “không nên”).",
+                                                           "dapan":  "(B) bao quát cả ba đoạn với giọng điệu vừa phải."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V6",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "passage":  "p1",
+                                           "chude":  "RC · Chi tiết",
+                                           "stem":  "Theo đoạn 2, vì sao điện mặt trời áp mái làm tăng chi phí vận hành lưới?",
+                                           "choices":  [
+                                                           "Vì pin mặt trời hỏng nhanh hơn dự kiến.",
+                                                           "Vì điện mặt trời có chất lượng điện kém hơn điện truyền thống.",
+                                                           "Vì hộ gia đình không trả tiền điện.",
+                                                           "Vì sản lượng biến động mạnh trong ngày buộc các nhà máy truyền thống phải tăng giảm công suất nhanh.",
+                                                           "Vì các hộ lắp pin mặt trời dùng nhiều điện hơn các hộ khác."
+                                                       ],
+                                           "answer":  "D",
+                                           "explain":  {
+                                                           "dang":  "RC, câu hỏi chi tiết.",
+                                                           "ketluan":  "Buổi trưa điện áp mái dư, chiều tối sụt giảm → nhà máy truyền thống phải tăng công suất gấp.",
+                                                           "lohong":  "Các đáp án khác đưa ra nguyên nhân không có trong đoạn.",
+                                                           "dapan":  "(D) nêu đúng cơ chế trong đoạn 2."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V7",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "passage":  "p1",
+                                           "chude":  "RC · Suy luận",
+                                           "stem":  "Thông tin trong đoạn văn ủng hộ nhất cho nhận định nào sau đây?",
+                                           "choices":  [
+                                                           "Các hộ lắp pin mặt trời không phải chịu bất kỳ chi phí nào cho lưới điện.",
+                                                           "Điện mặt trời luôn rẻ hơn điện truyền thống.",
+                                                           "Số hộ lắp đặt tăng nhanh không tự nó chứng minh chính sách có lợi cho toàn hệ thống điện.",
+                                                           "Chính sách giảm giá mua điện chắc chắn làm tăng số hộ lắp đặt.",
+                                                           "Nhu cầu điện của hộ gia đình cao nhất vào buổi trưa."
+                                                       ],
+                                           "answer":  "C",
+                                           "explain":  {
+                                                           "dang":  "RC, suy luận (ý được ủng hộ).",
+                                                           "ketluan":  "Đoạn 1 coi số hộ tăng là thành công, đoạn 2 chỉ ra chi phí ẩn chia cho mọi khách hàng.",
+                                                           "lohong":  "Bẫy: chọn nhận định không có trong đoạn hoặc ngược lại với đoạn.",
+                                                           "dapan":  "(C) đúng. (B) không được nói. (A) trái với đoạn 2. (D) đoạn 3 nói giảm giá có thể làm chậm lắp đặt. (E) đoạn nói nhu cầu buổi trưa thấp."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V8",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "passage":  "p1",
+                                           "chude":  "RC · Làm yếu",
+                                           "stem":  "Thông tin nào sau đây, nếu đúng, làm yếu nhất nhận định ở đoạn 3 rằng pin lưu trữ giảm áp lực lên lưới?",
+                                           "choices":  [
+                                                           "Phần lớn hộ có pin cài đặt mặc định để xả điện lên lưới vào buổi trưa và dùng điện lưới vào buổi tối.",
+                                                           "Pin lưu trữ làm tăng chi phí đầu tư ban đầu của mỗi hộ.",
+                                                           "Giá pin lưu trữ giảm đều trong những năm gần đây.",
+                                                           "Nhiều hộ không lắp pin mặt trời vì mái nhà không đủ nắng.",
+                                                           "Các nước đã điều chỉnh chính sách đều giảm giá mua điện."
+                                                       ],
+                                           "answer":  "A",
+                                           "explain":  {
+                                                           "dang":  "RC, làm yếu một nhận định trong đoạn.",
+                                                           "ketluan":  "Pin lưu trữ giúp dùng điện tại chỗ vào buổi tối → giảm áp lực lên lưới.",
+                                                           "lohong":  "Nếu pin được cài để vẫn đẩy điện lên lưới buổi trưa và lấy điện lưới buổi tối, áp lực không giảm.",
+                                                           "dapan":  "(A) đánh vào đúng cơ chế. (B) đã được đoạn nêu, không làm yếu nhận định về lưới. (C), (D), (E) không liên quan đến áp lực lên lưới."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V9",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "CR · Suy luận",
+                                           "stem":  "Mọi mẫu máy tính xách tay cao cấp của hãng Z đều có pin thay được. Không mẫu máy nào của Z có pin thay được lại có vỏ nhôm nguyên khối.\n\nNếu hai nhận định trên đều đúng, nhận định nào sau đây **chắc chắn đúng**?",
+                                           "choices":  [
+                                                           "Mọi mẫu máy không phải cao cấp của Z đều có vỏ nhôm nguyên khối.",
+                                                           "Hãng Z không sản xuất mẫu máy nào có vỏ nhôm nguyên khối.",
+                                                           "Mọi mẫu máy có pin thay được của Z đều là mẫu cao cấp.",
+                                                           "Có ít nhất một mẫu máy cao cấp của Z có vỏ nhôm nguyên khối.",
+                                                           "Không mẫu máy cao cấp nào của Z có vỏ nhôm nguyên khối."
+                                                       ],
+                                           "answer":  "E",
+                                           "explain":  {
+                                                           "dang":  "Suy luận logic (must be true).",
+                                                           "ketluan":  "Cao cấp → pin thay được; pin thay được → không vỏ nhôm.",
+                                                           "lohong":  "Nối chuỗi: cao cấp → pin thay được → không vỏ nhôm.",
+                                                           "dapan":  "(E) là hệ quả trực tiếp. (A) và (C) đảo chiều mệnh đề. (D) trái với kết luận. (B) quá mạnh: mẫu không cao cấp vẫn có thể có vỏ nhôm."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V10",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "CR · Boldface",
+                                           "stem":  "Một số nhà kinh tế cho rằng tăng lương tối thiểu làm giảm việc làm. **Tuy nhiên, khi so sánh các quận giáp ranh thuộc hai bang có mức lương tối thiểu khác nhau, nhiều nghiên cứu không thấy khác biệt đáng kể về số việc làm.** Một số người phản bác rằng các quận giáp ranh có thể khác với phần còn lại của nền kinh tế. **Do đó, kết quả từ các quận giáp ranh chưa đủ để kết luận về tác động của lương tối thiểu trên cả nước.**\n\nHai phần in đậm đóng vai trò nào trong lập luận?",
+                                           "choices":  [
+                                                           "Phần đầu là kết luận của lập luận; phần sau là bằng chứng ủng hộ kết luận đó.",
+                                                           "Phần đầu là bằng chứng chống lại một quan điểm đã nêu; phần sau là kết luận mà lập luận đưa ra.",
+                                                           "Phần đầu là quan điểm mà lập luận bác bỏ; phần sau là bằng chứng bác bỏ quan điểm đó.",
+                                                           "Phần đầu là quan điểm mà lập luận ủng hộ; phần sau là phản bác quan điểm đó.",
+                                                           "Cả hai phần đều là bằng chứng ủng hộ cùng một kết luận."
+                                                       ],
+                                           "answer":  "B",
+                                           "explain":  {
+                                                           "dang":  "Boldface: xác định vai trò của từng phần.",
+                                                           "ketluan":  "Kết luận của đoạn là câu cuối (chưa đủ để kết luận).",
+                                                           "lohong":  "Phần đầu là dữ kiện nghiên cứu đi ngược quan điểm “tăng lương làm giảm việc làm”.",
+                                                           "dapan":  "(B). Phần đầu là bằng chứng chống quan điểm ban đầu; phần sau chứa chữ “Do đó” nên là kết luận. (A) đảo vai trò. (C) phần sau không bác bỏ quan điểm. (D), (E) sai về vai trò."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V11",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "CR · Nghịch lý",
+                                           "stem":  "Sau khi nhà hàng K tăng giá các món ăn 10%, số khách mỗi tuần của K vẫn **tăng** 8%.\n\nThông tin nào sau đây giúp **giải thích** nhất cho sự việc trên?",
+                                           "choices":  [
+                                                           "Cùng thời điểm tăng giá, K mở dịch vụ giao hàng và nhận đơn từ những khu vực xa mà trước đây K không phục vụ.",
+                                                           "Khách của K đông nhất vào cuối tuần.",
+                                                           "Giá nguyên liệu mà K nhập vào tăng 12% trong cùng thời gian.",
+                                                           "Lợi nhuận của K giảm trong quý đó.",
+                                                           "Nhiều khách cho rằng giá mới hơi cao."
+                                                       ],
+                                           "answer":  "A",
+                                           "explain":  {
+                                                           "dang":  "Giải quyết nghịch lý.",
+                                                           "ketluan":  "Giá tăng nhưng khách vẫn tăng.",
+                                                           "lohong":  "Cần một yếu tố làm tăng lượng khách đủ mạnh bù lại giá cao.",
+                                                           "dapan":  "(A) mở thêm nguồn khách mới. (C) giải thích vì sao tăng giá, không giải thích khách tăng. (B) không liên quan. (D) kết quả sau, không giải thích. (E) làm nghịch lý nặng hơn."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V12",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "CR · Đánh giá",
+                                           "stem":  "Công ty bảo hiểm Y thấy những khách hàng tham gia lớp lái xe an toàn do công ty tổ chức có tỉ lệ yêu cầu bồi thường thấp hơn 25% so với khách không tham gia. Y quyết định giảm phí bảo hiểm cho người tham gia lớp, vì tin rằng lớp học làm giảm rủi ro tai nạn.\n\nTrả lời câu hỏi nào sau đây là **hữu ích nhất** để đánh giá quyết định của Y?",
+                                           "choices":  [
+                                                           "Lớp học kéo dài bao nhiêu giờ?",
+                                                           "Học phí của lớp là bao nhiêu?",
+                                                           "Có bao nhiêu khách hàng đã tham gia lớp?",
+                                                           "Khách hàng đăng ký lớp có vốn đã lái xe cẩn thận hơn các khách hàng khác từ trước khi học hay không?",
+                                                           "Các công ty bảo hiểm khác có tổ chức lớp tương tự không?"
+                                                       ],
+                                           "answer":  "D",
+                                           "explain":  {
+                                                           "dang":  "Đánh giá lập luận (evaluate): hỏi câu có thể đổi hướng kết luận.",
+                                                           "ketluan":  "Lớp học → rủi ro giảm.",
+                                                           "lohong":  "Có thể người cẩn thận vốn dễ đăng ký lớp (chọn lọc), không phải lớp làm họ cẩn thận.",
+                                                           "dapan":  "(D). Nếu “có”, giảm bồi thường là do khách vốn cẩn thận → lập luận yếu; nếu “không”, lập luận mạnh. Các câu còn lại không đổi hướng kết luận."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V13",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "chude":  "CR · Kết luận chính",
+                                           "stem":  "Nhiều người cho rằng làm việc nhóm luôn tốt hơn làm việc độc lập. Thực ra, với các nhiệm vụ cần tập trung sâu như viết mã phức tạp, làm việc độc lập thường hiệu quả hơn, vì sự gián đoạn từ đồng nghiệp làm đứt mạch suy nghĩ. Vì vậy, quản lý nên để nhân viên tự chọn lúc nào làm việc nhóm, lúc nào làm việc độc lập, thay vì bắt tất cả họp nhóm hằng ngày.\n\nKết luận chính của đoạn văn là gì?",
+                                           "choices":  [
+                                                           "Làm việc nhóm luôn tốt hơn làm việc độc lập.",
+                                                           "Làm việc độc lập thường hiệu quả hơn với các nhiệm vụ cần tập trung sâu.",
+                                                           "Quản lý nên để nhân viên tự chọn lúc làm việc nhóm và lúc làm việc độc lập.",
+                                                           "Sự gián đoạn từ đồng nghiệp làm đứt mạch suy nghĩ.",
+                                                           "Họp nhóm hằng ngày làm giảm năng suất của mọi nhân viên."
+                                                       ],
+                                           "answer":  "C",
+                                           "explain":  {
+                                                           "dang":  "Tìm kết luận chính.",
+                                                           "ketluan":  "Câu có “Vì vậy” ở cuối là kết luận: quản lý nên cho nhân viên tự chọn.",
+                                                           "lohong":  "Bẫy: chọn kết luận trung gian hoặc tiền đề.",
+                                                           "dapan":  "(C). (A) là quan điểm bị bác bỏ. (B) là kết luận trung gian dùng để ủng hộ (C). (D) là tiền đề. (E) quá mạnh (“mọi nhân viên”)."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V14",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "passage":  "p2",
+                                           "chude":  "RC · Mục đích đoạn",
+                                           "stem":  "Đoạn 2 chủ yếu nhằm mục đích gì?",
+                                           "choices":  [
+                                                           "Chứng minh mô hình mua chung luôn rẻ hơn siêu thị.",
+                                                           "Mô tả cách một nhóm mua chung thu tiền.",
+                                                           "Kêu gọi nông dân bán trực tiếp cho cư dân.",
+                                                           "So sánh giá của nhiều nông trại khác nhau.",
+                                                           "Chỉ ra nguyên nhân khiến mô hình mua chung khó mở rộng khi số hộ tăng."
+                                                       ],
+                                           "answer":  "E",
+                                           "explain":  {
+                                                           "dang":  "RC, mục đích của một đoạn.",
+                                                           "ketluan":  "Đoạn 2 mở đầu bằng “Song mô hình này gặp khó khăn khi nhóm mở rộng”, rồi giải thích.",
+                                                           "lohong":  "Bẫy: đáp án chỉ khớp một chi tiết nhỏ.",
+                                                           "dapan":  "(E) khớp với toàn đoạn. (A) trái với đoạn. (C), (D) không được bàn. (B) chỉ là chi tiết."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V15",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "passage":  "p2",
+                                           "chude":  "RC · Suy luận",
+                                           "stem":  "Thông tin trong đoạn văn ủng hộ nhất cho nhận định nào sau đây?",
+                                           "choices":  [
+                                                           "Chi phí nhân công có thể làm mất bớt lợi thế về giá của mô hình mua chung.",
+                                                           "Siêu thị luôn bán thực phẩm với giá cao hơn nông trại.",
+                                                           "Nhóm mua chung có trên 100 hộ luôn phải đóng cửa.",
+                                                           "Mọi nhóm mua chung đều thuê người trả lương.",
+                                                           "Nông dân không muốn bán cho các nhóm lớn."
+                                                       ],
+                                           "answer":  "A",
+                                           "explain":  {
+                                                           "dang":  "RC, suy luận.",
+                                                           "ketluan":  "Đoạn 2: thuê người làm thì lương làm giá mỗi sản phẩm tăng, thu hẹp lợi thế so với siêu thị.",
+                                                           "lohong":  "Bẫy: đáp án quá mạnh (“luôn”, “mọi”).",
+                                                           "dapan":  "(A) là nhận định đúng với đoạn. (B), (C), (D), (E) đoạn không nói hoặc nói “nhiều nhóm” chứ không phải “mọi”."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V16",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "passage":  "p2",
+                                           "chude":  "RC · Hàm ý",
+                                           "stem":  "Đoạn 3 hàm ý điều gì về giải pháp chia nhỏ nhóm?",
+                                           "choices":  [
+                                                           "Nó loại bỏ hoàn toàn khó khăn của mô hình mua chung.",
+                                                           "Nó giảm tải công việc cho từng tình nguyện viên nhưng chuyển một phần khó khăn sang khâu phối hợp giữa các nhóm.",
+                                                           "Nó làm tăng đáng kể giá mỗi sản phẩm.",
+                                                           "Nó chỉ dùng được ở những chung cư có trên một tòa nhà.",
+                                                           "Nó khiến nông trại không còn nhận đơn lớn."
+                                                       ],
+                                           "answer":  "B",
+                                           "explain":  {
+                                                           "dang":  "RC, hàm ý.",
+                                                           "ketluan":  "Đoạn 3: giữ khối lượng công việc ở mức làm được nhưng đòi hỏi phối hợp giữa các nhóm.",
+                                                           "lohong":  "Bẫy: nói cách làm “hoàn toàn” giải quyết, hoặc thêm chi tiết không có.",
+                                                           "dapan":  "(B). (A) quá mạnh. (C) đoạn không nói giá tăng vì chia nhỏ. (D), (E) không có trong đoạn."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V17",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "CR · Làm yếu",
+                                           "stem":  "Một trường dạy nghề công bố: “90% học viên khóa Excel nâng cao có việc làm trong vòng 3 tháng sau khi học xong. Vì vậy, học khóa của chúng tôi giúp bạn tìm được việc làm nhanh chóng.”\n\nThông tin nào sau đây **làm yếu** nhất lập luận của trường?",
+                                           "choices":  [
+                                                           "Nhiều học viên đánh giá khóa học là hữu ích.",
+                                                           "Trường vừa mở thêm một cơ sở mới.",
+                                                           "Khóa Excel nâng cao có học phí cao hơn khóa cơ bản.",
+                                                           "Hầu hết học viên khóa này đã có việc làm khi đăng ký và chỉ học để thăng tiến trong công việc hiện tại.",
+                                                           "Một số nhà tuyển dụng đánh giá cao kỹ năng Excel."
+                                                       ],
+                                           "answer":  "D",
+                                           "explain":  {
+                                                           "dang":  "Làm yếu: chỉ ra kết quả không do khóa học.",
+                                                           "ketluan":  "90% có việc sau khóa → khóa giúp tìm việc nhanh.",
+                                                           "lohong":  "Nếu họ đã có việc từ trước thì tỉ lệ 90% không nói gì về việc khóa giúp tìm việc.",
+                                                           "dapan":  "(D). (A), (E) hơi củng cố. (C), (B) không liên quan."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V18",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "CR · Củng cố",
+                                           "stem":  "Một giáo sư cho rằng việc yêu cầu sinh viên làm bài kiểm tra ngắn ở đầu mỗi buổi học làm tăng điểm thi cuối kỳ. Ông so sánh hai lớp: lớp có kiểm tra đầu giờ có điểm cuối kỳ trung bình cao hơn lớp không có 0,8 điểm.\n\nThông tin nào sau đây **củng cố** nhất kết luận của giáo sư?",
+                                           "choices":  [
+                                                           "Sinh viên lớp có kiểm tra đầu giờ nói rằng họ thích cách học này.",
+                                                           "Lớp có kiểm tra đầu giờ có sĩ số đông hơn.",
+                                                           "Hai lớp có điểm đầu vào trung bình tương đương nhau và cùng làm một đề thi cuối kỳ do cùng một giáo sư giảng.",
+                                                           "Bài kiểm tra ngắn chỉ chiếm 10% điểm môn học.",
+                                                           "Nhiều trường đại học khác cũng áp dụng bài kiểm tra đầu giờ."
+                                                       ],
+                                           "answer":  "C",
+                                           "explain":  {
+                                                           "dang":  "Củng cố nhân quả: loại trừ nguyên nhân khác (so sánh công bằng).",
+                                                           "ketluan":  "Kiểm tra đầu giờ → điểm cuối kỳ cao hơn.",
+                                                           "lohong":  "Hai lớp có thể khác nhau về trình độ, người dạy, đề thi.",
+                                                           "dapan":  "(C) làm hai nhóm tương đương → chênh lệch dễ do kiểm tra đầu giờ. (A) chỉ là sở thích. (B), (D) không liên quan. (E) dựa trên số đông."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V19",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "CR · Giả định",
+                                           "stem":  "Công ty phần mềm F nhận thấy nhân viên mới tham gia chương trình “bạn đồng hành” (một nhân viên cũ kèm cặp trong 3 tháng đầu) có tỉ lệ nghỉ việc trong năm đầu thấp hơn. Vì vậy F dự định mở rộng chương trình cho **tất cả** nhân viên mới để giảm tỉ lệ nghỉ việc chung của công ty.\n\nDự định của F dựa vào giả định nào sau đây?",
+                                           "choices":  [
+                                                           "Nhân viên mới đều muốn được kèm cặp.",
+                                                           "Nhân viên cũ đều muốn làm “bạn đồng hành”.",
+                                                           "Chi phí của chương trình thấp hơn chi phí tuyển người mới thay thế.",
+                                                           "Tỉ lệ nghỉ việc của F cao hơn mức trung bình ngành.",
+                                                           "Chương trình có hiệu quả giữ chân với những nhân viên mới chưa từng tham gia, tương tự như với nhóm đã tham gia."
+                                                       ],
+                                           "answer":  "E",
+                                           "explain":  {
+                                                           "dang":  "Giả định khi mở rộng từ một nhóm sang tất cả.",
+                                                           "ketluan":  "Mở rộng chương trình cho mọi nhân viên mới → tỉ lệ nghỉ việc chung giảm.",
+                                                           "lohong":  "Nhóm đã tham gia có thể là nhóm tự nguyện, tích cực hơn nhóm còn lại.",
+                                                           "dapan":  "(E). Phủ định: chương trình không có tác dụng với nhóm còn lại → mở rộng không giảm nghỉ việc → lập luận sụp. (C) về chi phí, không phải điều kiện của kết luận về tỉ lệ nghỉ việc."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V20",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "chude":  "CR · Suy luận định lượng",
+                                           "stem":  "Trong số khách hàng của công ty T, 70% đã dùng dịch vụ A và 50% đã dùng dịch vụ B.\n\nNhận định nào sau đây **chắc chắn đúng**?",
+                                           "choices":  [
+                                                           "Đúng 20% khách hàng dùng cả hai dịch vụ.",
+                                                           "Ít nhất 20% khách hàng dùng cả hai dịch vụ.",
+                                                           "Nhiều nhất 30% khách hàng chỉ dùng dịch vụ A.",
+                                                           "Hơn một nửa số khách hàng dùng dịch vụ B.",
+                                                           "Số khách chỉ dùng B nhiều hơn số khách chỉ dùng A."
+                                                       ],
+                                           "answer":  "B",
+                                           "explain":  {
+                                                           "dang":  "Suy luận từ số liệu phần trăm (tập hợp).",
+                                                           "ketluan":  "Hai nhóm A và B cộng lại là 120% \u003e 100%, nên chắc chắn có phần chung.",
+                                                           "lohong":  "Phần chung nhỏ nhất xảy ra khi mọi khách đều dùng ít nhất một dịch vụ: 70 + 50 − 100 = 20%. Nếu có khách không dùng dịch vụ nào thì phần chung còn lớn hơn.",
+                                                           "dapan":  "(B) đúng: cả hai ≥ 20%. (A) sai vì chưa chắc đúng 20% (có thể nhiều hơn). (C) sai: số khách chỉ dùng A = 70% − (cả hai) có thể tới 50%. (D) sai: B chỉ đúng 50%, không hơn một nửa. (E) sai: chỉ B = 50% − (cả hai) luôn nhỏ hơn chỉ A = 70% − (cả hai)."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V21",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "passage":  "p3",
+                                           "chude":  "RC · Ý chính",
+                                           "stem":  "Ý chính của đoạn văn là gì?",
+                                           "choices":  [
+                                                           "Tự động hóa kho thường chuyển dịch công việc hơn là cắt giảm, nhưng lợi ích không đến đều với mọi người lao động.",
+                                                           "Robot sẽ sớm thay thế hoàn toàn nhân viên kho.",
+                                                           "Nhân viên lớn tuổi luôn không thể làm việc cùng robot.",
+                                                           "Các kho cần dừng đưa robot vào vận hành.",
+                                                           "Robot kém hiệu quả hơn con người trong mọi tác vụ."
+                                                       ],
+                                           "answer":  "A",
+                                           "explain":  {
+                                                           "dang":  "RC, ý chính.",
+                                                           "ketluan":  "Đoạn 1: việc làm chuyển dịch; đoạn 2: lý do; đoạn 3: không phải ai cũng được lợi.",
+                                                           "lohong":  "Bẫy: quá mạnh (“hoàn toàn”, “luôn”, “mọi tác vụ”).",
+                                                           "dapan":  "(A) bao quát cả ba đoạn."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V22",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "passage":  "p3",
+                                           "chude":  "RC · Chi tiết",
+                                           "stem":  "Theo đoạn 2, vì sao khối lượng đơn bất thường tăng sau khi kho dùng robot?",
+                                           "choices":  [
+                                                           "Vì robot gây ra nhiều lỗi đóng gói.",
+                                                           "Vì robot không đọc được nhãn nào.",
+                                                           "Vì nhân viên kho cố tình tạo đơn bất thường.",
+                                                           "Vì nhờ robot, kho xử lý được nhiều đơn hơn nên số đơn bất thường cũng nhiều hơn.",
+                                                           "Vì khách hàng đặt hàng với những món lạ hơn."
+                                                       ],
+                                           "answer":  "D",
+                                           "explain":  {
+                                                           "dang":  "RC, chi tiết.",
+                                                           "ketluan":  "“Nhờ robot làm nhanh hơn, kho xử lý được nhiều đơn hơn, và khối lượng đơn bất thường cũng tăng theo.”",
+                                                           "lohong":  "Các đáp án khác nêu nguyên nhân không có trong đoạn.",
+                                                           "dapan":  "(D)."
+                                                       }
+                                       },
+                                       {
+                                           "id":  "V23",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "passage":  "p3",
+                                           "chude":  "RC · Làm yếu",
+                                           "stem":  "Thông tin nào sau đây, nếu đúng, làm yếu nhất nhận định ở đoạn 3 rằng kết quả tích cực về tổng số việc làm có thể che giấu khó khăn của nhóm nhân viên lớn tuổi, ít được đào tạo lại?",
+                                           "choices":  [
+                                                           "Nhân viên trẻ chuyển sang công việc mới nhanh hơn nhân viên lớn tuổi.",
+                                                           "Công việc vận hành robot có mức lương cao hơn công việc nhặt hàng.",
+                                                           "Các công ty đã cung cấp đào tạo lại miễn phí và hơn 90% nhân viên lớn tuổi hoàn thành khóa học rồi chuyển sang công việc mới.",
+                                                           "Một số kho vẫn chưa đưa robot vào sử dụng.",
+                                                           "Số đơn bất thường dự kiến sẽ tiếp tục tăng."
+                                                       ],
+                                           "answer":  "C",
+                                           "explain":  {
+                                                           "dang":  "RC, làm yếu nhận định trong đoạn.",
+                                                           "ketluan":  "Nhóm lớn tuổi ít được đào tạo lại có thể không chuyển sang được công việc mới.",
+                                                           "lohong":  "Nếu hầu hết nhóm này được đào tạo lại và chuyển việc thành công thì khó khăn không còn bị che giấu.",
+                                                           "dapan":  "(C) đánh thẳng vào nhóm được nói tới. (A) củng cố. (B), (D), (E) không liên quan đến khả năng chuyển việc của nhóm lớn tuổi."
+                                                       }
+                                       }
+                                   ]
+                     },
+                     {
+                         "key":  "DI",
+                         "ten":  "Data Insights",
+                         "phut":  45,
+                         "ghichu":  "Đề đủ độ dài GMAT Focus: 20 câu, 45 phút (Data Sufficiency, Two-Part, Table Analysis, Graphics Interpretation, Multi-Source). Được dùng máy tính. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+                         "data":  {
+                                      "ta1":  {
+                                                  "kind":  "table",
+                                                  "title":  "Doanh thu của 5 chi nhánh (tỷ đồng)",
+                                                  "head":  [
+                                                               "Chi nhánh",
+                                                               "Năm 2025",
+                                                               "Năm 2026"
+                                                           ],
+                                                  "rows":  [
+                                                               [
+                                                                   "Hà Nội",
+                                                                   "40",
+                                                                   "48"
+                                                               ],
+                                                               [
+                                                                   "Đà Nẵng",
+                                                                   "25",
+                                                                   "26"
+                                                               ],
+                                                               [
+                                                                   "TP. Hồ Chí Minh",
+                                                                   "60",
+                                                                   "66"
+                                                               ],
+                                                               [
+                                                                   "Cần Thơ",
+                                                                   "20",
+                                                                   "25"
+                                                               ],
+                                                               [
+                                                                   "Hải Phòng",
+                                                                   "15",
+                                                                   "18"
+                                                               ]
+                                                           ],
+                                                  "note":  "Tổng 2025 = 160 tỷ; tổng 2026 = 183 tỷ."
+                                              },
+                                      "ta2":  {
+                                                  "kind":  "table",
+                                                  "title":  "Phương tiện đi làm của 200 nhân viên",
+                                                  "head":  [
+                                                               "Phương tiện",
+                                                               "Số nhân viên",
+                                                               "Thời gian đi làm trung bình (phút)"
+                                                           ],
+                                                  "rows":  [
+                                                               [
+                                                                   "Xe máy",
+                                                                   "90",
+                                                                   "25"
+                                                               ],
+                                                               [
+                                                                   "Ô tô",
+                                                                   "30",
+                                                                   "40"
+                                                               ],
+                                                               [
+                                                                   "Xe buýt",
+                                                                   "50",
+                                                                   "45"
+                                                               ],
+                                                               [
+                                                                   "Đi bộ hoặc xe đạp",
+                                                                   "30",
+                                                                   "10"
+                                                               ]
+                                                           ],
+                                                  "note":  "Tổng số nhân viên = 200."
+                                              },
+                                      "ta3":  {
+                                                  "kind":  "table",
+                                                  "title":  "Tình hình nhập và bán của 4 mặt hàng",
+                                                  "head":  [
+                                                               "Mặt hàng",
+                                                               "Số lượng nhập",
+                                                               "Số lượng bán",
+                                                               "Giá bán (nghìn đồng)"
+                                                           ],
+                                                  "rows":  [
+                                                               [
+                                                                   "A",
+                                                                   "200",
+                                                                   "150",
+                                                                   "80"
+                                                               ],
+                                                               [
+                                                                   "B",
+                                                                   "120",
+                                                                   "120",
+                                                                   "150"
+                                                               ],
+                                                               [
+                                                                   "C",
+                                                                   "300",
+                                                                   "210",
+                                                                   "50"
+                                                               ],
+                                                               [
+                                                                   "D",
+                                                                   "80",
+                                                                   "40",
+                                                                   "220"
+                                                               ]
+                                                           ],
+                                                  "note":  "Số hàng còn tồn = số nhập − số bán."
+                                              },
+                                      "c3":  {
+                                                 "kind":  "bars",
+                                                 "title":  "Doanh thu theo quý năm 2026",
+                                                 "bars":  [
+                                                              [
+                                                                  "Quý 1",
+                                                                  12
+                                                              ],
+                                                              [
+                                                                  "Quý 2",
+                                                                  15
+                                                              ],
+                                                              [
+                                                                  "Quý 3",
+                                                                  18
+                                                              ],
+                                                              [
+                                                                  "Quý 4",
+                                                                  30
+                                                              ]
+                                                          ],
+                                                 "unit":  " tỷ"
+                                             },
+                                      "c4":  {
+                                                 "kind":  "bars",
+                                                 "title":  "Cơ cấu nguồn vốn của công ty V",
+                                                 "bars":  [
+                                                              [
+                                                                  "Vốn chủ sở hữu",
+                                                                  35
+                                                              ],
+                                                              [
+                                                                  "Vay ngân hàng",
+                                                                  30
+                                                              ],
+                                                              [
+                                                                  "Trái phiếu",
+                                                                  20
+                                                              ],
+                                                              [
+                                                                  "Nguồn khác",
+                                                                  15
+                                                              ]
+                                                          ],
+                                                 "unit":  "%"
+                                             },
+                                      "c5":  {
+                                                 "kind":  "bars",
+                                                 "title":  "Số lượt khách hàng mỗi năm (nghìn lượt)",
+                                                 "bars":  [
+                                                              [
+                                                                  "2022",
+                                                                  50
+                                                              ],
+                                                              [
+                                                                  "2023",
+                                                                  60
+                                                              ],
+                                                              [
+                                                                  "2024",
+                                                                  54
+                                                              ],
+                                                              [
+                                                                  "2025",
+                                                                  72
+                                                              ],
+                                                              [
+                                                                  "2026",
+                                                                  90
+                                                              ]
+                                                          ],
+                                                 "unit":  " nghìn"
+                                             },
+                                      "t4":  {
+                                                 "kind":  "table",
+                                                 "title":  "Ba gói đào tạo kỹ năng cho nhân viên",
+                                                 "head":  [
+                                                              "Gói",
+                                                              "Học phí mỗi người (triệu đồng)",
+                                                              "Số giờ học"
+                                                          ],
+                                                 "rows":  [
+                                                              [
+                                                                  "A",
+                                                                  "6",
+                                                                  "40"
+                                                              ],
+                                                              [
+                                                                  "B",
+                                                                  "9",
+                                                                  "72"
+                                                              ],
+                                                              [
+                                                                  "C",
+                                                                  "16",
+                                                                  "120"
+                                                              ]
+                                                          ],
+                                                 "note":  "Mỗi nhân viên chỉ học một gói."
+                                             },
+                                      "t5":  {
+                                                 "kind":  "table",
+                                                 "title":  "Ba phương án thuê văn phòng",
+                                                 "head":  [
+                                                              "Phương án",
+                                                              "Diện tích (m²)",
+                                                              "Tiền thuê (triệu đồng/tháng)",
+                                                              "Phí quản lý (triệu đồng/tháng)"
+                                                          ],
+                                                 "rows":  [
+                                                              [
+                                                                  "X",
+                                                                  "80",
+                                                                  "40",
+                                                                  "4"
+                                                              ],
+                                                              [
+                                                                  "Y",
+                                                                  "100",
+                                                                  "48",
+                                                                  "6"
+                                                              ],
+                                                              [
+                                                                  "Z",
+                                                                  "120",
+                                                                  "66",
+                                                                  "3"
+                                                              ]
+                                                          ],
+                                                 "note":  "Chi phí hằng tháng = tiền thuê + phí quản lý."
+                                             }
+                                  },
+                         "items":  [
+                                       {
+                                           "id":  "DI1",
+                                           "type":  "ds",
+                                           "kho":  2,
+                                           "chude":  "DS · Bội của 12",
+                                           "stem":  "Số nguyên dương n có phải là bội của 12 không?",
+                                           "s1":  "n chia hết cho 4 và n chia hết cho 3.",
+                                           "s2":  "n chia hết cho 6.",
+                                           "answer":  "A",
+                                           "explain":  "(1) 4 và 3 nguyên tố cùng nhau → n chia hết cho 12 → đủ. (2) n = 6 (không phải bội của 12) và n = 12 (là bội) → không đủ. Đáp án A."
+                                       },
+                                       {
+                                           "id":  "DI2",
+                                           "type":  "ds",
+                                           "kho":  2,
+                                           "chude":  "DS · Giá trị của x",
+                                           "stem":  "Giá trị của số thực x là bao nhiêu?",
+                                           "s1":  "x² = 9.",
+                                           "s2":  "x³ = −27.",
+                                           "answer":  "B",
+                                           "explain":  "(1) x = 3 hoặc −3 → không đủ. (2) x³ = −27 chỉ có một nghiệm thực x = −3 → đủ. Đáp án B."
+                                       },
+                                       {
+                                           "id":  "DI3",
+                                           "type":  "ds",
+                                           "kho":  2,
+                                           "chude":  "DS · Tỉ lệ và tổng",
+                                           "stem":  "Lớp 9A có bao nhiêu học sinh nữ?",
+                                           "s1":  "Tỉ lệ học sinh nam : nữ của lớp là 3 : 2.",
+                                           "s2":  "Lớp có 40 học sinh.",
+                                           "answer":  "C",
+                                           "explain":  "(1) chỉ cho tỉ lệ, không biết tổng → không đủ. (2) chỉ cho tổng → không đủ. Cả hai: nữ = 40 × 2/5 = 16 → đủ. Đáp án C."
+                                       },
+                                       {
+                                           "id":  "DI4",
+                                           "type":  "ds",
+                                           "kho":  2,
+                                           "chude":  "DS · Điểm trung bình",
+                                           "stem":  "Điểm trung bình của 5 bài kiểm tra của Nam là bao nhiêu?",
+                                           "s1":  "Tổng điểm của 5 bài là 40.",
+                                           "s2":  "Điểm trung bình của 4 bài đầu là 7 và bài thứ năm được 12 điểm.",
+                                           "answer":  "D",
+                                           "explain":  "(1) 40/5 = 8 → đủ. (2) Tổng = 4·7 + 12 = 40 → trung bình 8 → đủ. Mỗi dữ kiện riêng đều đủ. Đáp án D."
+                                       },
+                                       {
+                                           "id":  "DI5",
+                                           "type":  "twopart",
+                                           "kho":  2,
+                                           "chude":  "Two-part · Tích và tổng",
+                                           "stem":  "Hai số nguyên dương có tích bằng 36 và tổng bằng 13.\n\nChọn số nhỏ hơn và số lớn hơn.",
+                                           "cols":  [
+                                                        "Số nhỏ",
+                                                        "Số lớn"
+                                                    ],
+                                           "options":  [
+                                                           "2",
+                                                           "3",
+                                                           "4",
+                                                           "6",
+                                                           "9",
+                                                           "12"
+                                                       ],
+                                           "answer":  [
+                                                          "4",
+                                                          "9"
+                                                      ],
+                                           "explain":  "Tìm hai số có tích 36 và tổng 13: 4 × 9 = 36 và 4 + 9 = 13. Bẫy: 3 × 12 có tích 36 nhưng tổng 15."
+                                       },
+                                       {
+                                           "id":  "DI6",
+                                           "type":  "twopart",
+                                           "kho":  2,
+                                           "chude":  "Two-part · Giảm giá",
+                                           "stem":  "Một chiếc áo được giảm giá 25%, giá sau giảm là 90 nghìn đồng.\n\nChọn giá ban đầu và số tiền được giảm (nghìn đồng).",
+                                           "cols":  [
+                                                        "Giá ban đầu",
+                                                        "Số tiền được giảm"
+                                                    ],
+                                           "options":  [
+                                                           "22,5",
+                                                           "30",
+                                                           "67,5",
+                                                           "90",
+                                                           "120",
+                                                           "150"
+                                                       ],
+                                           "answer":  [
+                                                          "120",
+                                                          "30"
+                                                      ],
+                                           "explain":  "Giá sau giảm = 75% giá gốc → giá gốc = 90 ÷ 0,75 = 120. Số tiền giảm = 120 − 90 = 30. Bẫy: 25% của 90 = 22,5."
+                                       },
+                                       {
+                                           "id":  "DI7",
+                                           "type":  "blanks",
+                                           "kho":  2,
+                                           "data":  "c3",
+                                           "chude":  "Đọc biểu đồ",
+                                           "stem":  "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+                                           "blanks":  [
+                                                          {
+                                                              "label":  "Quý có mức tăng **phần trăm** so với quý trước lớn nhất là",
+                                                              "options":  [
+                                                                              "Quý 2",
+                                                                              "Quý 3",
+                                                                              "Quý 4"
+                                                                          ],
+                                                              "answer":  "Quý 4"
+                                                          },
+                                                          {
+                                                              "label":  "Doanh thu quý 4 chiếm khoảng bao nhiêu phần trăm doanh thu cả năm",
+                                                              "options":  [
+                                                                              "30%",
+                                                                              "35%",
+                                                                              "40%",
+                                                                              "45%"
+                                                                          ],
+                                                              "answer":  "40%"
+                                                          }
+                                                      ],
+                                           "explain":  "(1) Quý 2: 3/12 = 25%; quý 3: 3/15 = 20%; quý 4: 12/18 ≈ 66,7% → Quý 4. (2) Tổng 75 tỷ; 30/75 = 40%."
+                                       },
+                                       {
+                                           "id":  "DI8",
+                                           "type":  "tf",
+                                           "kho":  2,
+                                           "data":  "ta1",
+                                           "chude":  "Phân tích bảng",
+                                           "stem":  "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+                                           "statements":  [
+                                                              "Hà Nội là chi nhánh có mức tăng doanh thu theo phần trăm cao nhất.",
+                                                              "Tổng doanh thu năm 2026 của 5 chi nhánh tăng hơn 12% so với năm 2025.",
+                                                              "Doanh thu năm 2026 của TP. Hồ Chí Minh chiếm hơn một phần ba tổng doanh thu năm 2026."
+                                                          ],
+                                           "answer":  [
+                                                          "S",
+                                                          "D",
+                                                          "D"
+                                                      ],
+                                           "explain":  "(a) Hà Nội +20%, Đà Nẵng +4%, HCM +10%, Cần Thơ +25%, Hải Phòng +20% → cao nhất là Cần Thơ → Sai. (b) 183/160 = 1,144 → +14,4% \u003e 12% → Đúng. (c) 66/183 ≈ 36,1% \u003e 33,3% → Đúng."
+                                       },
+                                       {
+                                           "id":  "DI9",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "data":  "t4",
+                                           "chude":  "Multi-source · Chi phí mỗi giờ",
+                                           "stem":  "Dựa vào bảng, gói đào tạo nào có học phí **tính trên mỗi giờ học** thấp nhất?",
+                                           "choices":  [
+                                                           "Gói A",
+                                                           "Gói C",
+                                                           "Gói B",
+                                                           "Gói B và gói C bằng nhau",
+                                                           "Không đủ thông tin"
+                                                       ],
+                                           "answer":  "C",
+                                           "explain":  "A: 6/40 = 0,15; B: 9/72 = 0,125; C: 16/120 ≈ 0,133 → thấp nhất là B."
+                                       },
+                                       {
+                                           "id":  "DI10",
+                                           "type":  "mc",
+                                           "kho":  2,
+                                           "data":  "t5",
+                                           "chude":  "Multi-source · Chi phí mỗi m²",
+                                           "stem":  "Dựa vào bảng, phương án thuê văn phòng nào có chi phí hằng tháng (tiền thuê + phí quản lý) **tính trên mỗi m²** thấp nhất?",
+                                           "choices":  [
+                                                           "Phương án X",
+                                                           "Phương án Y",
+                                                           "Phương án Z",
+                                                           "X và Y bằng nhau",
+                                                           "Y và Z bằng nhau"
+                                                       ],
+                                           "answer":  "B",
+                                           "explain":  "X: 44/80 = 0,55; Y: 54/100 = 0,54; Z: 69/120 = 0,575 → thấp nhất là Y."
+                                       },
+                                       {
+                                           "id":  "DI11",
+                                           "type":  "tf",
+                                           "kho":  3,
+                                           "data":  "ta2",
+                                           "chude":  "Phân tích bảng",
+                                           "stem":  "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+                                           "statements":  [
+                                                              "Thời gian đi làm trung bình của toàn bộ 200 nhân viên đúng bằng 30 phút.",
+                                                              "Tổng thời gian đi làm của nhóm đi xe buýt lớn hơn tổng thời gian đi làm của nhóm đi xe máy.",
+                                                              "Nếu bỏ nhóm đi bộ hoặc xe đạp, thời gian đi làm trung bình của 170 người còn lại lớn hơn 34 phút."
+                                                          ],
+                                           "answer":  [
+                                                          "D",
+                                                          "S",
+                                                          "S"
+                                                      ],
+                                           "explain":  "(a) (90·25 + 30·40 + 50·45 + 30·10)/200 = (2250 + 1200 + 2250 + 300)/200 = 6000/200 = 30 → Đúng. (b) Xe buýt 50·45 = 2250; xe máy 90·25 = 2250 → bằng nhau → Sai. (c) (6000 − 300)/170 = 5700/170 ≈ 33,5 \u003c 34 → Sai."
+                                       },
+                                       {
+                                           "id":  "DI12",
+                                           "type":  "blanks",
+                                           "kho":  3,
+                                           "data":  "c4",
+                                           "chude":  "Đọc biểu đồ",
+                                           "stem":  "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+                                           "blanks":  [
+                                                          {
+                                                              "label":  "Vay ngân hàng và trái phiếu chiếm tổng cộng",
+                                                              "options":  [
+                                                                              "45%",
+                                                                              "50%",
+                                                                              "55%",
+                                                                              "65%"
+                                                                          ],
+                                                              "answer":  "50%"
+                                                          },
+                                                          {
+                                                              "label":  "Nếu tổng nguồn vốn là 80 tỷ đồng, vốn chủ sở hữu bằng",
+                                                              "options":  [
+                                                                              "24 tỷ",
+                                                                              "28 tỷ",
+                                                                              "30 tỷ",
+                                                                              "35 tỷ"
+                                                                          ],
+                                                              "answer":  "28 tỷ"
+                                                          }
+                                                      ],
+                                           "explain":  "(1) 30% + 20% = 50%. (2) 35% × 80 = 28 tỷ. Bẫy: 35 tỷ (lấy 35 mà quên là phần trăm)."
+                                       },
+                                       {
+                                           "id":  "DI13",
+                                           "type":  "blanks",
+                                           "kho":  3,
+                                           "data":  "c5",
+                                           "chude":  "Đọc biểu đồ",
+                                           "stem":  "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+                                           "blanks":  [
+                                                          {
+                                                              "label":  "Số lượt khách năm 2026 cao hơn năm 2022 là",
+                                                              "options":  [
+                                                                              "60%",
+                                                                              "70%",
+                                                                              "80%",
+                                                                              "90%"
+                                                                          ],
+                                                              "answer":  "80%"
+                                                          },
+                                                          {
+                                                              "label":  "Năm duy nhất có lượt khách giảm so với năm trước có mức giảm khoảng",
+                                                              "options":  [
+                                                                              "5%",
+                                                                              "10%",
+                                                                              "12%",
+                                                                              "15%"
+                                                                          ],
+                                                              "answer":  "10%"
+                                                          }
+                                                      ],
+                                           "explain":  "(1) (90 − 50)/50 = 80%. (2) Chỉ 2024 giảm: (60 − 54)/60 = 10%. Bẫy: lấy 6/54 ≈ 11%."
+                                       },
+                                       {
+                                           "id":  "DI14",
+                                           "type":  "twopart",
+                                           "kho":  3,
+                                           "chude":  "Two-part · Phương trình bậc hai",
+                                           "stem":  "Xét phương trình x² − 3x − 10 = 0.\n\nChọn nghiệm âm và nghiệm dương của phương trình.",
+                                           "cols":  [
+                                                        "Nghiệm âm",
+                                                        "Nghiệm dương"
+                                                    ],
+                                           "options":  [
+                                                           "−5",
+                                                           "−2",
+                                                           "2",
+                                                           "3",
+                                                           "5"
+                                                       ],
+                                           "answer":  [
+                                                          "−2",
+                                                          "5"
+                                                      ],
+                                           "explain":  "x² − 3x − 10 = (x − 5)(x + 2) = 0 → x = 5 hoặc x = −2. Kiểm tra tổng = 3, tích = −10. Bẫy: −5 và 2 cũng có tích −10 nhưng tổng −3."
+                                       },
+                                       {
+                                           "id":  "DI15",
+                                           "type":  "twopart",
+                                           "kho":  3,
+                                           "chude":  "Two-part · Hai chặng đường",
+                                           "stem":  "Một xe đi quãng đường theo hai chặng trong tổng cộng 3 giờ, với vận tốc trung bình cả quãng đường là 60 km/h. Chặng 1 kéo dài 2 giờ với vận tốc 50 km/h.\n\nChọn quãng đường của chặng 2 (km) và vận tốc trên chặng 2 (km/h).",
+                                           "cols":  [
+                                                        "Quãng đường chặng 2 (km)",
+                                                        "Vận tốc chặng 2 (km/h)"
+                                                    ],
+                                           "options":  [
+                                                           "60",
+                                                           "70",
+                                                           "80",
+                                                           "90",
+                                                           "100"
+                                                       ],
+                                           "answer":  [
+                                                          "80",
+                                                          "80"
+                                                      ],
+                                           "explain":  "Tổng quãng đường = 60 × 3 = 180 km. Chặng 1 = 50 × 2 = 100 km → chặng 2 dài 80 km trong 1 giờ → vận tốc 80 km/h. Hai cột có thể chọn cùng một dòng."
+                                       },
+                                       {
+                                           "id":  "DI16",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "data":  "t4",
+                                           "chude":  "Multi-source · Ngân sách",
+                                           "stem":  "Công ty có ngân sách đào tạo 120 triệu đồng. Mỗi nhân viên được gửi đi học **phải học ít nhất 50 giờ**. Nếu cả nhóm cùng chọn **một** gói duy nhất, số nhân viên tối đa công ty có thể gửi đi học là bao nhiêu?",
+                                           "choices":  [
+                                                           "7",
+                                                           "10",
+                                                           "13",
+                                                           "15",
+                                                           "20"
+                                                       ],
+                                           "answer":  "C",
+                                           "explain":  "Gói A chỉ 40 giờ \u003c 50 → loại. Gói B (72 giờ): 120/9 = 13,3 → 13 người. Gói C (120 giờ): 120/16 = 7,5 → 7 người. Tối đa 13 người."
+                                       },
+                                       {
+                                           "id":  "DI17",
+                                           "type":  "mc",
+                                           "kho":  3,
+                                           "data":  "t5",
+                                           "chude":  "Multi-source · Chi phí 12 tháng",
+                                           "stem":  "Nếu thuê 12 tháng, chênh lệch giữa tổng chi phí (tiền thuê + phí quản lý) của phương án **đắt nhất** và phương án **rẻ nhất** là bao nhiêu?",
+                                           "choices":  [
+                                                           "120 triệu đồng",
+                                                           "180 triệu đồng",
+                                                           "240 triệu đồng",
+                                                           "300 triệu đồng",
+                                                           "360 triệu đồng"
+                                                       ],
+                                           "answer":  "D",
+                                           "explain":  "Mỗi tháng: X = 44, Y = 54, Z = 69 triệu. Đắt nhất Z: 69 × 12 = 828; rẻ nhất X: 44 × 12 = 528. Chênh = 300 triệu. Bẫy: chọn theo chi phí trên m² (Y rẻ nhất) thay vì tổng chi phí."
+                                       },
+                                       {
+                                           "id":  "DI18",
+                                           "type":  "tf",
+                                           "kho":  3,
+                                           "data":  "ta3",
+                                           "chude":  "Phân tích bảng",
+                                           "stem":  "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+                                           "statements":  [
+                                                              "Chỉ có đúng một mặt hàng được bán hết.",
+                                                              "Mặt hàng có giá bán cao nhất cũng là mặt hàng có doanh thu cao nhất.",
+                                                              "Số hàng còn tồn của mặt hàng C bằng tổng số hàng còn tồn của mặt hàng A và mặt hàng D."
+                                                          ],
+                                           "answer":  [
+                                                          "D",
+                                                          "S",
+                                                          "D"
+                                                      ],
+                                           "explain":  "(a) Bán/nhập: A 150/200, B 120/120, C 210/300, D 40/80 → chỉ B bán hết → Đúng. (b) Giá cao nhất là D (220) nhưng doanh thu D = 8.800 \u003c B = 18.000 → Sai. (c) Tồn C = 90; tồn A + D = 50 + 40 = 90 → Đúng."
+                                       },
+                                       {
+                                           "id":  "DI19",
+                                           "type":  "ds",
+                                           "kho":  3,
+                                           "chude":  "DS · Dấu của tích",
+                                           "stem":  "Có phải xy \u003e 0 không?",
+                                           "s1":  "x + y \u003e 0.",
+                                           "s2":  "x − y \u003e 0.",
+                                           "answer":  "E",
+                                           "explain":  "Cả hai cho x \u003e |y|, tức x \u003e 0 và −x \u003c y \u003c x. Khi x = 3, y = 1 thì xy \u003e 0; khi x = 3, y = −1 thì xy \u003c 0 → không đủ ngay cả khi kết hợp. Đáp án E."
+                                       },
+                                       {
+                                           "id":  "DI20",
+                                           "type":  "ds",
+                                           "kho":  3,
+                                           "chude":  "DS · Chia hết",
+                                           "stem":  "Cho a và b là các số nguyên dương. a/b có phải là một số nguyên không?",
+                                           "s1":  "a = b².",
+                                           "s2":  "a và b đều là số chẵn.",
+                                           "answer":  "A",
+                                           "explain":  "(1) a/b = b² / b = b là số nguyên → đủ. (2) a = 4, b = 2 → 2 (nguyên); a = 2, b = 4 → 0,5 (không nguyên) → không đủ. Đáp án A."
+                                       }
+                                   ]
+                     }
+                 ]
+}

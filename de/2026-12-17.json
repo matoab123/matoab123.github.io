@@ -1,0 +1,710 @@
+{
+"id": "2026-12-17",
+"so": 2,
+"ngay": "17/12/2026",
+"sections": [
+{
+"key": "Q",
+"ten": "Toán",
+"ten_en": "Quantitative",
+"phut": 21,
+"ghichu": "Không dùng máy tính. Đọc kỹ chữ in đậm.",
+"items": [
+{
+"id": "Q1",
+"type": "mc",
+"kho": 2,
+"chude": "Phần trăm tăng giảm",
+"stem": "Giá một chiếc áo tăng 20%, sau đó giảm 20% so với giá vừa tăng. Giá cuối cùng so với giá ban đầu thay đổi thế nào?",
+"choices": [
+"Giảm 20%",
+"Giảm 4%",
+"Giảm 2%",
+"Không đổi",
+"Tăng 4%"
+],
+"answer": "B",
+"explain": "Gọi giá ban đầu là 100. Tăng 20% → 120. Giảm 20% của 120 là 24 → 96. So với 100 là giảm 4%. Bẫy: nghĩ tăng 20% rồi giảm 20% là “không đổi”. Lần giảm tính trên số lớn hơn nên mất nhiều hơn."
+},
+{
+"id": "Q2",
+"type": "mc",
+"kho": 2,
+"chude": "Hệ phương trình (bài toán vé)",
+"stem": "Vé người lớn giá 120 nghìn đồng, vé trẻ em giá 70 nghìn đồng. Một nhóm 12 người trả tổng cộng 1.140 nghìn đồng. Nhóm có bao nhiêu **trẻ em**?",
+"choices": [
+"3",
+"4",
+"5",
+"6",
+"8"
+],
+"answer": "D",
+"explain": "Giả sử cả 12 người đều là người lớn: 12 × 120 = 1.440. Số tiền dư ra so với thực tế: 1.440 − 1.140 = 300. Mỗi trẻ em rẻ hơn 50, nên số trẻ em = 300 ÷ 50 = 6. Kiểm tra: 6 × 120 + 6 × 70 = 720 + 420 = 1.140."
+},
+{
+"id": "Q3",
+"type": "mc",
+"kho": 2,
+"chude": "Bất đẳng thức, giá trị lớn nhất",
+"stem": "Nếu −3 ≤ x ≤ 2 và −1 ≤ y ≤ 4, thì giá trị **lớn nhất** của x² − y là bao nhiêu?",
+"choices": [
+"3",
+"5",
+"8",
+"9",
+"10"
+],
+"answer": "E",
+"explain": "Muốn x² − y lớn nhất: x² lớn nhất và y nhỏ nhất. x² lớn nhất khi x = −3 (x² = 9), không phải khi x = 2. y nhỏ nhất là −1. Vậy 9 − (−1) = 10. Bẫy: lấy x = 2 vì “2 là số lớn nhất” → ra 5."
+},
+{
+"id": "Q4",
+"type": "mc",
+"kho": 2,
+"chude": "Pha loãng dung dịch",
+"stem": "Một dung dịch 40 lít chứa 25% muối. Cần thêm bao nhiêu lít **nước** để nồng độ muối còn 20%?",
+"choices": [
+"5",
+"10",
+"12",
+"15",
+"20"
+],
+"answer": "B",
+"explain": "Lượng muối không đổi: 25% × 40 = 10 lít. Để 10 lít muối chiếm 20%, tổng dung dịch phải là 10 ÷ 0,2 = 50 lít. Cần thêm 50 − 40 = 10 lít nước."
+},
+{
+"id": "Q5",
+"type": "mc",
+"kho": 2,
+"chude": "Số nguyên liên tiếp",
+"stem": "Tổng của 5 số nguyên liên tiếp là 85. Số **lớn nhất** trong 5 số đó là bao nhiêu?",
+"choices": [
+"17",
+"18",
+"19",
+"20",
+"21"
+],
+"answer": "C",
+"explain": "Với các số liên tiếp, số ở giữa bằng trung bình cộng: 85 ÷ 5 = 17. Năm số là 15, 16, 17, 18, 19. Số lớn nhất là 19. Bẫy: chọn 17 là số ở giữa."
+},
+{
+"id": "Q6",
+"type": "mc",
+"kho": 3,
+"chude": "Vận tốc trung bình",
+"stem": "Một người đi từ A đến B với vận tốc 40 km/h và quay về từ B đến A với vận tốc 60 km/h. Vận tốc trung bình của **cả quãng đường đi và về** là bao nhiêu?",
+"choices": [
+"44 km/h",
+"45 km/h",
+"48 km/h",
+"50 km/h",
+"52 km/h"
+],
+"answer": "C",
+"explain": "Vận tốc trung bình = tổng quãng đường ÷ tổng thời gian, không phải trung bình cộng hai vận tốc. Giả sử AB = 120 km: đi mất 3 giờ, về mất 2 giờ. Tổng 240 km trong 5 giờ → 48 km/h. Bẫy: (40 + 60) ÷ 2 = 50."
+},
+{
+"id": "Q7",
+"type": "mc",
+"kho": 3,
+"chude": "Tính chẵn lẻ, chia hết",
+"stem": "Có bao nhiêu số nguyên dương n ≤ 50 sao cho n² − 1 chia hết cho 8?",
+"choices": [
+"10",
+"12",
+"20",
+"24",
+"25"
+],
+"answer": "E",
+"explain": "n² − 1 = (n − 1)(n + 1). Nếu n chẵn thì n² − 1 lẻ, không chia hết cho 8. Nếu n lẻ thì n − 1 và n + 1 là hai số chẵn liên tiếp, một trong hai chia hết cho 4, nên tích chia hết cho 2 × 4 = 8. Vậy mọi số lẻ từ 1 đến 49 đều thỏa (n = 1 cho 0, cũng chia hết cho 8): 25 số."
+},
+{
+"id": "Q8",
+"type": "mc",
+"kho": 3,
+"chude": "Tổ hợp “ít nhất”",
+"stem": "Cần chọn 3 người từ một nhóm gồm 5 nam và 4 nữ sao cho có **ít nhất** 1 nữ. Có bao nhiêu cách chọn?",
+"choices": [
+"40",
+"64",
+"70",
+"74",
+"84"
+],
+"answer": "D",
+"explain": "Dùng phần bù: tổng số cách chọn 3 từ 9 người là C(9,3) = 84. Số cách chọn toàn nam: C(5,3) = 10. Có ít nhất 1 nữ: 84 − 10 = 74. Bẫy: 84 là chưa trừ trường hợp toàn nam."
+},
+{
+"id": "Q9",
+"type": "mc",
+"kho": 3,
+"chude": "Trung bình và trung vị",
+"stem": "Tập hợp {2, 5, 8, 11, x} có trung bình cộng bằng trung vị. Biết x là số nguyên **lớn hơn 11**. Giá trị của x là bao nhiêu?",
+"choices": [
+"14",
+"16",
+"18",
+"20",
+"22"
+],
+"answer": "A",
+"explain": "Vì x > 11, khi sắp xếp ta có 2, 5, 8, 11, x nên trung vị là 8. Trung bình = (26 + x) ÷ 5 = 8 → 26 + x = 40 → x = 14."
+},
+{
+"id": "Q10",
+"type": "mc",
+"kho": 3,
+"chude": "Hình chữ nhật, hằng đẳng thức",
+"stem": "Một hình chữ nhật có chu vi 34 cm và đường chéo dài 13 cm. Diện tích hình chữ nhật là bao nhiêu cm²?",
+"choices": [
+"30",
+"48",
+"60",
+"84",
+"120"
+],
+"answer": "C",
+"explain": "Gọi hai cạnh là a, b: a + b = 17 và a² + b² = 13² = 169. Ta có (a + b)² = a² + b² + 2ab → 289 = 169 + 2ab → ab = 60. (Đó là hình 5 × 12.) Bẫy: dừng ở 2ab = 120."
+}
+]
+},
+{
+"key": "V",
+"ten": "Verbal",
+"ten_en": "Verbal",
+"phut": 20,
+"ghichu": "7 câu Lập luận (CR) + 3 câu Đọc hiểu (RC). Hôm nay tập trung Làm yếu, Làm mạnh, Giả định.",
+"passages": {
+"p1": [
+"(1) Khi làm việc từ xa trở nên phổ biến, nhiều doanh nghiệp lo ngại rằng nhân viên sẽ kém sáng tạo hơn vì thiếu những cuộc trò chuyện tình cờ ở văn phòng. Lo ngại này dựa trên quan sát rằng nhiều ý tưởng mới xuất hiện từ những trao đổi không được lên kế hoạch.",
+"(2) Một nghiên cứu trên hơn 1.400 kỹ sư cho thấy các nhóm động não hoàn toàn trực tuyến tạo ra ít ý tưởng mới hơn khoảng 15% so với các nhóm gặp mặt trực tiếp. Tuy nhiên, ở khâu chọn ý tưởng tốt nhất để triển khai, hai nhóm không có khác biệt đáng kể. Các tác giả cho rằng màn hình thu hẹp tầm nhìn của người tham gia: khi nhìn vào màn hình, con người tập trung hơn nhưng ít liên tưởng hơn.",
+"(3) Từ kết quả này, một số chuyên gia đề xuất mô hình kết hợp: dành các buổi gặp trực tiếp cho giai đoạn hình thành ý tưởng, còn việc phân tích và đánh giá có thể làm từ xa. Dù vậy, họ thừa nhận nghiên cứu chỉ khảo sát kỹ sư, nên chưa chắc kết quả đúng với mọi ngành nghề."
+]
+},
+"items": [
+{
+"id": "V1",
+"type": "mc",
+"kho": 2,
+"chude": "CR · Làm yếu (nhân quả)",
+"stem": "Từ khi quán ăn Lộc Phát đưa thực đơn lên một ứng dụng giao đồ ăn, doanh thu của quán tăng 40%. Chủ quán kết luận rằng việc lên ứng dụng là nguyên nhân khiến doanh thu tăng.\n\nĐiều nào sau đây, nếu đúng, làm **yếu** kết luận của chủ quán nhiều nhất?",
+"choices": [
+"Ứng dụng giao đồ ăn thu phí hoa hồng khá cao trên mỗi đơn.",
+"Quán Lộc Phát đã hoạt động hơn 10 năm.",
+"Cùng tháng quán lên ứng dụng, một trường đại học 8.000 sinh viên mở cơ sở mới ngay đối diện quán, và phần lớn doanh thu tăng thêm đến từ khách ăn tại chỗ.",
+"Nhiều khách đánh giá món ăn của quán 5 sao trên ứng dụng.",
+"Quán đã thay đổi một vài món trong thực đơn từ hai năm trước."
+],
+"answer": "C",
+"explain": {
+"dang": "Làm yếu kết luận nhân quả.",
+"ketluan": "Lên ứng dụng là nguyên nhân doanh thu tăng 40%.",
+"lohong": "Hai việc xảy ra cùng lúc chưa chắc là nhân quả; có thể có nguyên nhân khác.",
+"dapan": "(C) đưa ra nguyên nhân khác (trường đại học mới, khách ăn tại chỗ tăng) → làm yếu. (A) nói về lợi nhuận, không phải doanh thu. (D) hơi làm mạnh. (B), (E) không liên quan."
+}
+},
+{
+"id": "V2",
+"type": "mc",
+"kho": 2,
+"chude": "CR · Giả định",
+"stem": "Thành phố H dự định cấm xe máy đi vào khu trung tâm để giảm ô nhiễm không khí ở đó. Lập luận của thành phố: xe máy là nguồn phát thải lớn ở khu trung tâm, nên cấm xe máy sẽ làm ô nhiễm ở khu trung tâm giảm.\n\nLập luận trên dựa vào giả định nào sau đây?",
+"choices": [
+"Thành phố có đủ ngân sách để mở thêm tuyến xe buýt.",
+"Phần lớn người đang đi xe máy vào trung tâm sẽ không chuyển sang phương tiện thải ra lượng khí thải tương đương hoặc nhiều hơn.",
+"Xe máy là nguồn gây ô nhiễm không khí lớn nhất cả nước.",
+"Đa số người dân ủng hộ lệnh cấm.",
+"Ô nhiễm không khí ở trung tâm cao hơn ở ngoại thành."
+],
+"answer": "B",
+"explain": {
+"dang": "Tìm giả định. Mẹo: phủ định đáp án; nếu lập luận sụp thì đó là giả định.",
+"ketluan": "Cấm xe máy → ô nhiễm ở trung tâm giảm.",
+"lohong": "Người dân vẫn phải di chuyển; nếu họ đổi sang ô tô cá nhân thì khí thải có thể không giảm.",
+"dapan": "(B). Phủ định: “Phần lớn sẽ chuyển sang phương tiện thải nhiều hơn” → ô nhiễm không giảm → lập luận sụp. (C) quá rộng (cả nước). (A), (D), (E) phủ định đi lập luận vẫn đứng."
+}
+},
+{
+"id": "V3",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Làm mạnh (loại nguyên nhân khác)",
+"stem": "Ở công ty T, nhân viên đã tham gia khóa học quản lý thời gian có năng suất cao hơn 20% so với nhân viên chưa tham gia. Giám đốc nhân sự kết luận rằng khóa học giúp tăng năng suất và muốn bắt buộc mọi nhân viên tham gia.\n\nĐiều nào sau đây, nếu đúng, làm **mạnh** kết luận của giám đốc nhân sự nhiều nhất?",
+"choices": [
+"Khóa học là tự nguyện, và người đăng ký thường là những nhân viên vốn được đánh giá cao.",
+"Chi phí của khóa học khá thấp so với ngân sách đào tạo.",
+"Nhiều nhân viên cho biết họ thấy khóa học thú vị.",
+"Một số người đã tham gia khóa học vẫn có năng suất thấp.",
+"Trước khi khóa học bắt đầu, năng suất của nhóm sau này tham gia và nhóm không tham gia gần như bằng nhau."
+],
+"answer": "E",
+"explain": {
+"dang": "Làm mạnh kết luận nhân quả.",
+"ketluan": "Khóa học là nguyên nhân làm năng suất cao hơn.",
+"lohong": "Có thể người giỏi sẵn mới đăng ký học (tự chọn), nên chênh lệch có từ trước.",
+"dapan": "(E) cho thấy trước khóa học hai nhóm như nhau → chênh lệch xuất hiện sau khóa học → làm mạnh. (A) làm yếu (tự chọn). (B), (C) không nói về năng suất. (D) vài trường hợp lẻ không ảnh hưởng trung bình."
+}
+},
+{
+"id": "V4",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Làm yếu (số tuyệt đối và tỉ lệ)",
+"stem": "Năm nay, số vụ tai nạn liên quan đến xe đạp điện ở tỉnh K tăng 50% so với năm trước. Một nhà báo kết luận rằng đi xe đạp điện ở tỉnh K ngày càng nguy hiểm hơn.\n\nĐiều nào sau đây, nếu đúng, làm **yếu** kết luận của nhà báo nhiều nhất?",
+"choices": [
+"Số xe đạp điện đang lưu hành ở tỉnh K năm nay nhiều gấp đôi năm trước.",
+"Phần lớn người đi xe đạp điện ở tỉnh K là học sinh.",
+"Số vụ tai nạn ô tô ở tỉnh K năm nay cũng tăng.",
+"Nhiều vụ tai nạn xe đạp điện xảy ra vào giờ cao điểm.",
+"Các mẫu xe đạp điện bán ra năm nay có tốc độ tối đa cao hơn."
+],
+"answer": "A",
+"explain": {
+"dang": "Làm yếu; bẫy số tuyệt đối và tỉ lệ.",
+"ketluan": "Đi xe đạp điện nguy hiểm hơn (tức là rủi ro trên mỗi người đi tăng).",
+"lohong": "Số vụ tai nạn tăng có thể chỉ vì số người đi tăng; mức nguy hiểm phải xét trên tỉ lệ.",
+"dapan": "(A): số xe tăng 100% mà tai nạn chỉ tăng 50% → tai nạn trên mỗi xe giảm → làm yếu. (E) làm mạnh. (B), (C), (D) không liên quan đến tỉ lệ."
+}
+},
+{
+"id": "V5",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Giải thích nghịch lý",
+"stem": "Bệnh viện X có tỉ lệ bệnh nhân tử vong cao hơn bệnh viện Y, dù đội ngũ bác sĩ của X được giới chuyên môn đánh giá giỏi hơn của Y.\n\nĐiều nào sau đây, nếu đúng, giải thích tốt nhất hiện tượng trên?",
+"choices": [
+"Bệnh viện Y có nhiều giường bệnh hơn bệnh viện X.",
+"Bác sĩ của bệnh viện X công bố nhiều bài báo khoa học hơn.",
+"Bệnh viện X tiếp nhận phần lớn các ca bệnh nặng được chuyển đến từ những bệnh viện khác, trong đó có Y.",
+"Bệnh nhân của Y đánh giá cao thái độ phục vụ của nhân viên.",
+"Tỉ lệ tử vong ở cả hai bệnh viện đều giảm so với 10 năm trước."
+],
+"answer": "C",
+"explain": {
+"dang": "Giải thích nghịch lý (paradox): tìm điều khiến cả hai vế cùng đúng.",
+"ketluan": "Bác sĩ X giỏi hơn nhưng tỉ lệ tử vong ở X cao hơn.",
+"lohong": "So sánh tỉ lệ tử vong chỉ công bằng khi bệnh nhân hai nơi giống nhau.",
+"dapan": "(C): X nhận ca nặng hơn nên tỉ lệ tử vong cao dù bác sĩ giỏi → giải thích được. (A), (B), (D) không liên quan tỉ lệ tử vong. (E) nói về cả hai nên không giải thích chênh lệch."
+}
+},
+{
+"id": "V6",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Giả định (nhân quả ngược)",
+"stem": "Các thành phố có nhiều phòng tập thể dục tính trên đầu người thường có tỉ lệ béo phì thấp hơn. Vì vậy, nếu thành phố N xây thêm phòng tập, tỉ lệ béo phì ở N sẽ giảm.\n\nLập luận trên dựa vào giả định nào sau đây?",
+"choices": [
+"Thành phố N hiện có ít phòng tập hơn mức trung bình.",
+"Giá vé các phòng tập mới ở N sẽ rẻ.",
+"Béo phì chỉ do thiếu vận động gây ra.",
+"Ở những thành phố kể trên, nhiều phòng tập không chỉ đơn giản là hệ quả của việc người dân vốn đã sống lành mạnh.",
+"Mọi người dân thành phố N đều sẽ đến phòng tập."
+],
+"answer": "D",
+"explain": {
+"dang": "Tìm giả định trong lập luận nhân quả dựa trên tương quan.",
+"ketluan": "Xây thêm phòng tập → béo phì giảm.",
+"lohong": "Có thể ngược lại: dân vốn sống khỏe nên mới có nhiều phòng tập (nhân quả ngược). Lập luận phải giả định điều này không đúng hoàn toàn.",
+"dapan": "(D). Phủ định: “phòng tập chỉ là hệ quả của lối sống khỏe” → xây thêm cũng không làm giảm béo phì → lập luận sụp. (C), (E) quá mạnh (“chỉ”, “mọi”). (A), (B) không bắt buộc."
+}
+},
+{
+"id": "V7",
+"type": "mc",
+"kho": 2,
+"chude": "CR · Suy luận chắc chắn đúng",
+"stem": "Tất cả nhân viên được thăng chức năm nay đều có chứng chỉ ngoại ngữ. Một số nhân viên có chứng chỉ ngoại ngữ làm việc ở phòng Marketing. Không nhân viên nào của phòng Tài chính được thăng chức năm nay.\n\nNếu các thông tin trên đúng, điều nào sau đây **chắc chắn** đúng?",
+"choices": [
+"Một số nhân viên phòng Marketing được thăng chức năm nay.",
+"Nhân viên phòng Tài chính không có chứng chỉ ngoại ngữ.",
+"Mọi nhân viên có chứng chỉ ngoại ngữ đều được thăng chức.",
+"Không nhân viên Marketing nào bị từ chối thăng chức.",
+"Một nhân viên không có chứng chỉ ngoại ngữ thì không được thăng chức năm nay."
+],
+"answer": "E",
+"explain": {
+"dang": "Suy luận (must be true): chỉ chọn điều bắt buộc đúng theo dữ kiện.",
+"ketluan": "“Được thăng chức → có chứng chỉ”.",
+"lohong": "Bẫy là đảo ngược mệnh đề (“có chứng chỉ → được thăng chức”) hoặc suy ra điều chỉ có thể đúng.",
+"dapan": "(E) là mệnh đề phản đảo: không có chứng chỉ → không được thăng chức, luôn đúng. (C) là đảo ngược, sai. (A), (D) chỉ là có thể. (B) không suy ra được."
+}
+},
+{
+"id": "V8",
+"type": "mc",
+"kho": 2,
+"passage": "p1",
+"chude": "RC · Ý chính",
+"stem": "Đoạn văn chủ yếu nhằm",
+"choices": [
+"nêu một mối lo ngại, đưa ra bằng chứng cho thấy lo ngại đó chỉ đúng một phần, rồi giới thiệu một đề xuất kèm giới hạn của bằng chứng.",
+"chứng minh rằng làm việc từ xa kém hiệu quả ở mọi khâu của quá trình sáng tạo.",
+"so sánh khả năng sáng tạo của kỹ sư với các ngành nghề khác.",
+"bác bỏ hoàn toàn lo ngại rằng làm việc từ xa ảnh hưởng đến sự sáng tạo.",
+"hướng dẫn cách tổ chức một buổi động não hiệu quả."
+],
+"answer": "A",
+"explain": {
+"dang": "RC, ý chính: đáp án phải bao trùm cả 3 đoạn.",
+"ketluan": "Đoạn 1: lo ngại. Đoạn 2: nghiên cứu cho thấy đúng ở khâu tạo ý tưởng, không đúng ở khâu chọn ý tưởng. Đoạn 3: mô hình kết hợp và giới hạn của nghiên cứu.",
+"lohong": "Bẫy: đáp án quá mạnh (“mọi khâu”, “hoàn toàn”) hoặc chỉ đúng một chi tiết.",
+"dapan": "(A). (B) trái đoạn 2 (khâu chọn không khác biệt). (D) quá mạnh, vì khâu tạo ý tưởng có giảm. (C), (E) bài không làm."
+}
+},
+{
+"id": "V9",
+"type": "mc",
+"kho": 2,
+"passage": "p1",
+"chude": "RC · Chi tiết",
+"stem": "Theo đoạn (2), các nhóm động não trực tuyến khác các nhóm gặp trực tiếp ở điểm nào?",
+"choices": [
+"Chọn được ý tưởng kém hơn để triển khai.",
+"Kém tập trung hơn khi nhìn vào màn hình.",
+"Gồm ít kỹ sư hơn.",
+"Tạo ra ít ý tưởng mới hơn.",
+"Mất nhiều thời gian hơn để chọn ý tưởng."
+],
+"answer": "D",
+"explain": {
+"dang": "RC, chi tiết: tìm đúng câu trong bài.",
+"ketluan": "Đoạn 2: nhóm trực tuyến “tạo ra ít ý tưởng mới hơn khoảng 15%”.",
+"lohong": "Bẫy (A): bài nói khâu chọn ý tưởng không khác biệt. Bẫy (B): bài nói nhìn màn hình làm người ta tập trung hơn.",
+"dapan": "(D). (C), (E) bài không nhắc."
+}
+},
+{
+"id": "V10",
+"type": "mc",
+"kho": 3,
+"passage": "p1",
+"chude": "RC · Suy luận",
+"stem": "Thông tin trong đoạn văn ủng hộ mạnh nhất nhận định nào sau đây?",
+"choices": [
+"Nhóm gặp trực tiếp chọn được ý tưởng tốt hơn khoảng 15% so với nhóm trực tuyến.",
+"Với các nhóm kỹ sư, chuyển các buổi chọn phương án sang trực tuyến có lẽ không làm giảm chất lượng lựa chọn.",
+"Nhân viên ở mọi ngành nghề nên quay lại văn phòng toàn thời gian.",
+"Nhìn vào màn hình khiến con người kém tập trung hơn.",
+"Làm việc từ xa làm giảm chất lượng công việc phân tích."
+],
+"answer": "B",
+"explain": {
+"dang": "RC, suy luận: chọn điều được bài ủng hộ trực tiếp, không mở rộng quá phạm vi.",
+"ketluan": "Với kỹ sư, khâu chọn ý tưởng không khác biệt giữa trực tuyến và trực tiếp.",
+"lohong": "Bẫy: mở rộng ra mọi ngành (bài nói chưa chắc), đảo ngược chi tiết, hoặc gán con số sai chỗ.",
+"dapan": "(B) đúng phạm vi (kỹ sư, khâu chọn). (A) gán 15% sai khâu. (C) vượt phạm vi. (D) ngược bài (tập trung hơn). (E) bài không đo công việc phân tích."
+}
+}
+]
+},
+{
+"key": "DI",
+"ten": "Data Insights",
+"ten_en": "Data Insights",
+"phut": 23,
+"ghichu": "Được dùng máy tính. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+"items": [
+{
+"id": "DI1",
+"type": "ds",
+"kho": 2,
+"chude": "DS · Chẵn lẻ",
+"stem": "a và b là các số nguyên dương. a + b có phải là số chẵn không?",
+"s1": "a − b là số chẵn.",
+"s2": "ab là số lẻ.",
+"answer": "D",
+"explain": "(1): a − b chẵn ⇔ a, b cùng tính chẵn lẻ ⇔ a + b chẵn → đủ. (2): ab lẻ ⇔ cả a và b đều lẻ → a + b chẵn → đủ. Mỗi dữ kiện đều đủ → (D)."
+},
+{
+"id": "DI2",
+"type": "ds",
+"kho": 2,
+"chude": "DS · Bài toán bán hàng",
+"stem": "Một cửa hàng bán áo và quần. Hôm qua cửa hàng bán được bao nhiêu chiếc áo?",
+"s1": "Tổng tiền thu từ bán áo hôm qua là 2 triệu đồng, mỗi chiếc áo có giá 100 nghìn đồng.",
+"s2": "Số quần bán được hôm qua nhiều hơn số áo 10 chiếc.",
+"answer": "A",
+"explain": "(1): 2.000 ÷ 100 = 20 chiếc áo → đủ. (2): chỉ biết chênh lệch, không biết số cụ thể → không đủ. Đáp án (A)."
+},
+{
+"id": "DI3",
+"type": "ds",
+"kho": 3,
+"chude": "DS · Giá trị tuyệt đối",
+"stem": "x là số thực. |x − 2| < 3 có đúng không?",
+"s1": "x > 0.",
+"s2": "x < 4.",
+"answer": "C",
+"explain": "|x − 2| < 3 ⇔ −1 < x < 5. (1): x = 1 đúng, x = 10 sai → không đủ. (2): x = 1 đúng, x = −5 sai → không đủ. Gộp: 0 < x < 4 nằm trọn trong (−1; 5) → luôn đúng → (C)."
+},
+{
+"id": "DI4",
+"type": "ds",
+"kho": 3,
+"chude": "DS · Số nguyên tố",
+"stem": "n là số nguyên dương. n có phải là số nguyên tố không?",
+"s1": "n là số lẻ.",
+"s2": "n < 10.",
+"answer": "E",
+"explain": "Gộp (1) và (2): n ∈ {1, 3, 5, 7, 9}. n = 3 là số nguyên tố, n = 9 thì không (và 1 cũng không phải số nguyên tố). Vẫn chưa trả lời được → (E)."
+},
+{
+"id": "DI5",
+"type": "tf",
+"kho": 2,
+"data": "t1",
+"chude": "Phân tích bảng",
+"stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+"statements": [
+"Chi nhánh có tỉ lệ nhân viên trả lời khảo sát cao nhất là Đà Nẵng.",
+"Số người hài lòng ở Hà Nội bằng số người hài lòng ở TP.HCM.",
+"Chi nhánh có lương trung bình cao nhất cũng có tỉ lệ hài lòng cao nhất."
+],
+"answer": [
+"D",
+"D",
+"S"
+],
+"explain": "(a) Tỉ lệ trả lời: Hà Nội 160/200 = 80%, Đà Nẵng 72/80 = 90%, TP.HCM 80%, Cần Thơ 80%, Hải Phòng 75% → Đà Nẵng cao nhất → Đúng. (b) Hà Nội: 75% × 160 = 120; TP.HCM: 60% × 200 = 120 → Đúng. (c) Lương cao nhất là TP.HCM (16) nhưng tỉ lệ hài lòng cao nhất là Cần Thơ (80%) → Sai."
+},
+{
+"id": "DI6",
+"type": "tf",
+"kho": 3,
+"data": "t1",
+"chude": "Phân tích bảng",
+"stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+"statements": [
+"Hơn 2/3 tổng số người trả lời khảo sát cho biết họ hài lòng.",
+"Nếu mọi nhân viên Cần Thơ chưa trả lời đều không hài lòng, thì tỉ lệ hài lòng trên toàn bộ nhân viên Cần Thơ là 64%.",
+"Có đúng 2 chi nhánh có tỉ lệ hài lòng thấp hơn tỉ lệ hài lòng chung của tất cả người trả lời."
+],
+"answer": [
+"S",
+"D",
+"D"
+],
+"explain": "Số người hài lòng: HN 120, ĐN 36, HCM 120, CT 32, HP 63 → tổng 371 trên 562 người trả lời ≈ 66,0%. (a) 2/3 ≈ 66,7% → 66,0% chưa vượt → Sai (bẫy: rất sát). (b) 32 ÷ 50 = 64% → Đúng. (c) Thấp hơn 66,0%: Đà Nẵng (50%) và TP.HCM (60%) → đúng 2 → Đúng."
+},
+{
+"id": "DI7",
+"type": "blanks",
+"kho": 2,
+"data": "c1",
+"chude": "Đọc biểu đồ",
+"stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+"blanks": [
+{
+"label": "Trung bình mỗi tháng trong 6 tháng, cửa hàng có khoảng (nghìn đơn)",
+"options": [
+"17",
+"18",
+"19",
+"20"
+],
+"answer": "19"
+},
+{
+"label": "Tháng có mức tăng theo phần trăm so với tháng liền trước cao nhất là",
+"options": [
+"T2",
+"T3",
+"T5",
+"T6"
+],
+"answer": "T5"
+}
+],
+"explain": "(1) Tổng 12 + 15 + 18 + 15 + 24 + 30 = 114; 114 ÷ 6 = 19. (2) T2: +25%; T3: +20%; T4: giảm; T5: (24 − 15)/15 = +60%; T6: (30 − 24)/24 = +25% → T5. Bẫy: T6 có số đơn cao nhất nhưng mức tăng theo phần trăm thấp hơn vì nền đã lớn."
+},
+{
+"id": "DI8",
+"type": "blanks",
+"kho": 3,
+"data": "c2",
+"chude": "Đọc biểu đồ",
+"stem": "Tổng chi phí của dự án là 2,4 tỷ đồng, phân bổ như biểu đồ. Chọn đáp án cho từng chỗ trống.",
+"blanks": [
+{
+"label": "Chi phí Công nghệ nhiều hơn chi phí Marketing (triệu đồng)",
+"options": [
+"60",
+"120",
+"240",
+"480"
+],
+"answer": "120"
+},
+{
+"label": "Nếu cắt giảm 1/3 chi phí Nhân sự và giữ nguyên các khoản khác, tỉ trọng của Marketing trong tổng chi phí mới khoảng",
+"options": [
+"20%",
+"23,5%",
+"25%",
+"30%"
+],
+"answer": "23,5%"
+}
+],
+"explain": "(1) Chênh 25% − 20% = 5% × 2.400 = 120 triệu. (2) Nhân sự: 45% × 2.400 = 1.080 → giảm 1/3 còn 720, tức giảm 360. Tổng mới = 2.040. Marketing = 20% × 2.400 = 480 → 480 ÷ 2.040 ≈ 23,5%. Bẫy: giữ nguyên 20% vì quên tổng đã thay đổi."
+},
+{
+"id": "DI9",
+"type": "twopart",
+"kho": 2,
+"chude": "Two-part · Hệ phương trình",
+"stem": "Một công ty cần tuyển x nhân viên chính thức và y thực tập sinh, tổng cộng 10 người. Lương mỗi tháng: nhân viên chính thức 15 triệu đồng, thực tập sinh 5 triệu đồng. Tổng ngân sách lương mỗi tháng đúng bằng 110 triệu đồng.\n\nChọn **một** giá trị cho x và **một** giá trị cho y.",
+"cols": [
+"x",
+"y"
+],
+"options": [
+"3",
+"4",
+"5",
+"6",
+"7",
+"8"
+],
+"answer": [
+"6",
+"4"
+],
+"explain": "x + y = 10 và 15x + 5y = 110. Thay y = 10 − x: 15x + 50 − 5x = 110 → 10x = 60 → x = 6, y = 4. Kiểm tra: 90 + 20 = 110."
+},
+{
+"id": "DI10",
+"type": "twopart",
+"kho": 3,
+"chude": "Two-part · Giả định / Làm yếu",
+"stem": "Giám đốc kinh doanh: “Doanh số quý III giảm vì đội ngũ bán hàng thiếu động lực. Do đó, tăng thưởng hoa hồng sẽ giúp doanh số tăng trở lại.”\n\nChọn **một** điều là giả định của lập luận và **một** điều làm yếu lập luận nhiều nhất.",
+"cols": [
+"Giả định",
+"Làm yếu"
+],
+"options": [
+"Đội ngũ bán hàng gồm 25 người.",
+"Nhân viên bán hàng sẽ làm việc tích cực hơn nếu được thưởng hoa hồng cao hơn.",
+"Trong quý III, toàn ngành giảm doanh số tương tự do sức mua của thị trường yếu.",
+"Công ty bán chủ yếu cho khách hàng doanh nghiệp.",
+"Công ty có văn phòng tại ba thành phố."
+],
+"answer": [
+"Nhân viên bán hàng sẽ làm việc tích cực hơn nếu được thưởng hoa hồng cao hơn.",
+"Trong quý III, toàn ngành giảm doanh số tương tự do sức mua của thị trường yếu."
+],
+"explain": "Lập luận: thiếu động lực → doanh số giảm; tăng hoa hồng → hết thiếu động lực → doanh số tăng. Giả định: tiền thưởng thực sự làm nhân viên tích cực hơn (nếu không, kế hoạch vô ích). Làm yếu: toàn ngành cùng giảm vì thị trường yếu → nguyên nhân khác, không phải động lực. Ba ý còn lại không liên quan."
+}
+],
+"data": {
+"t1": {
+"kind": "table",
+"title": "Khảo sát hài lòng nhân viên năm 2026 của Công ty V",
+"head": [
+"Chi nhánh",
+"Số nhân viên",
+"Số người trả lời",
+"Tỉ lệ hài lòng*",
+"Lương TB (triệu đ)"
+],
+"rows": [
+[
+"Hà Nội",
+"200",
+"160",
+"75%",
+"15"
+],
+[
+"Đà Nẵng",
+"80",
+"72",
+"50%",
+"12"
+],
+[
+"TP.HCM",
+"250",
+"200",
+"60%",
+"16"
+],
+[
+"Cần Thơ",
+"50",
+"40",
+"80%",
+"11"
+],
+[
+"Hải Phòng",
+"120",
+"90",
+"70%",
+"13"
+]
+],
+"note": "*Tỉ lệ hài lòng tính trên số người trả lời khảo sát của chi nhánh."
+},
+"c1": {
+"kind": "bars",
+"title": "Số đơn hàng online của cửa hàng P, 6 tháng đầu năm (nghìn đơn)",
+"bars": [
+[
+"T1",
+12
+],
+[
+"T2",
+15
+],
+[
+"T3",
+18
+],
+[
+"T4",
+15
+],
+[
+"T5",
+24
+],
+[
+"T6",
+30
+]
+],
+"unit": ""
+},
+"c2": {
+"kind": "bars",
+"title": "Cơ cấu chi phí dự án (tổng 2,4 tỷ đồng)",
+"bars": [
+[
+"Nhân sự",
+45
+],
+[
+"Công nghệ",
+25
+],
+[
+"Marketing",
+20
+],
+[
+"Khác",
+10
+]
+],
+"unit": "%"
+}
+}
+}
+]
+}

@@ -1,0 +1,713 @@
+{
+"id": "2026-12-18",
+"so": 4,
+"ngay": "18/12/2026",
+"sections": [
+{
+"key": "Q",
+"ten": "Toán",
+"ten_en": "Quantitative",
+"phut": 21,
+"ghichu": "Không dùng máy tính. Đọc kỹ chữ in đậm.",
+"items": [
+{
+"id": "Q1",
+"type": "mc",
+"kho": 2,
+"chude": "Giảm giá liên tiếp",
+"stem": "Một chiếc áo được giảm giá 20%, sau đó giá mới lại được giảm tiếp 25%. So với giá ban đầu, giá cuối cùng đã giảm **tổng cộng** bao nhiêu phần trăm?",
+"choices": [
+"35%",
+"40%",
+"45%",
+"50%",
+"60%"
+],
+"answer": "B",
+"explain": "Giá cuối = 0,8 × 0,75 = 0,6 giá ban đầu → giảm 40%. Bẫy: cộng thẳng 20% + 25% = 45% (lần giảm thứ hai tính trên giá **đã giảm**)."
+},
+{
+"id": "Q2",
+"type": "mc",
+"kho": 2,
+"chude": "Tỉ lệ thay đổi",
+"stem": "Một lớp có 40 học sinh, tỉ lệ nam : nữ là 3 : 5. Sau đó có thêm 4 học sinh nam chuyển đến. Tỉ lệ nam : nữ **mới** là bao nhiêu?",
+"choices": [
+"3 : 4",
+"4 : 5",
+"7 : 10",
+"19 : 21",
+"19 : 25"
+],
+"answer": "E",
+"explain": "Nam = 40 × 3/8 = 15, nữ = 25. Sau khi thêm: 19 nam, 25 nữ → 19 : 25. Bẫy: (D) chia 19 cho số người còn lại sai; (A) cộng 4 vào cả tỉ số."
+},
+{
+"id": "Q3",
+"type": "mc",
+"kho": 2,
+"chude": "Làm chung công việc",
+"stem": "Chị Hoa làm xong một báo cáo trong 6 giờ, anh Tuấn làm xong báo cáo đó trong 3 giờ. Nếu hai người cùng làm, họ hoàn thành trong bao lâu?",
+"choices": [
+"2 giờ",
+"1,5 giờ",
+"2,5 giờ",
+"4,5 giờ",
+"9 giờ"
+],
+"answer": "A",
+"explain": "Mỗi giờ: 1/6 + 1/3 = 1/2 báo cáo → cần 2 giờ. Bẫy: lấy trung bình (6 + 3)/2 = 4,5 giờ, lâu hơn cả người nhanh nhất làm một mình là vô lý."
+},
+{
+"id": "Q4",
+"type": "mc",
+"kho": 2,
+"chude": "Căn bậc hai",
+"stem": "√50 + √18 bằng bao nhiêu?",
+"choices": [
+"4√2",
+"√68",
+"8√2",
+"15√2",
+"8"
+],
+"answer": "C",
+"explain": "√50 = 5√2, √18 = 3√2 → tổng 8√2. Bẫy: cộng trong căn √(50 + 18) = √68 (sai vì √a + √b ≠ √(a + b))."
+},
+{
+"id": "Q5",
+"type": "mc",
+"kho": 2,
+"chude": "Khoảng giá trị",
+"stem": "Cho −3 < x < 5 và 1 < y < 4. Giá trị nào sau đây **có thể** là giá trị của x − y?",
+"choices": [
+"−8",
+"−7",
+"4",
+"3,5",
+"5"
+],
+"answer": "D",
+"explain": "x − y nhỏ nhất khi x nhỏ, y lớn: > −3 − 4 = −7; lớn nhất khi x lớn, y nhỏ: < 5 − 1 = 4. Vậy −7 < x − y < 4 → chỉ 3,5 thỏa. Bẫy: chọn −7 hoặc 4 quên rằng bất đẳng thức là **nghiêm ngặt**; hoặc tính 5 − 4 và −3 − 1."
+},
+{
+"id": "Q6",
+"type": "mc",
+"kho": 3,
+"chude": "Tập hợp, “chỉ”",
+"stem": "Một công ty có 100 nhân viên: 45 người học tiếng Anh, 40 người học tiếng Nhật và 30 người không học thứ tiếng nào. Có bao nhiêu người **chỉ** học tiếng Anh?",
+"choices": [
+"15",
+"25",
+"30",
+"45",
+"55"
+],
+"answer": "C",
+"explain": "Học ít nhất một thứ tiếng: 100 − 30 = 70. Cả hai: 45 + 40 − 70 = 15. Chỉ tiếng Anh: 45 − 15 = 30. Bẫy: chọn 45 (tổng người học tiếng Anh) hoặc 15 (số học cả hai)."
+},
+{
+"id": "Q7",
+"type": "mc",
+"kho": 3,
+"chude": "Tổ hợp có điều kiện",
+"stem": "Cần chọn 3 người từ 9 người (trong đó có Lan và Hùng) để lập một nhóm dự án. Lan và Hùng **không** được cùng ở trong nhóm. Có bao nhiêu cách chọn?",
+"choices": [
+"70",
+"77",
+"80",
+"84",
+"63"
+],
+"answer": "B",
+"explain": "Tổng số cách: C(9,3) = 84. Số cách có cả Lan và Hùng: chọn thêm 1 người từ 7 người còn lại = 7. Đáp số: 84 − 7 = 77. Bẫy: chọn 84 (quên điều kiện) hoặc trừ sai thành 84 − 21 = 63."
+},
+{
+"id": "Q8",
+"type": "mc",
+"kho": 3,
+"chude": "Xác suất “ít nhất”",
+"stem": "Một hộp có 4 bi đỏ và 3 bi xanh. Lấy ngẫu nhiên 2 bi **cùng lúc**. Xác suất lấy được **ít nhất** một bi xanh là bao nhiêu?",
+"choices": [
+"2/7",
+"3/7",
+"4/7",
+"5/7",
+"6/7"
+],
+"answer": "D",
+"explain": "Dùng phần bù: P(cả hai đỏ) = C(4,2)/C(7,2) = 6/21 = 2/7. P(ít nhất một xanh) = 1 − 2/7 = 5/7. Bẫy: chọn 2/7 (quên lấy phần bù) hoặc 3/7 (chỉ tính một bi)."
+},
+{
+"id": "Q9",
+"type": "mc",
+"kho": 3,
+"chude": "Chữ số 0 tận cùng",
+"stem": "Tích 1 × 2 × 3 × … × 50 có bao nhiêu chữ số 0 ở **tận cùng**?",
+"choices": [
+"5",
+"10",
+"11",
+"15",
+"12"
+],
+"answer": "E",
+"explain": "Mỗi số 0 tận cùng cần một cặp 2 × 5; thừa số 2 luôn nhiều hơn 5 nên chỉ đếm thừa số 5: 50/5 = 10 số chia hết cho 5, thêm 25 và 50 mỗi số có thêm một thừa số 5 → 10 + 2 = 12. Bẫy: chỉ đếm 10."
+},
+{
+"id": "Q10",
+"type": "mc",
+"kho": 3,
+"chude": "Lãi lỗ trên giá vốn",
+"stem": "Một cửa hàng bán hai chiếc tai nghe, **mỗi chiếc** giá 120 nghìn đồng. Chiếc thứ nhất lãi 20% so với giá vốn, chiếc thứ hai lỗ 20% so với giá vốn. Tính chung cả hai chiếc, cửa hàng",
+"choices": [
+"lỗ 10 nghìn đồng",
+"hòa vốn",
+"lãi 10 nghìn đồng",
+"lỗ 4 nghìn đồng",
+"lỗ 20 nghìn đồng"
+],
+"answer": "A",
+"explain": "Giá vốn chiếc 1: 120 ÷ 1,2 = 100. Giá vốn chiếc 2: 120 ÷ 0,8 = 150. Tổng vốn 250, tổng thu 240 → lỗ 10 nghìn đồng. Bẫy: nghĩ +20% và −20% bù trừ nhau nên hòa vốn; phần trăm tính trên **giá vốn khác nhau**."
+}
+]
+},
+{
+"key": "V",
+"ten": "Verbal",
+"ten_en": "Verbal",
+"phut": 20,
+"ghichu": "7 câu Lập luận (CR) + 3 câu Đọc hiểu (RC). Hôm nay có 3 câu Giả định vì đây là dạng bạn hay sai.",
+"passages": {
+"p1": [
+"(1) Đánh giá 360 độ thu thập nhận xét về một nhân viên từ nhiều phía: cấp trên, đồng nghiệp, cấp dưới và chính người đó. Những người ủng hộ cho rằng nhiều nguồn ý kiến sẽ giảm bớt thiên lệch so với việc chỉ một người quản lý chấm điểm.",
+"(2) Tuy vậy, hiệu quả của phương pháp này phụ thuộc nhiều vào mục đích sử dụng kết quả. Khi kết quả chỉ dùng để giúp nhân viên phát triển, người đánh giá thường nhận xét thẳng thắn. Khi kết quả gắn với lương thưởng, đồng nghiệp có xu hướng chấm cao cho nhau để giữ hòa khí, hoặc chấm thấp người mà họ coi là đối thủ, khiến dữ liệu kém tin cậy.",
+"(3) Vì thế, một số công ty tách riêng hai mục đích: dùng đánh giá 360 độ cho việc phát triển, còn quyết định lương thưởng dựa trên kết quả công việc đo lường được. Cách làm này tốn thêm thời gian quản lý, nhưng giữ được sự thẳng thắn của phản hồi."
+]
+},
+"items": [
+{
+"id": "V1",
+"type": "mc",
+"kho": 2,
+"chude": "CR · Giả định",
+"stem": "Chuỗi cửa hàng tiện lợi S dự định mở cửa 24 giờ thay vì đóng cửa lúc 22 giờ. Giám đốc lập luận: “Sẽ có thêm khách mua hàng vào ban đêm, vì vậy tổng doanh thu mỗi ngày của S sẽ tăng.”\n\nLập luận của giám đốc dựa vào giả định nào sau đây?",
+"choices": [
+"Chi phí điện và nhân viên ca đêm thấp hơn phần doanh thu tăng thêm.",
+"Các đối thủ của S chưa mở cửa 24 giờ.",
+"Không phải tất cả khách mua ban đêm đều là những người lẽ ra vẫn sẽ mua ở S vào ban ngày.",
+"Khách mua ban đêm chi tiêu nhiều hơn khách ban ngày.",
+"Hầu hết cư dân quanh cửa hàng làm việc ca đêm."
+],
+"answer": "C",
+"explain": {
+"dang": "Tìm giả định cần thiết. Mẹo: phủ định đáp án, nếu lập luận sụp thì đó là giả định.",
+"ketluan": "Mở 24 giờ → tổng doanh thu mỗi ngày tăng.",
+"lohong": "Khách ban đêm có thể chỉ là khách cũ đổi giờ mua, tổng doanh thu không đổi.",
+"dapan": "(C). Phủ định: “mọi khách ban đêm đều là người vẫn sẽ mua ban ngày” → doanh thu chỉ dời giờ, không tăng → lập luận sụp. (A) nói về lợi nhuận, không phải doanh thu (bẫy). (D), (E) quá mạnh, không bắt buộc. (B) không cần."
+}
+},
+{
+"id": "V2",
+"type": "mc",
+"kho": 2,
+"chude": "CR · Làm yếu (tự chọn lựa)",
+"stem": "Tại trường đại học M, sinh viên tham gia câu lạc bộ có điểm trung bình cao hơn sinh viên không tham gia. Vì vậy, nhà trường đề xuất **bắt buộc** mọi sinh viên năm nhất tham gia ít nhất một câu lạc bộ để nâng điểm trung bình.\n\nĐiều nào sau đây, nếu đúng, làm **yếu** đề xuất nhiều nhất?",
+"choices": [
+"Trường M có hơn 50 câu lạc bộ để sinh viên lựa chọn.",
+"Nhiều câu lạc bộ tổ chức hoạt động vào cuối tuần.",
+"Một số sinh viên tham gia câu lạc bộ có điểm thấp.",
+"Sinh viên năm nhất thường bỡ ngỡ với môi trường đại học.",
+"Những sinh viên tự nguyện tham gia câu lạc bộ thường vốn đã chủ động và biết sắp xếp thời gian tốt hơn từ trước khi vào trường."
+],
+"answer": "E",
+"explain": {
+"dang": "Làm yếu kế hoạch dựa trên tương quan.",
+"ketluan": "Bắt buộc tham gia CLB → điểm trung bình tăng.",
+"lohong": "Nhóm tham gia CLB là nhóm tự chọn, có thể vốn giỏi sẵn; tham gia CLB chưa chắc là nguyên nhân.",
+"dapan": "(E) chỉ ra yếu tố khác (tính chủ động) giải thích cả việc tham gia CLB lẫn điểm cao → bắt buộc chưa chắc có tác dụng. (C) vài trường hợp lẻ. (A), (B), (D) không ảnh hưởng quan hệ nhân quả."
+}
+},
+{
+"id": "V3",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Giả định (nhân quả)",
+"stem": "Sau khi lắp camera giám sát trong kho, lượng hàng thất thoát được ghi nhận của công ty L giảm 40% so với năm trước. Quản lý kho kết luận rằng camera đã làm giảm tình trạng nhân viên lấy cắp hàng.\n\nKết luận của quản lý kho dựa vào giả định nào sau đây?",
+"choices": [
+"Trong cùng thời gian, công ty không thay đổi cách kiểm kê theo hướng làm cho lượng thất thoát được ghi nhận thấp đi.",
+"Camera bao quát được toàn bộ khu vực trong kho.",
+"Trước khi lắp camera, mọi vụ thất thoát đều do nhân viên gây ra.",
+"Chi phí lắp camera thấp hơn giá trị hàng thất thoát tiết kiệm được.",
+"Các kho khác của công ty L cũng giảm thất thoát trong năm đó."
+],
+"answer": "A",
+"explain": {
+"dang": "Giả định của kết luận nhân quả: loại trừ cách giải thích khác.",
+"ketluan": "Camera là nguyên nhân làm giảm trộm cắp.",
+"lohong": "Con số giảm có thể do cách ghi nhận thay đổi, không phải do trộm cắp giảm.",
+"dapan": "(A). Phủ định: công ty đổi cách kiểm kê làm số liệu thấp đi → chưa chắc trộm cắp giảm → kết luận sụp. (B), (C) quá mạnh (“toàn bộ”, “mọi”). (D) nói về hiệu quả chi phí. (E) nếu đúng còn làm yếu kết luận."
+}
+},
+{
+"id": "V4",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Làm mạnh (nhóm so sánh)",
+"stem": "Công ty T thay buổi đánh giá hằng năm bằng các buổi phản hồi hằng tháng giữa quản lý và nhân viên. Một năm sau, tỉ lệ nghỉ việc của T giảm từ 22% xuống 15%. Trưởng phòng nhân sự kết luận rằng phản hồi thường xuyên đã giúp giảm nghỉ việc.\n\nĐiều nào sau đây, nếu đúng, làm **mạnh** kết luận nhiều nhất?",
+"choices": [
+"Chi phí tổ chức phản hồi hằng tháng không đáng kể.",
+"Trong năm đó, T tăng lương 15% cho mọi nhân viên.",
+"Một số quản lý của T không tổ chức phản hồi đều đặn.",
+"Trong cùng năm, tỉ lệ nghỉ việc ở các công ty cùng ngành và cùng khu vực với T hầu như không thay đổi.",
+"Ngành của T vốn có tỉ lệ nghỉ việc cao."
+],
+"answer": "D",
+"explain": {
+"dang": "Làm mạnh kết luận nhân quả: loại trừ nguyên nhân chung của cả thị trường.",
+"ketluan": "Phản hồi hằng tháng là nguyên nhân giảm nghỉ việc.",
+"lohong": "Có thể cả thị trường lao động thay đổi (ví dụ kinh tế khó khăn, ít người dám nghỉ).",
+"dapan": "(D): các công ty tương tự không giảm → khó giải thích bằng yếu tố chung → làm mạnh. (B) đưa ra nguyên nhân khác → làm yếu. (C) làm yếu. (A), (E) không liên quan."
+}
+},
+{
+"id": "V5",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Giả định (phần và toàn bộ)",
+"stem": "Tòa nhà văn phòng X thay toàn bộ đèn cũ bằng đèn LED, loại đèn tiêu thụ ít hơn 60% điện năng so với đèn cũ khi chiếu sáng cùng thời gian. Ban quản lý kết luận rằng hóa đơn tiền điện của tòa nhà sẽ giảm khoảng 60%.\n\nKết luận trên dựa vào giả định nào sau đây?",
+"choices": [
+"Đèn LED có tuổi thọ cao hơn đèn cũ.",
+"Hầu như toàn bộ điện năng của tòa nhà được dùng cho chiếu sáng.",
+"Nhân viên trong tòa nhà ủng hộ việc thay đèn.",
+"Các tòa nhà khác đã tiết kiệm được nhờ chuyển sang đèn LED.",
+"Đèn LED có giá mua cao hơn đèn cũ."
+],
+"answer": "B",
+"explain": {
+"dang": "Tìm giả định; bẫy “phần và toàn bộ”.",
+"ketluan": "Hóa đơn điện của **cả tòa nhà** giảm khoảng 60%.",
+"lohong": "Đèn chỉ là một phần điện năng (còn điều hòa, thang máy, máy tính…). Đèn giảm 60% chỉ làm cả hóa đơn giảm 60% nếu đèn chiếm gần hết.",
+"dapan": "(B). Phủ định: chiếu sáng chỉ chiếm 20% điện → hóa đơn chỉ giảm khoảng 12% → kết luận sụp. (A), (C), (D), (E) không ảnh hưởng đến việc hóa đơn giảm bao nhiêu phần trăm."
+}
+},
+{
+"id": "V6",
+"type": "mc",
+"kho": 2,
+"chude": "CR · Lỗi lập luận (điều kiện cần/đủ)",
+"stem": "Năm nay, mọi nhân viên được thăng chức ở công ty V đều có xếp loại đánh giá A. Linh có xếp loại đánh giá A. Vì vậy, Linh chắc chắn sẽ được thăng chức.\n\nLập luận trên mắc lỗi nào sau đây?",
+"choices": [
+"Coi một điều kiện cần để được thăng chức như thể nó là điều kiện đủ.",
+"Dựa vào một mẫu quá nhỏ.",
+"Nhầm tương quan với nhân quả.",
+"Dùng kết luận làm tiền đề.",
+"Tấn công cá nhân thay vì lập luận."
+],
+"answer": "A",
+"explain": {
+"dang": "Tìm lỗi lập luận.",
+"ketluan": "Linh chắc chắn được thăng chức.",
+"lohong": "Dữ kiện: thăng chức → có A. Không suy ra được: có A → thăng chức (đảo ngược mệnh đề).",
+"dapan": "(A) đúng: xếp loại A chỉ là điều kiện cần. Các lỗi khác không xuất hiện."
+}
+},
+{
+"id": "V7",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Vai trò câu in đậm",
+"stem": "Ban lãnh đạo cho rằng **mở rộng chương trình làm việc từ xa sẽ giúp công ty giảm chi phí ngay trong năm tới**. Đúng là công ty sẽ tiết kiệm được tiền thuê văn phòng. Tuy nhiên, **chi phí trang bị thiết bị và bảo mật cho nhân viên làm tại nhà sẽ vượt quá khoản tiết kiệm đó trong ít nhất ba năm đầu**. Vì vậy, mở rộng chương trình trong năm tới sẽ không giúp giảm chi phí.\n\nHai phần in đậm có vai trò nào sau đây?",
+"choices": [
+"Phần thứ nhất là kết luận chính của lập luận; phần thứ hai là bằng chứng ủng hộ kết luận đó.",
+"Phần thứ nhất là dự đoán mà lập luận phản đối; phần thứ hai là bằng chứng ủng hộ kết luận chính của lập luận.",
+"Phần thứ nhất là dự đoán mà lập luận phản đối; phần thứ hai là kết luận chính của lập luận.",
+"Phần thứ nhất là bằng chứng ủng hộ kết luận chính; phần thứ hai là một phản bác mà lập luận bác bỏ.",
+"Phần thứ nhất là một giả định ngầm; phần thứ hai là kết luận chính."
+],
+"answer": "B",
+"explain": {
+"dang": "Boldface: xác định kết luận chính trước (thường sau “Vì vậy”).",
+"ketluan": "Kết luận chính: mở rộng trong năm tới sẽ **không** giảm chi phí.",
+"lohong": "Phần 1 ngược với kết luận → là quan điểm bị phản đối. Phần 2 là lý do cho kết luận, nhưng không phải chính kết luận.",
+"dapan": "(B). (C) sai vì phần 2 không phải kết luận (kết luận nằm ở câu “Vì vậy…”). (A), (D) sai vai trò phần 1. (E): phần 1 được nói ra rõ, không phải giả định ngầm."
+}
+},
+{
+"id": "V8",
+"type": "mc",
+"kho": 2,
+"passage": "p1",
+"chude": "RC · Ý chính",
+"stem": "Mục đích chính của đoạn văn là gì?",
+"choices": [
+"Chứng minh rằng đánh giá 360 độ luôn chính xác hơn đánh giá của một người quản lý.",
+"Kêu gọi các công ty bỏ hẳn đánh giá 360 độ.",
+"Mô tả quy trình kỹ thuật để triển khai đánh giá 360 độ.",
+"Chỉ ra rằng hiệu quả của đánh giá 360 độ phụ thuộc vào cách dùng kết quả và nêu một cách để giữ phản hồi đáng tin cậy.",
+"So sánh chi phí của các phương pháp đánh giá nhân viên."
+],
+"answer": "D",
+"explain": {
+"dang": "RC, ý chính / mục đích.",
+"ketluan": "Đoạn 1 giới thiệu, đoạn 2 nêu điều kiện (mục đích sử dụng), đoạn 3 nêu giải pháp tách mục đích.",
+"lohong": "Bẫy: đáp án chỉ đúng với một đoạn, hoặc quá mạnh (“luôn”, “bỏ hẳn”).",
+"dapan": "(D) bao quát cả ba đoạn. (A) quá mạnh. (B) trái với đoạn 3 (vẫn dùng 360 độ). (C), (E) không phải trọng tâm."
+}
+},
+{
+"id": "V9",
+"type": "mc",
+"kho": 2,
+"passage": "p1",
+"chude": "RC · Chi tiết",
+"stem": "Theo đoạn văn, vì sao dữ liệu đánh giá 360 độ kém tin cậy khi gắn với lương thưởng?",
+"choices": [
+"Vì có quá nhiều người tham gia đánh giá.",
+"Vì cấp trên không được tham gia đánh giá.",
+"Vì người đánh giá có động cơ chấm theo lợi ích hoặc quan hệ của mình thay vì nhận xét thẳng thắn.",
+"Vì nhân viên không được tự đánh giá bản thân.",
+"Vì việc đánh giá tốn quá nhiều thời gian."
+],
+"answer": "C",
+"explain": {
+"dang": "RC, chi tiết.",
+"ketluan": "Đoạn 2: chấm cao cho nhau để giữ hòa khí hoặc chấm thấp đối thủ.",
+"lohong": "Bẫy (E): “tốn thời gian” là nhược điểm của cách tách mục đích ở đoạn 3, không phải nguyên nhân dữ liệu kém tin cậy.",
+"dapan": "(C). (A), (B), (D) trái hoặc không có trong bài."
+}
+},
+{
+"id": "V10",
+"type": "mc",
+"kho": 3,
+"passage": "p1",
+"chude": "RC · Suy luận",
+"stem": "Tác giả nhiều khả năng sẽ đồng ý với nhận định nào sau đây?",
+"choices": [
+"Mọi công ty hiện nay đều đã tách riêng đánh giá phát triển và quyết định lương thưởng.",
+"Đánh giá của một người quản lý duy nhất đáng tin cậy hơn đánh giá 360 độ.",
+"Tách riêng hai mục đích không làm tăng khối lượng công việc quản lý.",
+"Nhân viên thường tự đánh giá mình thấp hơn đồng nghiệp đánh giá.",
+"Một công ty dùng điểm 360 độ để quyết định thưởng cuối năm có thể nhận được dữ liệu kém tin cậy hơn so với khi chỉ dùng để phát triển nhân viên."
+],
+"answer": "E",
+"explain": {
+"dang": "RC, suy luận: chọn điều được bài văn ủng hộ, không thêm thông tin ngoài.",
+"ketluan": "Đoạn 2: gắn với lương thưởng → dữ liệu kém tin cậy hơn.",
+"lohong": "Bẫy: (A) quá mạnh (“mọi”, bài chỉ nói “một số”); (C) trái đoạn 3 (“tốn thêm thời gian”).",
+"dapan": "(E) diễn đạt lại trực tiếp ý đoạn 2. (B), (D) bài không nói."
+}
+}
+]
+},
+{
+"key": "DI",
+"ten": "Data Insights",
+"ten_en": "Data Insights",
+"phut": 23,
+"ghichu": "Được dùng máy tính. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+"items": [
+{
+"id": "DI1",
+"type": "ds",
+"kho": 2,
+"chude": "DS · Phương trình trùng lặp",
+"stem": "Giá một cuốn sổ là bao nhiêu?",
+"s1": "3 cuốn sổ và 2 cây bút có giá 110 nghìn đồng.",
+"s2": "6 cuốn sổ và 4 cây bút có giá 220 nghìn đồng.",
+"answer": "E",
+"explain": "Mỗi điều kiện là một phương trình hai ẩn → không đủ. Gộp lại: (2) chỉ là (1) nhân đôi, không thêm thông tin → vẫn không đủ → (E). Bẫy: thấy hai phương trình liền chọn (C)."
+},
+{
+"id": "DI2",
+"type": "ds",
+"kho": 2,
+"chude": "DS · Phần trăm và hiệu số",
+"stem": "Công ty P có bao nhiêu nhân viên nữ?",
+"s1": "40% nhân viên của P là nữ.",
+"s2": "Số nhân viên nam nhiều hơn số nhân viên nữ 30 người.",
+"answer": "C",
+"explain": "(1) chỉ có tỉ lệ, không có số lượng → không đủ. (2) một phương trình hai ẩn → không đủ. Gộp: nam − nữ = 60% − 40% = 20% tổng = 30 → tổng 150, nữ 60 → đủ → (C)."
+},
+{
+"id": "DI3",
+"type": "ds",
+"kho": 3,
+"chude": "DS · Số dư",
+"stem": "k là số nguyên dương. Số dư khi chia k cho 5 là bao nhiêu?",
+"s1": "Khi chia 2k cho 5, số dư là 1.",
+"s2": "Khi chia k cho 10, số dư là 3.",
+"answer": "D",
+"explain": "(1): thử các số dư 0–4 của k: 2k chia 5 dư 0, 2, 4, 1, 3 → chỉ k dư 3 cho 2k dư 1 → đủ. (2): k = 10m + 3 → chia 5 dư 3 → đủ. Đáp án (D)."
+},
+{
+"id": "DI4",
+"type": "ds",
+"kho": 3,
+"chude": "DS · Tập hợp",
+"stem": "Trong 80 nhân viên, mỗi người dùng **ít nhất một** trong hai ứng dụng Zalo và Slack. Có bao nhiêu người **chỉ** dùng Slack?",
+"s1": "50 người dùng Zalo.",
+"s2": "20 người dùng cả hai ứng dụng.",
+"answer": "A",
+"explain": "Vì ai cũng dùng ít nhất một ứng dụng, người không dùng Zalo chính là người chỉ dùng Slack: 80 − 50 = 30 → (1) đủ. (2) không biết số người dùng Zalo hay Slack → không đủ. Đáp án (A). Bẫy: nghĩ cần cả hai số liệu và chọn (C)."
+},
+{
+"id": "DI5",
+"type": "tf",
+"kho": 2,
+"data": "t1",
+"chude": "Phân tích bảng",
+"stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+"statements": [
+"Kênh giới thiệu nội bộ có chi phí trên mỗi người được tuyển thấp nhất.",
+"Kênh nhận nhiều hồ sơ nhất cũng có tỉ lệ người được tuyển trên hồ sơ cao nhất.",
+"Hơn một nửa số người được tuyển đến từ website công ty và LinkedIn."
+],
+"answer": [
+"D",
+"S",
+"S"
+],
+"explain": "(a) Chi phí/người: website 2, LinkedIn 4, nội bộ 15/9 ≈ 1,67, hội chợ 5, headhunter 8 → nội bộ thấp nhất → Đúng. (b) Website nhiều hồ sơ nhất nhưng tỉ lệ 12/400 = 3%; headhunter 8/40 = 20% → Sai. (c) Tổng tuyển 45; website + LinkedIn = 22 < 22,5 → Sai (bẫy: sát một nửa)."
+},
+{
+"id": "DI6",
+"type": "tf",
+"kho": 3,
+"data": "t1",
+"chude": "Phân tích bảng",
+"stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+"statements": [
+"Tỉ lệ người được tuyển trên số người được phỏng vấn của kênh headhunter cao hơn mọi kênh khác.",
+"Tính chung cả năm kênh, chi phí trung bình trên mỗi người được tuyển dưới 4 triệu đồng.",
+"Nếu bỏ kênh hội chợ việc làm (và không chuyển khoản chi đó sang kênh khác), chi phí trung bình trên mỗi người được tuyển của các kênh còn lại sẽ tăng."
+],
+"answer": [
+"D",
+"D",
+"S"
+],
+"explain": "(a) Headhunter 8/20 = 40%; nội bộ 30%; website, LinkedIn 20%; hội chợ ≈ 13,3% → Đúng. (b) Tổng chi phí 173, tổng tuyển 45 → ≈ 3,84 < 4 → Đúng. (c) Bỏ hội chợ: 143/39 ≈ 3,67 < 3,84 → giảm chứ không tăng → Sai. Mẹo: hội chợ có chi phí/người (5) cao hơn trung bình, bỏ đi thì trung bình giảm."
+},
+{
+"id": "DI7",
+"type": "blanks",
+"kho": 2,
+"data": "c1",
+"chude": "Đọc biểu đồ",
+"stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+"blanks": [
+{
+"label": "Năm có mức tăng **phần trăm** so với năm trước lớn nhất là",
+"options": [
+"2022",
+"2023",
+"2025",
+"2026"
+],
+"answer": "2025"
+},
+{
+"label": "Số giờ đào tạo trung bình của giai đoạn 2021–2026 xấp xỉ",
+"options": [
+"17,5",
+"19,2",
+"20",
+"21"
+],
+"answer": "19,2"
+}
+],
+"explain": "(1) 2022: 3/12 = 25%; 2023: 3/15 = 20%; 2025: 8/16 = 50%; 2026: 6/24 = 25% → 2025. (2) (12 + 15 + 18 + 16 + 24 + 30)/6 = 115/6 ≈ 19,2."
+},
+{
+"id": "DI8",
+"type": "blanks",
+"kho": 3,
+"data": "c2",
+"chude": "Đọc biểu đồ",
+"stem": "Tổng chi phí nhân sự năm 2026 của công ty là 12 tỷ đồng, phân bổ như biểu đồ. Chọn đáp án cho từng chỗ trống.",
+"blanks": [
+{
+"label": "Chi phí đào tạo năm 2026 (tỷ đồng)",
+"options": [
+"0,8",
+"0,96",
+"1,2",
+"9,6"
+],
+"answer": "0,96"
+},
+{
+"label": "Nếu năm 2027 tổng chi phí không đổi, chi phí đào tạo tăng gấp đôi và toàn bộ phần tăng được lấy từ khoản thưởng, thì thưởng chiếm",
+"options": [
+"7%",
+"8%",
+"11%",
+"15%"
+],
+"answer": "7%"
+}
+],
+"explain": "(1) 8% × 12 = 0,96 tỷ. (2) Đào tạo tăng từ 8% lên 16%, phần tăng 8% lấy từ thưởng: 15% − 8% = 7%. Bẫy: 11% là chỉ trừ một nửa."
+},
+{
+"id": "DI9",
+"type": "twopart",
+"kho": 2,
+"chude": "Two-part · Xuôi ngược dòng",
+"stem": "Một ca nô đi xuôi dòng 60 km hết 2 giờ và đi ngược dòng 60 km hết 3 giờ.\n\nChọn vận tốc của ca nô khi nước yên lặng và vận tốc dòng nước (km/h).",
+"cols": [
+"Vận tốc ca nô",
+"Vận tốc dòng nước"
+],
+"options": [
+"5",
+"10",
+"20",
+"25",
+"30"
+],
+"answer": [
+"25",
+"5"
+],
+"explain": "Xuôi: v + c = 30; ngược: v − c = 20 → v = 25, c = 5. Bẫy: chọn 30 và 20 (đó là vận tốc xuôi và ngược)."
+},
+{
+"id": "DI10",
+"type": "twopart",
+"kho": 3,
+"chude": "Two-part · Giả định / làm yếu",
+"stem": "Trưởng phòng: “Nhóm A hoàn thành dự án nhanh hơn nhóm B vì nhóm A dùng phần mềm quản lý dự án mới. Vì vậy, nếu nhóm B dùng phần mềm này cho dự án tiếp theo, nhóm B cũng sẽ hoàn thành nhanh như nhóm A.”\n\nChọn **một** điều là giả định mà lập luận cần có, và **một** điều nếu đúng sẽ làm yếu lập luận nhiều nhất.",
+"cols": [
+"Giả định cần có",
+"Làm yếu nhiều nhất"
+],
+"options": [
+"Dự án tiếp theo của nhóm B không phức tạp hơn đáng kể so với dự án của nhóm A.",
+"Nhóm A có nhiều thành viên giàu kinh nghiệm hơn hẳn nhóm B, và kinh nghiệm là yếu tố chính quyết định tốc độ hoàn thành.",
+"Phần mềm mới có giá thấp hơn phần mềm cũ.",
+"Thành viên nhóm A thích dùng phần mềm mới.",
+"Nhóm B có số thành viên bằng nhóm A."
+],
+"answer": [
+"Dự án tiếp theo của nhóm B không phức tạp hơn đáng kể so với dự án của nhóm A.",
+"Nhóm A có nhiều thành viên giàu kinh nghiệm hơn hẳn nhóm B, và kinh nghiệm là yếu tố chính quyết định tốc độ hoàn thành."
+],
+"explain": "Giả định: phủ định ý 1 (“dự án của B phức tạp hơn nhiều”) → B không thể nhanh như A dù có phần mềm → lập luận sụp, nên ý 1 là giả định cần có. Làm yếu: ý 2 đưa ra nguyên nhân khác (kinh nghiệm) cho tốc độ của A → phần mềm chưa chắc là lý do. Ý 3, 4 không liên quan; ý 5 không bắt buộc (số người bằng nhau không cần thiết cho kết luận)."
+}
+],
+"data": {
+"t1": {
+"kind": "table",
+"title": "Kết quả tuyển dụng năm 2026 theo kênh của công ty N",
+"head": [
+"Kênh",
+"Hồ sơ nhận",
+"Phỏng vấn",
+"Tuyển được",
+"Chi phí (triệu đ)"
+],
+"rows": [
+[
+"Website công ty",
+"400",
+"60",
+"12",
+"24"
+],
+[
+"LinkedIn",
+"250",
+"50",
+"10",
+"40"
+],
+[
+"Giới thiệu nội bộ",
+"80",
+"30",
+"9",
+"15"
+],
+[
+"Hội chợ việc làm",
+"300",
+"45",
+"6",
+"30"
+],
+[
+"Headhunter",
+"40",
+"20",
+"8",
+"64"
+]
+],
+"note": "Chi phí trên mỗi người được tuyển = chi phí ÷ số tuyển được."
+},
+"c1": {
+"kind": "bars",
+"title": "Số giờ đào tạo trung bình mỗi nhân viên trong năm",
+"bars": [
+[
+"2021",
+12
+],
+[
+"2022",
+15
+],
+[
+"2023",
+18
+],
+[
+"2024",
+16
+],
+[
+"2025",
+24
+],
+[
+"2026",
+30
+]
+],
+"unit": " giờ"
+},
+"c2": {
+"kind": "bars",
+"title": "Cơ cấu chi phí nhân sự năm 2026",
+"bars": [
+[
+"Lương",
+60
+],
+[
+"Thưởng",
+15
+],
+[
+"Bảo hiểm",
+12
+],
+[
+"Đào tạo",
+8
+],
+[
+"Khác",
+5
+]
+],
+"unit": "%"
+}
+}
+}
+]
+}

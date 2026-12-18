@@ -1,0 +1,704 @@
+{
+"id": "2026-12-17b",
+"so": 3,
+"ngay": "17/12/2026 (thêm)",
+"sections": [
+{
+"key": "Q",
+"ten": "Toán",
+"ten_en": "Quantitative",
+"phut": 21,
+"ghichu": "Không dùng máy tính. Đọc kỹ chữ in đậm.",
+"items": [
+{
+"id": "Q1",
+"type": "mc",
+"kho": 2,
+"chude": "Phần trăm tăng",
+"stem": "Lương của An tăng từ 12 triệu đồng lên 15 triệu đồng. Lương của An đã tăng bao nhiêu phần trăm?",
+"choices": [
+"15%",
+"20%",
+"25%",
+"30%",
+"125%"
+],
+"answer": "C",
+"explain": "Phần trăm tăng = phần tăng ÷ giá trị **ban đầu** = 3 ÷ 12 = 25%. Bẫy: chia cho giá trị mới (3 ÷ 15 = 20%)."
+},
+{
+"id": "Q2",
+"type": "mc",
+"kho": 2,
+"chude": "Lũy thừa",
+"stem": "Nếu 3^(2x) = 81 thì 3^(x+1) bằng bao nhiêu?",
+"choices": [
+"6",
+"9",
+"18",
+"27",
+"81"
+],
+"answer": "D",
+"explain": "81 = 3^4 nên 2x = 4, x = 2. Vậy 3^(x+1) = 3^3 = 27."
+},
+{
+"id": "Q3",
+"type": "mc",
+"kho": 2,
+"chude": "Năng suất máy",
+"stem": "Một máy in in được 600 trang trong 15 phút. Ba máy in như vậy cùng chạy thì in 2.400 trang mất bao lâu?",
+"choices": [
+"15 phút",
+"20 phút",
+"30 phút",
+"40 phút",
+"60 phút"
+],
+"answer": "B",
+"explain": "Một máy: 600 ÷ 15 = 40 trang/phút. Ba máy: 120 trang/phút. 2.400 ÷ 120 = 20 phút."
+},
+{
+"id": "Q4",
+"type": "mc",
+"kho": 2,
+"chude": "Phân số của phân số",
+"stem": "Trong một lớp, 2/5 số học sinh là nam. 1/4 số nam và 1/3 số nữ đeo kính. Số học sinh đeo kính chiếm bao nhiêu phần của **cả lớp**?",
+"choices": [
+"1/12",
+"7/30",
+"1/4",
+"3/10",
+"7/12"
+],
+"answer": "D",
+"explain": "Nam đeo kính: 2/5 × 1/4 = 1/10. Nữ chiếm 3/5, nữ đeo kính: 3/5 × 1/3 = 1/5. Tổng: 1/10 + 2/10 = 3/10. Bẫy: cộng thẳng 1/4 + 1/3 = 7/12."
+},
+{
+"id": "Q5",
+"type": "mc",
+"kho": 2,
+"chude": "Phương trình giá trị tuyệt đối",
+"stem": "Tổng tất cả các nghiệm của phương trình |2x − 5| = 7 là bao nhiêu?",
+"choices": [
+"−1",
+"5",
+"6",
+"7",
+"12"
+],
+"answer": "B",
+"explain": "2x − 5 = 7 → x = 6; 2x − 5 = −7 → x = −1. Tổng: 6 + (−1) = 5. Bẫy: quên trường hợp âm, chỉ lấy x = 6."
+},
+{
+"id": "Q6",
+"type": "mc",
+"kho": 3,
+"chude": "Tập hợp, giá trị nhỏ nhất",
+"stem": "Trong 60 nhân viên, 35 người biết dùng Excel và 28 người biết dùng Python. Số người biết **cả hai** **ít nhất** là bao nhiêu?",
+"choices": [
+"0",
+"2",
+"3",
+"5",
+"28"
+],
+"answer": "C",
+"explain": "Số người biết ít nhất một thứ không vượt quá 60. Cả hai = 35 + 28 − (số biết ít nhất một) ≥ 63 − 60 = 3. Bẫy: chọn 0 vì quên rằng tổng 35 + 28 đã vượt 60."
+},
+{
+"id": "Q7",
+"type": "mc",
+"kho": 3,
+"chude": "Dãy số truy hồi",
+"stem": "Dãy số có a₁ = 3 và a(n+1) = 2·a(n) − 1 với mọi n ≥ 1. Giá trị của a₆ là bao nhiêu?",
+"choices": [
+"33",
+"63",
+"64",
+"65",
+"129"
+],
+"answer": "D",
+"explain": "a₁ = 3, a₂ = 5, a₃ = 9, a₄ = 17, a₅ = 33, a₆ = 65. (Quy luật: aₙ = 2ⁿ⁻¹ + 1.) Bẫy: dừng ở a₅ = 33."
+},
+{
+"id": "Q8",
+"type": "mc",
+"kho": 3,
+"chude": "Xác suất “đúng một”",
+"stem": "Xác suất An thi đỗ là 0,6 và xác suất Bình thi đỗ là 0,5; hai sự kiện độc lập. Xác suất có **đúng một** người thi đỗ là bao nhiêu?",
+"choices": [
+"0,3",
+"0,5",
+"0,6",
+"0,7",
+"0,8"
+],
+"answer": "B",
+"explain": "An đỗ, Bình trượt: 0,6 × 0,5 = 0,3. An trượt, Bình đỗ: 0,4 × 0,5 = 0,2. Tổng: 0,5. Bẫy: 0,8 là xác suất có **ít nhất** một người đỗ (1 − 0,4 × 0,5)."
+},
+{
+"id": "Q9",
+"type": "mc",
+"kho": 3,
+"chude": "Số ước",
+"stem": "Số 360 có bao nhiêu ước số nguyên dương?",
+"choices": [
+"16",
+"20",
+"24",
+"30",
+"36"
+],
+"answer": "C",
+"explain": "360 = 2³ × 3² × 5. Số ước = (3 + 1)(2 + 1)(1 + 1) = 4 × 3 × 2 = 24."
+},
+{
+"id": "Q10",
+"type": "mc",
+"kho": 3,
+"chude": "Trung bình có trọng số",
+"stem": "Nhóm A có 20 người với điểm trung bình 70. Nhóm B có điểm trung bình 80. Khi gộp hai nhóm, điểm trung bình chung là 76. Nhóm B có bao nhiêu người?",
+"choices": [
+"10",
+"15",
+"20",
+"25",
+"30"
+],
+"answer": "E",
+"explain": "Cách “cân bằng”: nhóm A thấp hơn 76 là 6 điểm, nhóm B cao hơn 4 điểm. 20 × 6 = n × 4 → n = 30. Trực giác: trung bình chung gần B hơn, nên B phải đông hơn A."
+}
+]
+},
+{
+"key": "V",
+"ten": "Verbal",
+"ten_en": "Verbal",
+"phut": 20,
+"ghichu": "7 câu Lập luận (CR) + 3 câu Đọc hiểu (RC).",
+"passages": {
+"p1": [
+"(1) Trong đàm phán, con số được đưa ra đầu tiên thường đóng vai trò như một “mỏ neo”: các bên điều chỉnh quanh con số đó thay vì đánh giá lại từ đầu. Vì vậy, nhiều cẩm nang khuyên ứng viên nên chủ động đưa ra mức lương mong muốn trước.",
+"(2) Tuy nhiên, các nghiên cứu gần đây cho thấy lời khuyên này chỉ hiệu quả trong một số điều kiện. Khi ứng viên nắm rõ mức lương thị trường, việc ra giá trước giúp họ đạt mức lương cao hơn trung bình khoảng 5%. Ngược lại, khi thiếu thông tin, ứng viên dễ đưa ra con số quá thấp và tự giới hạn mình; lúc đó mỏ neo lại bất lợi cho chính họ.",
+"(3) Một số nhà nghiên cứu còn lưu ý rằng một con số quá cao có thể khiến nhà tuyển dụng dừng đàm phán. Vì thế, họ khuyên ứng viên nên đưa ra một khoảng lương hợp lý so với thị trường, trong đó mức thấp nhất của khoảng vẫn cao hơn mức mà ứng viên thực sự sẵn sàng chấp nhận."
+]
+},
+"items": [
+{
+"id": "V1",
+"type": "mc",
+"kho": 2,
+"chude": "CR · Làm yếu kế hoạch",
+"stem": "Để giảm tình trạng nhân viên đi muộn, công ty Q quyết định trừ 200 nghìn đồng cho mỗi lần đi muộn. Ban giám đốc tin rằng số lần đi muộn sẽ giảm mạnh.\n\nĐiều nào sau đây, nếu đúng, cho thấy kế hoạch **khó đạt** mục tiêu nhất?",
+"choices": [
+"Mức phạt 200 nghìn đồng tương đương nửa ngày lương của phần lớn nhân viên.",
+"Một số công ty khác cũng áp dụng hình thức phạt tương tự.",
+"Công ty có hệ thống chấm công bằng vân tay.",
+"Phần lớn các lần đi muộn là do xe đưa đón của công ty thường xuyên đến trễ, nhân viên không thể chủ động.",
+"Nhân viên được thông báo về chính sách mới trước một tháng."
+],
+"answer": "D",
+"explain": {
+"dang": "Làm yếu kế hoạch: tìm lý do biện pháp không tác động được vào nguyên nhân thật.",
+"ketluan": "Phạt tiền → nhân viên đi muộn ít đi.",
+"lohong": "Kế hoạch giả định việc đi muộn nằm trong tầm kiểm soát của nhân viên.",
+"dapan": "(D): đi muộn chủ yếu do xe đưa đón trễ → phạt cũng không thay đổi được → làm yếu. (A), (C), (E) giúp kế hoạch hiệu quả hơn. (B) không liên quan."
+}
+},
+{
+"id": "V2",
+"type": "mc",
+"kho": 2,
+"chude": "CR · Làm mạnh (loại yếu tố gây nhiễu)",
+"stem": "Một nghiên cứu cho thấy người uống trà xanh mỗi ngày có tỉ lệ mắc bệnh tim thấp hơn 20% so với người không uống. Các tác giả kết luận rằng trà xanh giúp giảm nguy cơ bệnh tim.\n\nĐiều nào sau đây, nếu đúng, làm **mạnh** kết luận nhiều nhất?",
+"choices": [
+"Sau khi tính đến tuổi, chế độ ăn, việc hút thuốc và mức vận động, chênh lệch về tỉ lệ bệnh tim giữa hai nhóm vẫn gần như nguyên vẹn.",
+"Người uống trà xanh thường ăn nhiều rau và ít hút thuốc hơn.",
+"Trà xanh có giá rẻ và dễ mua.",
+"Một số người uống trà xanh mỗi ngày vẫn mắc bệnh tim.",
+"Cà phê cũng được nhiều người uống mỗi ngày."
+],
+"answer": "A",
+"explain": {
+"dang": "Làm mạnh kết luận nhân quả từ dữ liệu quan sát.",
+"ketluan": "Trà xanh là nguyên nhân làm giảm nguy cơ bệnh tim.",
+"lohong": "Người uống trà có thể sống lành mạnh hơn về nhiều mặt (yếu tố gây nhiễu).",
+"dapan": "(A) loại bỏ các yếu tố gây nhiễu mà chênh lệch vẫn còn → làm mạnh. (B) chính là yếu tố gây nhiễu → làm yếu. (C), (E) không liên quan. (D) vài trường hợp lẻ không ảnh hưởng tỉ lệ."
+}
+},
+{
+"id": "V3",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Giả định",
+"stem": "Công ty R tuyển nhân viên chủ yếu qua giới thiệu nội bộ. Giám đốc cho rằng: “Người được giới thiệu thường gắn bó với công ty lâu hơn. Vì vậy, nếu thưởng tiền cho nhân viên giới thiệu được người mới, tỉ lệ nghỉ việc của công ty sẽ giảm.”\n\nLập luận của giám đốc dựa vào giả định nào sau đây?",
+"choices": [
+"Chi phí thưởng thấp hơn chi phí tuyển dụng qua quảng cáo.",
+"Hầu hết nhân viên đều có bạn bè muốn làm việc tại R.",
+"Những người được giới thiệu vì người giới thiệu muốn nhận thưởng cũng sẽ gắn bó với công ty lâu như những người được giới thiệu trước đây.",
+"Tỉ lệ nghỉ việc ở R cao hơn mức trung bình của ngành.",
+"Người được giới thiệu có năng suất cao hơn người tuyển qua quảng cáo."
+],
+"answer": "C",
+"explain": {
+"dang": "Tìm giả định; chú ý khi một điều kiện mới (tiền thưởng) có thể thay đổi bản chất của nhóm.",
+"ketluan": "Thưởng tiền cho việc giới thiệu → tỉ lệ nghỉ việc giảm.",
+"lohong": "Khi có tiền thưởng, người ta có thể giới thiệu bừa vì tiền, nên người mới chưa chắc gắn bó như trước.",
+"dapan": "(C). Phủ định: “người được giới thiệu vì tiền thưởng sẽ nghỉ sớm” → kế hoạch không giảm nghỉ việc → lập luận sụp. (B) quá mạnh. (A), (D), (E) không bắt buộc."
+}
+},
+{
+"id": "V4",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Làm yếu (nhân quả ngược)",
+"stem": "Các công ty có chính sách làm việc linh hoạt có lợi nhuận trung bình cao hơn các công ty không có chính sách này. Một chuyên gia kết luận rằng làm việc linh hoạt giúp công ty tăng lợi nhuận.\n\nĐiều nào sau đây, nếu đúng, làm **yếu** kết luận nhiều nhất?",
+"choices": [
+"Nhân viên ở các công ty có chính sách linh hoạt cho biết họ hài lòng hơn.",
+"Chính sách làm việc linh hoạt bắt đầu phổ biến từ năm 2020.",
+"Một số công ty có chính sách linh hoạt vẫn thua lỗ.",
+"Chính sách linh hoạt giúp công ty tiết kiệm chi phí thuê văn phòng.",
+"Các công ty thường chỉ áp dụng chính sách linh hoạt sau khi đã có lợi nhuận cao và dư nguồn lực."
+],
+"answer": "E",
+"explain": {
+"dang": "Làm yếu kết luận nhân quả.",
+"ketluan": "Làm việc linh hoạt là nguyên nhân giúp lợi nhuận cao hơn.",
+"lohong": "Có thể ngược lại: lợi nhuận cao trước, rồi mới đủ sức áp dụng chính sách (nhân quả ngược).",
+"dapan": "(E) chỉ ra nhân quả ngược → làm yếu. (A), (D) làm mạnh. (C) vài trường hợp lẻ không ảnh hưởng trung bình. (B) không liên quan."
+}
+},
+{
+"id": "V5",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Đánh giá lập luận",
+"stem": "Thành phố P bắt đầu thu phí ô tô đi vào khu trung tâm giờ cao điểm. Sáu tháng sau, thời gian di chuyển trung bình vào trung tâm giảm 18%. Thị trưởng kết luận rằng chính sách thu phí đã làm giảm ùn tắc.\n\nThông tin nào sau đây **hữu ích nhất** để đánh giá kết luận của thị trưởng?",
+"choices": [
+"Mức phí cụ thể là bao nhiêu.",
+"Thời gian di chuyển trên các tuyến đường không bị thu phí của P trong cùng thời kỳ có giảm tương tự hay không.",
+"Số tiền thu được được dùng vào việc gì.",
+"Người dân có ủng hộ chính sách hay không.",
+"Các thành phố khác có định áp dụng chính sách tương tự hay không."
+],
+"answer": "B",
+"explain": {
+"dang": "Đánh giá lập luận: tìm câu hỏi mà hai câu trả lời khác nhau dẫn tới hai đánh giá khác nhau.",
+"ketluan": "Thu phí là nguyên nhân làm giảm ùn tắc.",
+"lohong": "Có thể giao thông cả thành phố đều giảm vì lý do khác (mùa, đường mới, giá xăng…).",
+"dapan": "(B): nếu đường không thu phí cũng giảm 18% → có nguyên nhân chung, lập luận yếu; nếu không giảm → thu phí có vẻ có tác dụng. Các đáp án khác không ảnh hưởng quan hệ nhân quả."
+}
+},
+{
+"id": "V6",
+"type": "mc",
+"kho": 2,
+"chude": "CR · Lỗi lập luận (mẫu không đại diện)",
+"stem": "Một khảo sát trên trang mạng xã hội chính thức của hãng sữa chua Y cho thấy 92% người trả lời thích sữa chua Y hơn các hãng khác. Hãng kết luận rằng đa số người tiêu dùng Việt Nam thích sữa chua Y nhất.\n\nLập luận trên dễ bị phê phán nhất vì nó",
+"choices": [
+"dựa vào ý kiến của nhóm người có thể vốn đã yêu thích sản phẩm, nên không đại diện cho người tiêu dùng nói chung.",
+"coi một điều kiện cần như thể là điều kiện đủ.",
+"không nêu giá của sữa chua Y.",
+"dùng chính kết luận làm tiền đề (lập luận vòng quanh).",
+"nhầm lẫn giữa tương quan và nhân quả."
+],
+"answer": "A",
+"explain": {
+"dang": "Tìm lỗi lập luận.",
+"ketluan": "Đa số người tiêu dùng Việt Nam thích sữa chua Y nhất.",
+"lohong": "Người theo dõi trang của hãng thường là fan của hãng → mẫu lệch.",
+"dapan": "(A) chỉ đúng lỗi mẫu không đại diện. (E) không có quan hệ nhân quả nào được nêu. (B), (C), (D) không xuất hiện trong lập luận."
+}
+},
+{
+"id": "V7",
+"type": "mc",
+"kho": 2,
+"chude": "CR · Suy luận chắc chắn đúng",
+"stem": "Cửa hàng H **chỉ** giao hàng miễn phí cho đơn hàng từ 300 nghìn đồng trở lên. Đơn hàng của chị Mai được giao miễn phí. Đơn hàng của anh Nam trị giá 250 nghìn đồng.\n\nNếu các thông tin trên đúng, điều nào sau đây **chắc chắn** đúng?",
+"choices": [
+"Đơn hàng của chị Mai trị giá trên 300 nghìn đồng.",
+"Mọi đơn hàng từ 300 nghìn đồng trở lên đều được giao miễn phí.",
+"Chị Mai và anh Nam mua cùng một loại sản phẩm.",
+"Đơn hàng của anh Nam không được giao miễn phí.",
+"Anh Nam sẽ mua thêm để được giao miễn phí."
+],
+"answer": "D",
+"explain": {
+"dang": "Suy luận (must be true). Chữ “chỉ” nghĩa là: được miễn phí → đơn ≥ 300 nghìn.",
+"ketluan": "Đơn dưới 300 nghìn thì không được miễn phí.",
+"lohong": "Bẫy: “từ 300 trở lên” khác “trên 300”; và đảo ngược mệnh đề.",
+"dapan": "(D) chắc chắn đúng. (A) sai vì đơn của chị Mai có thể đúng bằng 300. (B) là đảo ngược của chữ “chỉ”. (C), (E) không suy ra được từ dữ kiện."
+}
+},
+{
+"id": "V8",
+"type": "mc",
+"kho": 2,
+"passage": "p1",
+"chude": "RC · Vai trò đoạn văn",
+"stem": "Đoạn (2) có vai trò gì trong cả bài?",
+"choices": [
+"Bác bỏ hoàn toàn khái niệm “mỏ neo” trong đàm phán.",
+"Đưa thêm ví dụ ủng hộ lời khuyên ở đoạn (1) mà không nêu ngoại lệ nào.",
+"Chỉ ra rằng lời khuyên ở đoạn (1) chỉ hiệu quả trong một số điều kiện và có thể gây bất lợi khi ứng viên thiếu thông tin.",
+"Giới thiệu lời khuyên nên đưa ra một khoảng lương.",
+"So sánh mức lương giữa các ngành nghề."
+],
+"answer": "C",
+"explain": {
+"dang": "RC, vai trò của một đoạn.",
+"ketluan": "Đoạn 2 bắt đầu bằng “Tuy nhiên” và nêu hai trường hợp: có thông tin thì lợi, thiếu thông tin thì hại.",
+"lohong": "Bẫy: (A) quá mạnh, bài không phủ nhận mỏ neo; (D) là vai trò của đoạn 3.",
+"dapan": "(C). (B) sai vì đoạn 2 nêu rõ ngoại lệ. (E) không có trong bài."
+}
+},
+{
+"id": "V9",
+"type": "mc",
+"kho": 2,
+"passage": "p1",
+"chude": "RC · Chi tiết",
+"stem": "Theo đoạn văn, việc ứng viên đưa ra mức lương trước có lợi cho ứng viên khi nào?",
+"choices": [
+"Khi con số đưa ra càng cao càng tốt.",
+"Khi ứng viên thiếu thông tin về thị trường.",
+"Khi nhà tuyển dụng đã ra giá trước.",
+"Trong mọi trường hợp.",
+"Khi ứng viên nắm rõ mức lương thị trường."
+],
+"answer": "E",
+"explain": {
+"dang": "RC, chi tiết.",
+"ketluan": "Đoạn 2: “Khi ứng viên nắm rõ mức lương thị trường, việc ra giá trước giúp họ đạt mức lương cao hơn”.",
+"lohong": "Bẫy (A) trái đoạn 3 (quá cao có thể làm dừng đàm phán); (D) trái đoạn 2.",
+"dapan": "(E). (B) ngược lại; (C) bài không nói."
+}
+},
+{
+"id": "V10",
+"type": "mc",
+"kho": 3,
+"passage": "p1",
+"chude": "RC · Áp dụng",
+"stem": "Hà biết mức lương thị trường cho vị trí của mình là 18–20 triệu đồng, và Hà sẵn sàng nhận thấp nhất 17 triệu đồng. Theo lời khuyên ở đoạn (3), khoảng lương nào Hà nên đề xuất?",
+"choices": [
+"15–20 triệu đồng",
+"19–21 triệu đồng",
+"17–19 triệu đồng",
+"25–30 triệu đồng",
+"12–17 triệu đồng"
+],
+"answer": "B",
+"explain": {
+"dang": "RC, áp dụng lời khuyên vào tình huống mới.",
+"ketluan": "Đoạn 3: khoảng lương hợp lý so với thị trường, mức thấp nhất cao hơn mức sẵn sàng chấp nhận (17).",
+"lohong": "Cần thỏa cả hai điều kiện: mức thấp > 17 và không quá cao so với thị trường.",
+"dapan": "(B) 19–21: mức thấp 19 > 17, sát thị trường. (C) mức thấp bằng 17, không “cao hơn”. (A), (E) mức thấp dưới 17. (D) quá cao, có thể làm dừng đàm phán."
+}
+}
+]
+},
+{
+"key": "DI",
+"ten": "Data Insights",
+"ten_en": "Data Insights",
+"phut": 23,
+"ghichu": "Được dùng máy tính. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+"items": [
+{
+"id": "DI1",
+"type": "ds",
+"kho": 2,
+"chude": "DS · Biểu thức",
+"stem": "Giá trị của 2x + 3y là bao nhiêu?",
+"s1": "4x + 6y = 18.",
+"s2": "x − y = 1.",
+"answer": "A",
+"explain": "(1): chia 2 → 2x + 3y = 9 → đủ (không cần biết x, y riêng). (2): một phương trình hai ẩn, không suy ra 2x + 3y → không đủ. Đáp án (A)."
+},
+{
+"id": "DI2",
+"type": "ds",
+"kho": 2,
+"chude": "DS · Số dư",
+"stem": "Một lớp có bao nhiêu học sinh?",
+"s1": "Nếu xếp mỗi bàn 4 học sinh thì thừa 2 học sinh.",
+"s2": "Số học sinh từ 30 đến 40.",
+"answer": "E",
+"explain": "Gộp cả hai: số chia 4 dư 2 trong khoảng 30–40 là 30, 34, 38 → vẫn có ba khả năng → (E)."
+},
+{
+"id": "DI3",
+"type": "ds",
+"kho": 3,
+"chude": "DS · Bất đẳng thức",
+"stem": "x và y là các số dương. x có lớn hơn y không?",
+"s1": "xy > 1.",
+"s2": "x² > y².",
+"answer": "B",
+"explain": "(1): x = 2, y = 1 → có; x = 1, y = 2 → không → không đủ. (2): x² > y² với x, y dương ⇔ x > y → đủ. Đáp án (B). Lưu ý: nếu không có điều kiện “dương” thì (2) không đủ."
+},
+{
+"id": "DI4",
+"type": "ds",
+"kho": 3,
+"chude": "DS · Giá trị lớn nhất",
+"stem": "Bốn số nguyên dương khác nhau có trung bình cộng là 10. Số lớn nhất trong bốn số có lớn hơn 20 không?",
+"s1": "Số nhỏ nhất là 8.",
+"s2": "Tổng của hai số nhỏ nhất là 17.",
+"answer": "D",
+"explain": "Tổng bốn số = 40. (1): ba số còn lại đều > 8 và khác nhau, nhỏ nhất là 9 và 10 → số lớn nhất ≤ 40 − 8 − 9 − 10 = 13 → chắc chắn không > 20 → đủ. (2): hai số lớn có tổng 23 và đều lớn hơn số thứ hai → số thứ hai chỉ có thể là 9 hoặc 10 → số lớn nhất ≤ 13 → đủ. Đáp án (D)."
+},
+{
+"id": "DI5",
+"type": "tf",
+"kho": 2,
+"data": "t1",
+"chude": "Phân tích bảng",
+"stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+"statements": [
+"Có đúng một nhân viên không đạt chỉ tiêu doanh số.",
+"Nhân viên có doanh số cao nhất cũng là người có tỉ lệ hoàn thành chỉ tiêu cao nhất.",
+"Doanh số trung bình trên mỗi khách hàng mới của Minh cao hơn của Lan."
+],
+"answer": [
+"D",
+"D",
+"S"
+],
+"explain": "(a) Chỉ Minh (350 < 400) không đạt → Đúng. (b) Hùng có doanh số cao nhất (600) và tỉ lệ 600/480 = 125%, cao nhất (Lan, Thảo, Quân 120%, Minh 87,5%) → Đúng. (c) Minh 350/18 ≈ 19,4; Lan 480/12 = 40 → Sai."
+},
+{
+"id": "DI6",
+"type": "tf",
+"kho": 3,
+"data": "t1",
+"chude": "Phân tích bảng",
+"stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+"statements": [
+"Tổng doanh số của cả nhóm vượt tổng chỉ tiêu của cả nhóm hơn 15%.",
+"Doanh số trên mỗi khách hàng mới của Thảo thấp hơn của Quân.",
+"Nếu chỉ tiêu của Minh giảm 10%, Minh sẽ đạt chỉ tiêu."
+],
+"answer": [
+"S",
+"D",
+"S"
+],
+"explain": "(a) Tổng doanh số 2.150, tổng chỉ tiêu 1.880 → vượt 270/1.880 ≈ 14,4% → Sai (bẫy: sát 15%). (b) Thảo 420/15 = 28; Quân 300/6 = 50 → Đúng. (c) Chỉ tiêu mới 360 > 350 → vẫn chưa đạt → Sai."
+},
+{
+"id": "DI7",
+"type": "blanks",
+"kho": 2,
+"data": "c1",
+"chude": "Đọc biểu đồ",
+"stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+"blanks": [
+{
+"label": "Từ 2021 đến 2026, số người đăng ký tăng (phần trăm)",
+"options": [
+"25%",
+"100%",
+"125%",
+"225%"
+],
+"answer": "125%"
+},
+{
+"label": "Năm duy nhất có số người đăng ký giảm so với năm trước là",
+"options": [
+"2022",
+"2023",
+"2024",
+"2025"
+],
+"answer": "2024"
+}
+],
+"explain": "(1) (45 − 20)/20 = 125%. Bẫy: 225% là tỉ lệ 45/20 (gấp 2,25 lần), không phải phần trăm tăng. (2) 2024: 27 < 30 → giảm."
+},
+{
+"id": "DI8",
+"type": "blanks",
+"kho": 3,
+"data": "c2",
+"chude": "Đọc biểu đồ",
+"stem": "Một ngày làm việc của nhân viên văn phòng kéo dài 8 giờ, phân bổ như biểu đồ. Chọn đáp án cho từng chỗ trống.",
+"blanks": [
+{
+"label": "Thời gian dành cho email mỗi ngày (phút)",
+"options": [
+"80",
+"96",
+"100",
+"120"
+],
+"answer": "96"
+},
+{
+"label": "Nếu thời gian họp giảm một nửa và toàn bộ thời gian tiết kiệm được chuyển sang việc chuyên môn, việc chuyên môn chiếm",
+"options": [
+"50%",
+"55%",
+"57,5%",
+"70%"
+],
+"answer": "57,5%"
+}
+],
+"explain": "(1) 8 giờ = 480 phút; 20% × 480 = 96. (2) Họp giảm một nửa: 25% → 12,5%, tiết kiệm 12,5%. Chuyên môn: 45% + 12,5% = 57,5%. Bẫy: 70% là cộng cả 25%."
+},
+{
+"id": "DI9",
+"type": "twopart",
+"kho": 2,
+"chude": "Two-part · Hệ phương trình",
+"stem": "Một cửa hàng mua mỗi chiếc bánh với giá a nghìn đồng và bán với giá b nghìn đồng, trong đó giá bán gấp đôi giá mua. Bán 50 chiếc bánh, cửa hàng lãi 500 nghìn đồng.\n\nChọn **một** giá trị cho a và **một** giá trị cho b.",
+"cols": [
+"a",
+"b"
+],
+"options": [
+"8",
+"10",
+"12",
+"16",
+"20",
+"24"
+],
+"answer": [
+"10",
+"20"
+],
+"explain": "50(b − a) = 500 → b − a = 10. b = 2a → a = 10, b = 20."
+},
+{
+"id": "DI10",
+"type": "twopart",
+"kho": 3,
+"chude": "Two-part · Logic điều kiện",
+"stem": "Quy định thưởng Tết của công ty K: nhân viên **chỉ** được thưởng nếu (i) đã làm việc ít nhất 6 tháng và (ii) không vi phạm kỷ luật trong năm nay. Nhân viên đáp ứng cả hai điều kiện thì chắc chắn được thưởng.\n\nChọn **một** trường hợp chắc chắn được thưởng và **một** trường hợp chắc chắn không được thưởng.",
+"cols": [
+"Chắc chắn được",
+"Chắc chắn không"
+],
+"options": [
+"Làm việc 8 tháng, không vi phạm kỷ luật năm nay.",
+"Làm việc 4 tháng, không vi phạm kỷ luật năm nay.",
+"Làm việc 1 năm, chưa rõ có vi phạm kỷ luật hay không.",
+"Làm việc 2 năm, đã nghỉ phép 10 ngày trong năm.",
+"Thực tập sinh, chưa rõ thời gian làm việc."
+],
+"answer": [
+"Làm việc 8 tháng, không vi phạm kỷ luật năm nay.",
+"Làm việc 4 tháng, không vi phạm kỷ luật năm nay."
+],
+"explain": "Được thưởng ⇔ (≥ 6 tháng) và (không vi phạm). Trường hợp 1 đủ cả hai → chắc chắn được. Trường hợp 2 chưa đủ 6 tháng → chắc chắn không. Trường hợp 3, 4, 5 thiếu thông tin về một điều kiện nên không chắc chắn."
+}
+],
+"data": {
+"t1": {
+"kind": "table",
+"title": "Kết quả bán hàng quý IV của nhóm kinh doanh",
+"head": [
+"Nhân viên",
+"Doanh số (triệu đ)",
+"Chỉ tiêu (triệu đ)",
+"Khách hàng mới"
+],
+"rows": [
+[
+"Lan",
+"480",
+"400",
+"12"
+],
+[
+"Minh",
+"350",
+"400",
+"18"
+],
+[
+"Hùng",
+"600",
+"480",
+"9"
+],
+[
+"Thảo",
+"420",
+"350",
+"15"
+],
+[
+"Quân",
+"300",
+"250",
+"6"
+]
+],
+"note": "Tỉ lệ hoàn thành chỉ tiêu = doanh số ÷ chỉ tiêu."
+},
+"c1": {
+"kind": "bars",
+"title": "Số người đăng ký khóa học tiếng Anh của trung tâm E (nghìn người)",
+"bars": [
+[
+"2021",
+20
+],
+[
+"2022",
+25
+],
+[
+"2023",
+30
+],
+[
+"2024",
+27
+],
+[
+"2025",
+36
+],
+[
+"2026",
+45
+]
+],
+"unit": ""
+},
+"c2": {
+"kind": "bars",
+"title": "Phân bổ thời gian trong ngày làm việc 8 giờ",
+"bars": [
+[
+"Việc chuyên môn",
+45
+],
+[
+"Họp",
+25
+],
+[
+"Email",
+20
+],
+[
+"Khác",
+10
+]
+],
+"unit": "%"
+}
+}
+}
+]
+}
