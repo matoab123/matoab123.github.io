@@ -15,6 +15,7 @@ rồi mở địa chỉ hiện ra.
 ## Làm thành app
 Có thể bọc bằng Capacitor (Android/iOS), Electron hoặc Tauri (máy tính), hoặc PWA.
 
-Trang �ang ch?y t?i: https://matoab123.github.io/
 
-C?p nh?t: s?a file, commit r?i ch?y `git push live main` (trang t? c?p nh?t sau kho?ng 1 ph�t). Kho ri�ng t� `origin` ch? �? l�u b?n sao.
+Trang đang chạy tại: https://matoab123.github.io/
+
+Cập nhật: sửa file, commit rồi chạy `git push live main` (trang tự cập nhật sau khoảng 1 phút). Kho riêng tư `origin` chỉ để lưu bản sao.
