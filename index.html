@@ -404,13 +404,14 @@ function ringSvg(test){
   return out;
 }
 function renderHome(){
-  const e=pickToday();if(!e)return;const t=TESTS[e.id];if(!t)return;
+  const e=pickToday();if(!e)return;const t=TESTS[e.id];
+  if(!t){loadTest(e.id).then(renderHome).catch(()=>{});return} /* sang ngày mới: tải đề mới rồi vẽ lại */
   $('h-tag').textContent=(e.id.slice(0,10)===today()?'Đề hôm nay':'Đề mới nhất')+' · '+t.ngay;
   $('h-title').textContent='Đề số '+t.so;
   $('h-note').textContent=e.id.slice(0,10)===today()?'':'Đề hôm nay có sẵn từ 7 giờ sáng.';
   $('eps').innerHTML=t.sections.map(s=>{const r=RESULTS[t.id+'_'+s.key];
     return `<div class="ep"><span class="n" style="background:linear-gradient(150deg,${COL[s.key][0]},${COL[s.key][1]})">${esc(s.key)}</span>
-    <div><b>${esc(s.ten)}</b><small>${s.items.length} câu · ${s.phut} phút${r?' · làm trong '+Math.round(r.seconds/60)+' phút':''}</small></div>
+    <div><b>${esc(s.ten)}</b><small>${s.items.length} câu · ${s.phut} phút${r&&r.seconds?' · làm trong '+Math.round(r.seconds/60)+' phút':''}</small></div>
     ${r?`<button data-go="${esc(t.id)}|${esc(s.key)}|review"><span class="score">${(rEst(r)||{}).s??''}</span> <small>${r.correct}/${r.total}</small></button>`:`<button class="pri" data-go="${esc(t.id)}|${esc(s.key)}">Làm</button>`}</div>`}).join('');
   $('ring').innerHTML=ringSvg(t);
   drawLevel();const sd=streakDays();$('streak').hidden=!sd;$('streak').textContent='Chuỗi '+sd+' ngày liên tiếp';
@@ -576,7 +577,8 @@ document.addEventListener('change',e=>{
 $('x-prev').onclick=()=>{cur.i--;drawQ()};$('x-next').onclick=()=>{cur.i++;drawQ()};
 $('x-submit').onclick=askSubmit;$('x-submit2').onclick=askSubmit;$('m-yes').onclick=submit;$('m-no').onclick=()=>$('modal').hidden=true;
 $('x-back').onclick=exitExam;
-$('start-all').onclick=()=>{const e=pickToday();if(!e)return;const t=TESTS[e.id];const s=t.sections.find(x=>!RESULTS[t.id+'_'+x.key])||t.sections[0];openSec(t.id,s.key,!!RESULTS[t.id+'_'+s.key])};
+$('start-all').onclick=async()=>{const e=pickToday();if(!e)return;const t=await loadTest(e.id);const s=t.sections.find(x=>!RESULTS[t.id+'_'+x.key])||t.sections[0];openSec(t.id,s.key,!!RESULTS[t.id+'_'+s.key])};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&INDEX.length&&$('exam').hidden)renderHome()});
 document.addEventListener('keydown',e=>{if($('exam').hidden||e.target.tagName==='SELECT')return;if(e.key==='ArrowRight'&&cur.i<cur.s.items.length-1){cur.i++;drawQ()}if(e.key==='ArrowLeft'&&cur.i>0){cur.i--;drawQ()}});
 addEventListener('hashchange',()=>{if(!$('exam').hidden)exitExam();route()});
 
