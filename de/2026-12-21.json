@@ -10,7 +10,7 @@
                          "ghichu":  "Đề đủ độ dài GMAT Focus: 21 câu, 45 phút. Không dùng máy tính. Đọc kỹ chữ in đậm.",
                          "items":  [
                                        {
-                                           "id":  "Q1",
+                                           "id":"Q1",
                                            "type":  "mc",
                                            "kho":  2,
                                            "chude":  "Chuyển động ngược chiều",
@@ -26,39 +26,7 @@
                                            "explain":  "Vận tốc lại gần nhau = 4 + 6 = 10 km/h → 30 ÷ 10 = 3 giờ. Bẫy: đi ngược chiều thì **cộng** vận tốc; trừ (6 − 4 = 2) sẽ ra 15 giờ."
                                        },
                                        {
-                                           "id":  "Q2",
-                                           "type":  "mc",
-                                           "kho":  2,
-                                           "chude":  "Tuổi",
-                                           "stem":  "Hiện nay tuổi của người cha gấp 3 lần tuổi của con. Sau 12 năm nữa, tuổi cha gấp 2 lần tuổi con. Hiện nay người con bao nhiêu tuổi?",
-                                           "choices":  [
-                                                           "6",
-                                                           "8",
-                                                           "10",
-                                                           "12",
-                                                           "15"
-                                                       ],
-                                           "answer":  "D",
-                                           "explain":  "Gọi tuổi con là x: 3x + 12 = 2(x + 12) → x = 12. Kiểm tra: con 12, cha 36; sau 12 năm là 24 và 48 (gấp đôi)."
-                                       },
-                                       {
-                                           "id":  "Q3",
-                                           "type":  "mc",
-                                           "kho":  2,
-                                           "chude":  "Tổng các bội số",
-                                           "stem":  "Tổng của tất cả các số nguyên dương **không vượt quá 100** và chia hết cho 7 là bao nhiêu?",
-                                           "choices":  [
-                                                           "700",
-                                                           "735",
-                                                           "770",
-                                                           "805",
-                                                           "840"
-                                                       ],
-                                           "answer":  "B",
-                                           "explain":  "Các số là 7, 14, ..., 98 = 7 × (1 + 2 + ... + 14) = 7 × 105 = 735. Bẫy: 105 (14·15/2) là tổng 1..14, phải nhân thêm 7."
-                                       },
-                                       {
-                                           "id":  "Q4",
+                                           "id":"Q2",
                                            "type":  "mc",
                                            "kho":  2,
                                            "chude":  "Bất phương trình",
@@ -74,23 +42,7 @@
                                            "explain":  "3x − 7 \u003c 2x + 5 → x \u003c 12. Kết hợp x \u003e 4: x = 5, 6, ..., 11 (7 số, trung bình 8) → tổng 56. Bẫy: đưa 4 vào (60) hoặc 12 vào (68)."
                                        },
                                        {
-                                           "id":  "Q5",
-                                           "type":  "mc",
-                                           "kho":  2,
-                                           "chude":  "Nghiệm phương trình",
-                                           "stem":  "Gọi p và q là hai nghiệm của phương trình x² − 5x + 6 = 0. Giá trị của p² + q² là bao nhiêu?",
-                                           "choices":  [
-                                                           "5",
-                                                           "6",
-                                                           "11",
-                                                           "12",
-                                                           "13"
-                                                       ],
-                                           "answer":  "E",
-                                           "explain":  "x² − 5x + 6 = (x − 2)(x − 3) → nghiệm 2 và 3 → 4 + 9 = 13. Bẫy: 5 là tổng, 6 là tích."
-                                       },
-                                       {
-                                           "id":  "Q6",
+                                           "id":"Q3",
                                            "type":  "mc",
                                            "kho":  2,
                                            "chude":  "Lãi kép và lãi đơn",
@@ -106,39 +58,7 @@
                                            "explain":  "Lãi đơn: 20 × 10% × 2 = 4 triệu. Lãi kép: 20 × 1,1² − 20 = 24,2 − 20 = 4,2 triệu. Chênh 0,2 triệu = 200 nghìn đồng."
                                        },
                                        {
-                                           "id":  "Q7",
-                                           "type":  "mc",
-                                           "kho":  2,
-                                           "chude":  "Hằng đẳng thức",
-                                           "stem":  "Cho x và y là các số dương thỏa mãn x + y = 10 và x² − y² = 40. Giá trị của xy là bao nhiêu?",
-                                           "choices":  [
-                                                           "9",
-                                                           "12",
-                                                           "15",
-                                                           "18",
-                                                           "21"
-                                                       ],
-                                           "answer":  "E",
-                                           "explain":  "x² − y² = (x − y)(x + y) → x − y = 4. Cùng x + y = 10 → x = 7, y = 3 → xy = 21."
-                                       },
-                                       {
-                                           "id":  "Q8",
-                                           "type":  "mc",
-                                           "kho":  2,
-                                           "chude":  "Lũy thừa",
-                                           "stem":  "Nếu 2^(x+1) + 2^x = 24 thì x bằng bao nhiêu?",
-                                           "choices":  [
-                                                           "2",
-                                                           "3",
-                                                           "4",
-                                                           "5",
-                                                           "6"
-                                                       ],
-                                           "answer":  "B",
-                                           "explain":  "2^(x+1) + 2^x = 2·2^x + 2^x = 3·2^x = 24 → 2^x = 8 → x = 3."
-                                       },
-                                       {
-                                           "id":  "Q9",
+                                           "id":"Q4",
                                            "type":  "mc",
                                            "kho":  2,
                                            "chude":  "Trung bình và loại bỏ giá trị",
@@ -154,7 +74,7 @@
                                            "explain":  "Tổng 5 bài = 5 × 8,2 = 41. Tổng 4 bài = 4 × 8,5 = 34. Bài thấp nhất = 41 − 34 = 7."
                                        },
                                        {
-                                           "id":  "Q10",
+                                           "id":"Q5",
                                            "type":  "mc",
                                            "kho":  2,
                                            "chude":  "Xác suất tung đồng xu",
@@ -170,7 +90,7 @@
                                            "explain":  "Số cách có đúng 2 ngửa = C(4,2) = 6 trên tổng 2⁴ = 16 → 6/16 = 3/8."
                                        },
                                        {
-                                           "id":  "Q11",
+                                           "id":"Q6",
                                            "type":  "mc",
                                            "kho":  2,
                                            "chude":  "Hợp kim",
@@ -186,7 +106,7 @@
                                            "explain":  "30x + 50y = 42(x + y) → 8y = 12x → x : y = 8 : 12 = 2 : 3. Cách nhanh: 42 gần 50 hơn nên B nhiều hơn A."
                                        },
                                        {
-                                           "id":  "Q12",
+                                           "id":"Q7",
                                            "type":  "mc",
                                            "kho":  2,
                                            "chude":  "Hình vuông và hình tròn nội tiếp",
@@ -201,40 +121,15 @@
                                            "answer":  "D",
                                            "explain":  "Hình tròn nội tiếp có đường kính bằng cạnh = 10 → bán kính 5 → diện tích 25π. Phần còn lại = 100 − 25π."
                                        },
+                                       {"id":"Q8","type":"mc","kho":3,"chude":"Xếp hàng không cặp nào kề","stem":"Ba cặp vợ chồng xếp thành một hàng ngang 6 người. Có bao nhiêu cách xếp sao cho **không** cặp nào đứng cạnh nhau?","choices":["120","192","288","240","480"],"answer":"D","explain":"Bao hàm – loại trừ: tổng 6! = 720. Một cặp cụ thể kề nhau: 2 × 5! = 240 (có 3 cặp). Hai cặp cùng kề: 4 × 4! = 96 (3 cách chọn). Cả ba kề: 8 × 3! = 48. Đáp số: 720 − 3×240 + 3×96 − 48 = 240. Bẫy: quên trừ số hạng cuối → 288."},
+                                       {"id":"Q9","type":"mc","kho":3,"chude":"Số lập phương đúng","stem":"Số nguyên dương n **nhỏ nhất** để 180n là lập phương của một số nguyên là bao nhiêu?","choices":["30","150","300","450","900"],"answer":"B","explain":"180 = 2² × 3² × 5. Mỗi số mũ phải chia hết cho 3 → n cần 2 × 3 × 5² = 150. Kiểm tra: 180 × 150 = 27000 = 30³. Bẫy: chọn 30 hoặc 900 do chỉ bổ sung một phần số mũ."},
+                                       {"id":"Q10","type":"mc","kho":3,"chude":"Tỉ số diện tích tam giác","stem":"Tam giác ABC có điểm D trên cạnh BC sao cho BD : DC = 2 : 3. E là trung điểm của AD. Nếu diện tích tam giác ABE bằng 12 thì diện tích tam giác ABC bằng bao nhiêu?","choices":["30","40","48","50","60"],"answer":"E","explain":"E là trung điểm AD nên diện tích ABE bằng một nửa ABD → ABD = 24. ABD và ABC chung đường cao từ A, đáy BD = 2/5 BC → ABC = 24 × 5/2 = 60. Bẫy: dùng tỉ số 2/3 (BD/DC) → 36, hoặc quên bước trung điểm → 30."},
+                                       {"id":"Q11","type":"mc","kho":3,"chude":"Xác suất có điều kiện","stem":"Dây chuyền A làm ra 60% sản phẩm của một nhà máy với tỉ lệ lỗi 2%; dây chuyền B làm ra 40% với tỉ lệ lỗi 5%. Lấy ngẫu nhiên một sản phẩm và thấy nó **bị lỗi**. Xác suất sản phẩm đó của dây chuyền B là bao nhiêu?","choices":["2/5","1/2","5/7","3/8","5/8"],"answer":"E","explain":"Lỗi từ A: 0,6 × 0,02 = 0,012. Lỗi từ B: 0,4 × 0,05 = 0,020. Trong số sản phẩm lỗi, B chiếm 0,020/0,032 = 5/8. Bẫy: 2/5 là tỉ lệ sản lượng, 5/7 là chỉ so hai tỉ lệ lỗi."},
+                                       {"id":"Q12","type":"mc","kho":3,"chude":"Tổng hai giá trị tuyệt đối","stem":"Có bao nhiêu số nguyên x thỏa mãn |x − 3| + |x + 5| ≤ 12?","choices":["9","13","12","11","15"],"answer":"B","explain":"Tổng khoảng cách từ x đến 3 và −5. Trong đoạn [−5; 3] tổng bằng 8; còn dư 4, chia đều ra mỗi phía 2 đơn vị → x thuộc [−7; 5]: 13 số nguyên. Bẫy: chỉ đếm đoạn [−5; 3] được 9."},
+                                       {"id":"Q13","type":"mc","kho":3,"chude":"Parabol và tam giác","stem":"Parabol y = x² − 6x + k cắt trục hoành tại hai điểm phân biệt. Hai giao điểm đó cùng với đỉnh parabol tạo thành một tam giác có diện tích 8. Giá trị của k là bao nhiêu?","choices":["1","3","7","5","8"],"answer":"D","explain":"Hai nghiệm là 3 ± d với d² = 9 − k. Đáy = 2d, đỉnh có tung độ k − 9 = −d² nên chiều cao d². Diện tích = d³ = 8 → d = 2 → k = 5. Bẫy: đặt đáy là d thay vì 2d."},
+                                       {"id":"Q14","type":"mc","kho":3,"chude":"Đếm đường đi trên lưới","stem":"Trên lưới ô vuông, đi từ điểm (0, 0) đến điểm (4, 3), mỗi bước chỉ đi **sang phải** hoặc **lên trên** một đơn vị. Có bao nhiêu đường đi **không** đi qua điểm (2, 1)?","choices":["12","17","18","23","35"],"answer":"B","explain":"Tổng số đường: C(7,3) = 35. Qua (2,1): C(3,1) × C(4,2) = 3 × 6 = 18. Không qua: 35 − 18 = 17. Bẫy: chọn 18 (số đường đi QUA điểm đó)."},
                                        {
-                                           "id":  "Q13",
-                                           "type":  "mc",
-                                           "kho":  2,
-                                           "chude":  "Đếm số chẵn",
-                                           "stem":  "Từ các chữ số 1, 2, 3, 4, 5, có thể lập được bao nhiêu số **chẵn** có ba chữ số khác nhau?",
-                                           "choices":  [
-                                                           "6",
-                                                           "12",
-                                                           "18",
-                                                           "24",
-                                                           "60"
-                                                       ],
-                                           "answer":  "D",
-                                           "explain":  "Chữ số hàng đơn vị: 2 hoặc 4 (2 cách). Hàng trăm: 4 cách. Hàng chục: 3 cách → 2 × 4 × 3 = 24. Bẫy: 60 là tất cả số có ba chữ số khác nhau."
-                                       },
-                                       {
-                                           "id":  "Q14",
-                                           "type":  "mc",
-                                           "kho":  2,
-                                           "chude":  "Đường thẳng",
-                                           "stem":  "Đường thẳng đi qua hai điểm (2, 1) và (4, 5) cắt trục hoành tại điểm có hoành độ bằng bao nhiêu?",
-                                           "choices":  [
-                                                           "1",
-                                                           "3/2",
-                                                           "2",
-                                                           "5/2",
-                                                           "3"
-                                                       ],
-                                           "answer":  "B",
-                                           "explain":  "Hệ số góc = (5 − 1)/(4 − 2) = 2 → y − 1 = 2(x − 2) → y = 2x − 3. Cắt trục hoành khi y = 0 → x = 3/2. Bẫy: −3 là tung độ giao điểm với trục tung."
-                                       },
-                                       {
-                                           "id":  "Q15",
+                                           "id":"Q15",
                                            "type":  "mc",
                                            "kho":  3,
                                            "chude":  "Chạy trên đường vòng",
@@ -250,7 +145,7 @@
                                            "explain":  "Người nhanh hơn phải hơn người chậm đúng một vòng: 0,4 km. Hiệu vận tốc 2 km/h → 0,4 ÷ 2 = 0,2 giờ = 12 phút."
                                        },
                                        {
-                                           "id":  "Q16",
+                                           "id":"Q16",
                                            "type":  "mc",
                                            "kho":  3,
                                            "chude":  "Số dư của lũy thừa",
@@ -266,7 +161,7 @@
                                            "explain":  "7 chia 5 dư 2 → xét 2^100. Chu kỳ của 2^n mod 5 là 2, 4, 3, 1 (lặp lại sau 4). 100 chia hết cho 4 → 2^100 ≡ 1 (mod 5)."
                                        },
                                        {
-                                           "id":  "Q17",
+                                           "id":"Q17",
                                            "type":  "mc",
                                            "kho":  3,
                                            "chude":  "Đường cao tam giác vuông",
@@ -282,7 +177,7 @@
                                            "explain":  "Cạnh huyền = √(81 + 144) = 15. Diện tích = 9·12/2 = 54 = 15·h/2 → h = 108/15 = 7,2."
                                        },
                                        {
-                                           "id":  "Q18",
+                                           "id":"Q18",
                                            "type":  "mc",
                                            "kho":  3,
                                            "chude":  "Xác suất lấy bi không hoàn lại",
@@ -298,7 +193,7 @@
                                            "explain":  "Cùng màu = C(5,2) + C(3,2) = 10 + 3 = 13 trên tổng C(8,2) = 28 → 13/28."
                                        },
                                        {
-                                           "id":  "Q19",
+                                           "id":"Q19",
                                            "type":  "mc",
                                            "kho":  3,
                                            "chude":  "Giá trị lớn nhất có thể",
@@ -314,7 +209,7 @@
                                            "explain":  "Tổng = 7 × 6 = 42. Để một số lớn nhất, 6 số còn lại phải nhỏ nhất và khác nhau: 1 + 2 + ... + 6 = 21. Số lớn nhất = 42 − 21 = 21."
                                        },
                                        {
-                                           "id":  "Q20",
+                                           "id":"Q20",
                                            "type":  "mc",
                                            "kho":  3,
                                            "chude":  "Khối lập phương sơn",
@@ -330,7 +225,7 @@
                                            "explain":  "Khối ở đỉnh (8 khối) có 3 mặt sơn; khối ở giữa cạnh (12 khối, mỗi cạnh 1) có đúng 2 mặt; khối ở giữa mặt (6 khối) có 1 mặt; khối ở tâm (1 khối) không sơn. Đáp án 12."
                                        },
                                        {
-                                           "id":  "Q21",
+                                           "id":"Q21",
                                            "type":  "mc",
                                            "kho":  3,
                                            "chude":  "Lợi nhuận khi giá nhập tăng",
@@ -412,48 +307,8 @@
                                                            "dapan":  "(A) nối thẳng hai vế: khách nào cũng đi qua quầy và hay mua thêm. (B) làm yếu. (C), (E) không liên quan. (D) chỉ là việc người khác làm, không chứng minh hiệu quả."
                                                        }
                                        },
-                                       {
-                                           "id":  "V3",
-                                           "type":  "mc",
-                                           "kho":  2,
-                                           "chude":  "CR · Giả định",
-                                           "stem":  "Một công ty giao hàng thay 40 xe máy xăng bằng xe máy điện. Giám đốc nói: “Chi phí vận hành mỗi tháng của chúng ta sẽ giảm, vì tiền sạc điện cho mỗi km rẻ hơn nhiều so với tiền xăng.”\n\nLập luận của giám đốc dựa vào giả định nào sau đây?",
-                                           "choices":  [
-                                                           "Giá xăng sẽ tăng trong năm tới.",
-                                                           "Xe máy điện chạy nhanh hơn xe máy xăng.",
-                                                           "Mọi nhân viên giao hàng đều thích xe điện hơn xe xăng.",
-                                                           "Các khoản chi khác của xe điện, như thay pin và bảo dưỡng, không lớn hơn phần tiền nhiên liệu tiết kiệm được.",
-                                                           "Xe điện được sạc ngay tại kho của công ty."
-                                                       ],
-                                           "answer":  "D",
-                                           "explain":  {
-                                                           "dang":  "Tìm giả định cần thiết (phủ định để kiểm tra).",
-                                                           "ketluan":  "Đổi sang xe điện → tổng chi phí vận hành giảm.",
-                                                           "lohong":  "Lập luận chỉ so sánh nhiên liệu, bỏ qua các chi phí khác.",
-                                                           "dapan":  "(D). Phủ định: chi phí pin và bảo dưỡng lớn hơn khoản tiết kiệm → tổng chi phí không giảm → lập luận sụp. (A), (B), (C) không cần. (E) chỉ ảnh hưởng thuận tiện, không quyết định kết luận."
-                                                       }
-                                       },
-                                       {
-                                           "id":  "V4",
-                                           "type":  "mc",
-                                           "kho":  2,
-                                           "chude":  "CR · Lỗi lập luận",
-                                           "stem":  "Một nghiên cứu cho thấy những người dùng liên tục một ứng dụng thiền hơn 30 ngày ngủ ngon hơn những người khác. Nhà phát triển ứng dụng kết luận: “Dùng ứng dụng giúp cải thiện giấc ngủ.”\n\nLập luận trên mắc lỗi nào sau đây?",
-                                           "choices":  [
-                                                           "Xem điều kiện cần là điều kiện đủ.",
-                                                           "Rút ra kết luận chung từ một mẫu quá nhỏ.",
-                                                           "Dựa vào ý kiến của người không có chuyên môn.",
-                                                           "Dùng một từ với hai nghĩa khác nhau trong cùng lập luận.",
-                                                           "Cho rằng một tương quan là nhân quả mà không loại trừ khả năng những người ngủ ngon vốn dễ duy trì thói quen dùng ứng dụng hơn."
-                                                       ],
-                                           "answer":  "E",
-                                           "explain":  {
-                                                           "dang":  "Tìm lỗ hổng lập luận (flaw).",
-                                                           "ketluan":  "Người dùng ứng dụng lâu ngủ ngon → ứng dụng cải thiện giấc ngủ.",
-                                                           "lohong":  "Nhân quả có thể đảo ngược: người ngủ ngon mới có sức duy trì thói quen (chọn lọc), hoặc cả hai do yếu tố thứ ba.",
-                                                           "dapan":  "(E) đúng. (A), (C), (D) không xảy ra trong đoạn. (B) đoạn không nói cỡ mẫu nhỏ."
-                                                       }
-                                       },
+                                       {"id":"V3","type":"mc","kho":3,"chude":"CR · Giả định (hành vi người dùng)","stem":"Khảo sát cho thấy 60% cuộc gọi đến tổng đài ngân hàng G hỏi những điều mà một trợ lý trò chuyện tự động trả lời được. Vì vậy, đưa trợ lý này lên ứng dụng sẽ làm **số cuộc gọi đến tổng đài giảm mạnh**.\n\nLập luận trên dựa vào giả định nào?","choices":["Trợ lý tự động trả lời được mọi câu hỏi của khách hàng.","Chi phí vận hành trợ lý thấp hơn lương của tổng đài viên.","Các ngân hàng khác chưa đưa trợ lý tự động lên ứng dụng.","Nhiều khách đang gọi để hỏi những điều đó sẽ chịu dùng trợ lý thay vì tiếp tục gọi điện.","Các cuộc gọi còn lại chủ yếu là khiếu nại phức tạp."],"answer":"D","explain":{"dang":"Giả định cần thiết.","ketluan":"Có trợ lý → số cuộc gọi giảm mạnh.","lohong":"Trả lời được không có nghĩa là khách sẽ dùng.","dapan":"(D). Phủ định: những người đó vẫn cứ gọi → số cuộc gọi không giảm. (A) quá mạnh. (B) nói về chi phí. (C), (E) không cần."}},
+                                       {"id":"V4","type":"mc","kho":3,"chude":"CR · Lỗi lập luận (thay đổi thành phần)","stem":"Thu nhập trung bình của cư dân quận T hiện cao hơn 5 năm trước 15%. Vì vậy, phần lớn những người sống ở quận T cách đây 5 năm nay đã có thu nhập cao hơn.\n\nLập luận trên dễ bị phản bác nhất ở điểm nào?","choices":["Nó coi một mối tương quan là quan hệ nhân quả.","Nó khái quát từ một mẫu quá nhỏ.","Nó giả định đúng điều cần chứng minh.","Nó nhầm điều kiện cần với điều kiện đủ.","Nó bỏ qua khả năng thành phần cư dân đã thay đổi, nên mức trung bình tăng mà thu nhập của cư dân cũ không tăng."],"answer":"E","explain":{"dang":"Tìm lỗi lập luận với số trung bình.","ketluan":"Phần lớn cư dân cũ nay thu nhập cao hơn.","lohong":"Trung bình của nhóm có thể tăng do người thu nhập cao chuyển đến hoặc người thu nhập thấp chuyển đi.","dapan":"(E). Các lỗi (A)–(D) không xuất hiện."}},
                                        {
                                            "id":  "V5",
                                            "type":  "mc",
@@ -584,27 +439,7 @@
                                                            "dapan":  "(B). Phần đầu là bằng chứng chống quan điểm ban đầu; phần sau chứa chữ “Do đó” nên là kết luận. (A) đảo vai trò. (C) phần sau không bác bỏ quan điểm. (D), (E) sai về vai trò."
                                                        }
                                        },
-                                       {
-                                           "id":  "V11",
-                                           "type":  "mc",
-                                           "kho":  2,
-                                           "chude":  "CR · Nghịch lý",
-                                           "stem":  "Sau khi nhà hàng K tăng giá các món ăn 10%, số khách mỗi tuần của K vẫn **tăng** 8%.\n\nThông tin nào sau đây giúp **giải thích** nhất cho sự việc trên?",
-                                           "choices":  [
-                                                           "Cùng thời điểm tăng giá, K mở dịch vụ giao hàng và nhận đơn từ những khu vực xa mà trước đây K không phục vụ.",
-                                                           "Khách của K đông nhất vào cuối tuần.",
-                                                           "Giá nguyên liệu mà K nhập vào tăng 12% trong cùng thời gian.",
-                                                           "Lợi nhuận của K giảm trong quý đó.",
-                                                           "Nhiều khách cho rằng giá mới hơi cao."
-                                                       ],
-                                           "answer":  "A",
-                                           "explain":  {
-                                                           "dang":  "Giải quyết nghịch lý.",
-                                                           "ketluan":  "Giá tăng nhưng khách vẫn tăng.",
-                                                           "lohong":  "Cần một yếu tố làm tăng lượng khách đủ mạnh bù lại giá cao.",
-                                                           "dapan":  "(A) mở thêm nguồn khách mới. (C) giải thích vì sao tăng giá, không giải thích khách tăng. (B) không liên quan. (D) kết quả sau, không giải thích. (E) làm nghịch lý nặng hơn."
-                                                       }
-                                       },
+                                       {"id":"V11","type":"mc","kho":3,"chude":"CR · Nghịch lý (hàng thay thế)","stem":"Sau khi thành phố D thu phí túi ni lông ở siêu thị, số túi siêu thị phát ra giảm 70%. Thế nhưng **tổng lượng nhựa làm túi** bán ra trong thành phố lại tăng.\n\nĐiều nào giải thích hiện tượng này tốt nhất?","choices":["Nhiều hộ trước đây dùng lại túi siêu thị để lót thùng rác, nay phải mua túi rác, loại dày và nặng hơn nhiều.","Một số cửa hàng nhỏ chưa thu phí túi.","Phần lớn người dân ủng hộ việc thu phí.","Lượng túi vải bán ra cũng tăng.","Giá hạt nhựa nguyên liệu tăng trong năm đó."],"answer":"A","explain":{"dang":"Nghịch lý: tìm điều làm cả hai sự kiện cùng đúng.","ketluan":"Túi siêu thị giảm nhưng nhựa làm túi tăng.","lohong":"Có nguồn nhựa khác thay thế túi siêu thị.","dapan":"(A): túi rác dày hơn thay cho túi dùng lại. (B) không làm lượng nhựa tăng so với trước. (C), (D), (E) không giải thích lượng nhựa làm túi."}},
                                        {
                                            "id":  "V12",
                                            "type":  "mc",
@@ -626,27 +461,7 @@
                                                            "dapan":  "(D). Nếu “có”, giảm bồi thường là do khách vốn cẩn thận → lập luận yếu; nếu “không”, lập luận mạnh. Các câu còn lại không đổi hướng kết luận."
                                                        }
                                        },
-                                       {
-                                           "id":  "V13",
-                                           "type":  "mc",
-                                           "kho":  2,
-                                           "chude":  "CR · Kết luận chính",
-                                           "stem":  "Nhiều người cho rằng làm việc nhóm luôn tốt hơn làm việc độc lập. Thực ra, với các nhiệm vụ cần tập trung sâu như viết mã phức tạp, làm việc độc lập thường hiệu quả hơn, vì sự gián đoạn từ đồng nghiệp làm đứt mạch suy nghĩ. Vì vậy, quản lý nên để nhân viên tự chọn lúc nào làm việc nhóm, lúc nào làm việc độc lập, thay vì bắt tất cả họp nhóm hằng ngày.\n\nKết luận chính của đoạn văn là gì?",
-                                           "choices":  [
-                                                           "Làm việc nhóm luôn tốt hơn làm việc độc lập.",
-                                                           "Làm việc độc lập thường hiệu quả hơn với các nhiệm vụ cần tập trung sâu.",
-                                                           "Quản lý nên để nhân viên tự chọn lúc làm việc nhóm và lúc làm việc độc lập.",
-                                                           "Sự gián đoạn từ đồng nghiệp làm đứt mạch suy nghĩ.",
-                                                           "Họp nhóm hằng ngày làm giảm năng suất của mọi nhân viên."
-                                                       ],
-                                           "answer":  "C",
-                                           "explain":  {
-                                                           "dang":  "Tìm kết luận chính.",
-                                                           "ketluan":  "Câu có “Vì vậy” ở cuối là kết luận: quản lý nên cho nhân viên tự chọn.",
-                                                           "lohong":  "Bẫy: chọn kết luận trung gian hoặc tiền đề.",
-                                                           "dapan":  "(C). (A) là quan điểm bị bác bỏ. (B) là kết luận trung gian dùng để ủng hộ (C). (D) là tiền đề. (E) quá mạnh (“mọi nhân viên”)."
-                                                       }
-                                       },
+                                       {"id":"V13","type":"mc","kho":3,"chude":"CR · Cách phản bác","stem":"An: “Chuỗi phòng tập Z nên đóng chi nhánh quận 4, vì chi nhánh này đã lỗ liên tục hai năm.”\nBình: “Nhiều hội viên đăng ký ở các chi nhánh khác chỉ vì gói tập cho phép họ tập cả ở quận 4, gần chỗ làm.”\n\nBình phản bác An bằng cách nào?","choices":["Phủ nhận số liệu thua lỗ của chi nhánh.","Chứng minh rằng chi nhánh sắp có lãi.","Chỉ ra một đóng góp của chi nhánh cho phần còn lại của chuỗi mà con số lỗ riêng lẻ không phản ánh.","Cho rằng An đã đảo ngược nguyên nhân và kết quả.","Đưa ra ví dụ một chuỗi khác đóng chi nhánh rồi thất bại."],"answer":"C","explain":{"dang":"Phương pháp lập luận.","ketluan":"An: lỗ → nên đóng.","lohong":"Lỗ tính riêng chưa phải toàn bộ tác động lên chuỗi.","dapan":"(C). Bình không bác số liệu (A), không dự báo lãi (B), không nói về nhân quả ngược (D), không nêu ví dụ khác (E)."}},
                                        {
                                            "id":  "V14",
                                            "type":  "mc",
@@ -1111,7 +926,7 @@
                                   },
                          "items":  [
                                        {
-                                           "id":  "DI1",
+                                           "id":"DI1",
                                            "type":  "ds",
                                            "kho":  2,
                                            "chude":  "DS · Bội của 12",
@@ -1122,18 +937,7 @@
                                            "explain":  "(1) 4 và 3 nguyên tố cùng nhau → n chia hết cho 12 → đủ. (2) n = 6 (không phải bội của 12) và n = 12 (là bội) → không đủ. Đáp án A."
                                        },
                                        {
-                                           "id":  "DI2",
-                                           "type":  "ds",
-                                           "kho":  2,
-                                           "chude":  "DS · Giá trị của x",
-                                           "stem":  "Giá trị của số thực x là bao nhiêu?",
-                                           "s1":  "x² = 9.",
-                                           "s2":  "x³ = −27.",
-                                           "answer":  "B",
-                                           "explain":  "(1) x = 3 hoặc −3 → không đủ. (2) x³ = −27 chỉ có một nghiệm thực x = −3 → đủ. Đáp án B."
-                                       },
-                                       {
-                                           "id":  "DI3",
+                                           "id":"DI2",
                                            "type":  "ds",
                                            "kho":  2,
                                            "chude":  "DS · Tỉ lệ và tổng",
@@ -1144,18 +948,7 @@
                                            "explain":  "(1) chỉ cho tỉ lệ, không biết tổng → không đủ. (2) chỉ cho tổng → không đủ. Cả hai: nữ = 40 × 2/5 = 16 → đủ. Đáp án C."
                                        },
                                        {
-                                           "id":  "DI4",
-                                           "type":  "ds",
-                                           "kho":  2,
-                                           "chude":  "DS · Điểm trung bình",
-                                           "stem":  "Điểm trung bình của 5 bài kiểm tra của Nam là bao nhiêu?",
-                                           "s1":  "Tổng điểm của 5 bài là 40.",
-                                           "s2":  "Điểm trung bình của 4 bài đầu là 7 và bài thứ năm được 12 điểm.",
-                                           "answer":  "D",
-                                           "explain":  "(1) 40/5 = 8 → đủ. (2) Tổng = 4·7 + 12 = 40 → trung bình 8 → đủ. Mỗi dữ kiện riêng đều đủ. Đáp án D."
-                                       },
-                                       {
-                                           "id":  "DI5",
+                                           "id":"DI3",
                                            "type":  "twopart",
                                            "kho":  2,
                                            "chude":  "Two-part · Tích và tổng",
@@ -1179,31 +972,7 @@
                                            "explain":  "Tìm hai số có tích 36 và tổng 13: 4 × 9 = 36 và 4 + 9 = 13. Bẫy: 3 × 12 có tích 36 nhưng tổng 15."
                                        },
                                        {
-                                           "id":  "DI6",
-                                           "type":  "twopart",
-                                           "kho":  2,
-                                           "chude":  "Two-part · Giảm giá",
-                                           "stem":  "Một chiếc áo được giảm giá 25%, giá sau giảm là 90 nghìn đồng.\n\nChọn giá ban đầu và số tiền được giảm (nghìn đồng).",
-                                           "cols":  [
-                                                        "Giá ban đầu",
-                                                        "Số tiền được giảm"
-                                                    ],
-                                           "options":  [
-                                                           "22,5",
-                                                           "30",
-                                                           "67,5",
-                                                           "90",
-                                                           "120",
-                                                           "150"
-                                                       ],
-                                           "answer":  [
-                                                          "120",
-                                                          "30"
-                                                      ],
-                                           "explain":  "Giá sau giảm = 75% giá gốc → giá gốc = 90 ÷ 0,75 = 120. Số tiền giảm = 120 − 90 = 30. Bẫy: 25% của 90 = 22,5."
-                                       },
-                                       {
-                                           "id":  "DI7",
+                                           "id":"DI4",
                                            "type":  "blanks",
                                            "kho":  2,
                                            "data":  "c3",
@@ -1233,7 +1002,7 @@
                                            "explain":  "(1) Quý 2: 3/12 = 25%; quý 3: 3/15 = 20%; quý 4: 12/18 ≈ 66,7% → Quý 4. (2) Tổng 75 tỷ; 30/75 = 40%."
                                        },
                                        {
-                                           "id":  "DI8",
+                                           "id":"DI5",
                                            "type":  "tf",
                                            "kho":  2,
                                            "data":  "ta1",
@@ -1252,7 +1021,7 @@
                                            "explain":  "(a) Hà Nội +20%, Đà Nẵng +4%, HCM +10%, Cần Thơ +25%, Hải Phòng +20% → cao nhất là Cần Thơ → Sai. (b) 183/160 = 1,144 → +14,4% \u003e 12% → Đúng. (c) 66/183 ≈ 36,1% \u003e 33,3% → Đúng."
                                        },
                                        {
-                                           "id":  "DI9",
+                                           "id":"DI6",
                                            "type":  "mc",
                                            "kho":  2,
                                            "data":  "t4",
@@ -1269,7 +1038,7 @@
                                            "explain":  "A: 6/40 = 0,15; B: 9/72 = 0,125; C: 16/120 ≈ 0,133 → thấp nhất là B."
                                        },
                                        {
-                                           "id":  "DI10",
+                                           "id":"DI7",
                                            "type":  "mc",
                                            "kho":  2,
                                            "data":  "t5",
@@ -1285,8 +1054,11 @@
                                            "answer":  "B",
                                            "explain":  "X: 44/80 = 0,55; Y: 54/100 = 0,54; Z: 69/120 = 0,575 → thấp nhất là Y."
                                        },
+                                       {"id":"DI8","type":"ds","kho":3,"chude":"DS · Xác định số nguyên","stem":"n là số nguyên dương nhỏ hơn 50. n bằng bao nhiêu?","s1":"n chia cho 9 dư 1.","s2":"n chia hết cho 7 và tổng các chữ số của n bằng 10.","answer":"B","explain":"(1) n có thể là 1, 10, 19, 28, 37, 46 → không đủ. (2) Bội của 7 dưới 50: 7, 14, 21, 28, 35, 42, 49; chỉ 28 có tổng chữ số bằng 10 → đủ. Đáp án (B)."},
+                                       {"id":"DI9","type":"ds","kho":3,"chude":"DS · Tỉ số x/y","stem":"x và y là các số dương khác nhau. Tỉ số x/y bằng bao nhiêu?","s1":"x² − 4y² = 0.","s2":"(x + y)/(x − y) = 3.","answer":"D","explain":"(1) (x − 2y)(x + 2y) = 0, vì x, y dương nên x = 2y → đủ. (2) x + y = 3x − 3y → x = 2y → đủ. Đáp án (D). Bẫy: nghĩ (1) cho hai nghiệm x = ±2y mà quên điều kiện dương."},
+                                       {"id":"DI10","type":"twopart","kho":3,"chude":"Two-part · So sánh ba gói cước","stem":"Ba gói cước theo tháng:\n- Gói A: 80 nghìn đồng cố định, cộng 500 đồng mỗi phút gọi.\n- Gói B: 200 nghìn đồng cố định, cộng 200 đồng mỗi phút gọi.\n- Gói C: 350 nghìn đồng, gọi không giới hạn.\n\nChọn số phút mà tại đó tiền gói A **bằng** gói B, và số phút mà tại đó tiền gói B **bằng** gói C.","cols":["A bằng B","B bằng C"],"options":["300","400","540","750","900"],"answer":["400","750"],"explain":"A = B: 80 + 0,5m = 200 + 0,2m → m = 400. B = C: 200 + 0,2m = 350 → m = 750. Bẫy: 540 là điểm A bằng C, không được hỏi."},
                                        {
-                                           "id":  "DI11",
+                                           "id":"DI11",
                                            "type":  "tf",
                                            "kho":  3,
                                            "data":  "ta2",
@@ -1305,7 +1077,7 @@
                                            "explain":  "(a) (90·25 + 30·40 + 50·45 + 30·10)/200 = (2250 + 1200 + 2250 + 300)/200 = 6000/200 = 30 → Đúng. (b) Xe buýt 50·45 = 2250; xe máy 90·25 = 2250 → bằng nhau → Sai. (c) (6000 − 300)/170 = 5700/170 ≈ 33,5 \u003c 34 → Sai."
                                        },
                                        {
-                                           "id":  "DI12",
+                                           "id":"DI12",
                                            "type":  "blanks",
                                            "kho":  3,
                                            "data":  "c4",
@@ -1336,7 +1108,7 @@
                                            "explain":  "(1) 30% + 20% = 50%. (2) 35% × 80 = 28 tỷ. Bẫy: 35 tỷ (lấy 35 mà quên là phần trăm)."
                                        },
                                        {
-                                           "id":  "DI13",
+                                           "id":"DI13",
                                            "type":  "blanks",
                                            "kho":  3,
                                            "data":  "c5",
@@ -1367,7 +1139,7 @@
                                            "explain":  "(1) (90 − 50)/50 = 80%. (2) Chỉ 2024 giảm: (60 − 54)/60 = 10%. Bẫy: lấy 6/54 ≈ 11%."
                                        },
                                        {
-                                           "id":  "DI14",
+                                           "id":"DI14",
                                            "type":  "twopart",
                                            "kho":  3,
                                            "chude":  "Two-part · Phương trình bậc hai",
@@ -1390,7 +1162,7 @@
                                            "explain":  "x² − 3x − 10 = (x − 5)(x + 2) = 0 → x = 5 hoặc x = −2. Kiểm tra tổng = 3, tích = −10. Bẫy: −5 và 2 cũng có tích −10 nhưng tổng −3."
                                        },
                                        {
-                                           "id":  "DI15",
+                                           "id":"DI15",
                                            "type":  "twopart",
                                            "kho":  3,
                                            "chude":  "Two-part · Hai chặng đường",
@@ -1413,7 +1185,7 @@
                                            "explain":  "Tổng quãng đường = 60 × 3 = 180 km. Chặng 1 = 50 × 2 = 100 km → chặng 2 dài 80 km trong 1 giờ → vận tốc 80 km/h. Hai cột có thể chọn cùng một dòng."
                                        },
                                        {
-                                           "id":  "DI16",
+                                           "id":"DI16",
                                            "type":  "mc",
                                            "kho":  3,
                                            "data":  "t4",
@@ -1430,7 +1202,7 @@
                                            "explain":  "Gói A chỉ 40 giờ \u003c 50 → loại. Gói B (72 giờ): 120/9 = 13,3 → 13 người. Gói C (120 giờ): 120/16 = 7,5 → 7 người. Tối đa 13 người."
                                        },
                                        {
-                                           "id":  "DI17",
+                                           "id":"DI17",
                                            "type":  "mc",
                                            "kho":  3,
                                            "data":  "t5",
@@ -1447,7 +1219,7 @@
                                            "explain":  "Mỗi tháng: X = 44, Y = 54, Z = 69 triệu. Đắt nhất Z: 69 × 12 = 828; rẻ nhất X: 44 × 12 = 528. Chênh = 300 triệu. Bẫy: chọn theo chi phí trên m² (Y rẻ nhất) thay vì tổng chi phí."
                                        },
                                        {
-                                           "id":  "DI18",
+                                           "id":"DI18",
                                            "type":  "tf",
                                            "kho":  3,
                                            "data":  "ta3",
@@ -1466,7 +1238,7 @@
                                            "explain":  "(a) Bán/nhập: A 150/200, B 120/120, C 210/300, D 40/80 → chỉ B bán hết → Đúng. (b) Giá cao nhất là D (220) nhưng doanh thu D = 8.800 \u003c B = 18.000 → Sai. (c) Tồn C = 90; tồn A + D = 50 + 40 = 90 → Đúng."
                                        },
                                        {
-                                           "id":  "DI19",
+                                           "id":"DI19",
                                            "type":  "ds",
                                            "kho":  3,
                                            "chude":  "DS · Dấu của tích",
@@ -1477,7 +1249,7 @@
                                            "explain":  "Cả hai cho x \u003e |y|, tức x \u003e 0 và −x \u003c y \u003c x. Khi x = 3, y = 1 thì xy \u003e 0; khi x = 3, y = −1 thì xy \u003c 0 → không đủ ngay cả khi kết hợp. Đáp án E."
                                        },
                                        {
-                                           "id":  "DI20",
+                                           "id":"DI20",
                                            "type":  "ds",
                                            "kho":  3,
                                            "chude":  "DS · Chia hết",
