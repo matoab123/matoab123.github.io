@@ -148,6 +148,18 @@ mark.bf{background:#ffd43b;color:#111;font-weight:800;padding:2px 8px 2px 4px;bo
 mark.bf .bfn{display:inline-grid;place-items:center;width:1.5em;height:1.5em;margin-right:6px;border-radius:50%;background:#111;color:#ffd43b;font-size:.8em;font-weight:800;vertical-align:baseline}
 .bfhint{margin:0 0 12px;padding:8px 12px;border-radius:10px;background:color-mix(in srgb,#ffd43b 22%,var(--card));font-size:.875rem}
 [hidden]{display:none!important}
+:root{--c-q:#257de0;--c-v:#f47230;--c-di:#00b894}@media(prefers-color-scheme:dark){:root{--c-q:#338ced;--c-v:#e76624;--c-di:#00a888}}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px}
+.legend i{border-radius:2px}
+#tip{position:fixed;z-index:30;pointer-events:none;background:var(--ink);color:var(--card);border-radius:10px;padding:8px 12px;font-size:13px;line-height:1.5;max-width:min(320px,90vw)}
+table.tests td{vertical-align:top}table.tests small{display:block;color:var(--mute);font-size:.8em;white-space:nowrap}
+.cellb{background:none;border:0;border-radius:8px;padding:4px 6px;min-height:0;text-align:left;font-weight:500}.cellb b{display:block;font-size:1.1rem}
+details{border-top:1px solid var(--line)}summary{display:grid;grid-template-columns:minmax(0,1fr) minmax(60px,200px) 9em;gap:10px;align-items:center;padding:10px 0;cursor:pointer;font-weight:600}
+summary .gname::before{content:"▸ ";color:var(--mute)}details[open] summary .gname::before{content:"▾ "}
+.gbar{height:10px;border-radius:5px;background:var(--bg2);overflow:hidden}.gbar i{display:block;height:100%;border-radius:5px}
+.gnum{font-size:.85rem;color:var(--mute);text-align:right}
+.wl{margin:0 0 10px;padding-left:18px;font-size:.9rem}.wl u{color:var(--sky)}
+@media(max-width:600px){summary{grid-template-columns:minmax(0,1fr) 8em}.gbar{display:none}}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tabs button.on{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
 .sort{display:block;margin-bottom:10px;font-size:.875rem}.sort select{width:auto;margin-left:6px}
 .blank.inline{line-height:2.4}.blank.inline select{width:auto;display:inline-block;margin:0 4px}
@@ -192,10 +204,16 @@ mark.bf .bfn{display:inline-grid;place-items:center;width:1.5em;height:1.5em;mar
 
   <section class="band" id="tien-bo" style="background:var(--bg2)"><div class="wrap">
     <h2>Tiến bộ của bạn</h2>
+    <p class="mute" id="prog-range"></p>
     <div class="prog" id="prog"></div>
-    <div class="panel" style="margin-top:14px">
-      <h3>Dạng câu hay sai nhất</h3>
-      <ol class="weak" id="weak"><li class="mute">Chưa có dữ liệu. Làm xong một phần để thấy.</li></ol>
+    <div id="prog-body" hidden>
+      <div class="panel" style="margin-top:14px"><h3>Tỉ lệ đúng qua từng đề</h3><p class="mute" style="font-size:.85rem">Đường đi lên là tiến bộ. Chạm hoặc rê chuột vào một ngày để xem chi tiết.</p><div id="ch-pct"></div></div>
+      <div class="panel" style="margin-top:14px"><h3>Số câu sai mỗi đề</h3><p class="mute" style="font-size:.85rem">Đề từ 21/12 dài gấp đôi đề cũ (64 câu so với 30), nên số câu sai tăng chưa chắc là kém đi.</p><div id="ch-wrong"></div></div>
+      <div class="panel" style="margin-top:14px"><h3>Điểm tổng ước tính</h3><p class="mute" style="font-size:.85rem">Đường đứt nét xanh lá là mục tiêu 755.</p><div id="ch-total"></div></div>
+      <div class="panel" style="margin-top:14px"><h3>Kết quả từng đề</h3><p class="mute" style="font-size:.85rem">Số lớn là điểm ước tính 60–90 của phần, dưới là số câu đúng và phần trăm. Bấm vào để xem lại.</p><div id="tests"></div></div>
+      <h2 style="margin-top:28px">Tất cả câu đã sai</h2>
+      <p class="mute">Gộp theo dạng, từ mọi đề bạn đã làm. Bấm vào một dạng để mở danh sách từng câu. Dạng mới có dưới 5 câu thì phần trăm chưa nói lên nhiều.</p>
+      <div id="errors"></div>
     </div>
     <p class="mute" id="savenote" style="margin-top:12px;font-size:14px"></p>
     <div class="row" id="io" hidden><button id="io-imp">Nhập kết quả từ file</button><button id="io-exp">Xuất kết quả ra file</button><input type="file" id="io-file" accept=".json,application/json" hidden></div>
@@ -238,6 +256,7 @@ mark.bf .bfn{display:inline-grid;place-items:center;width:1.5em;height:1.5em;mar
   <div class="c-screen"><small id="c-expr"></small><div id="c-disp">0</div><i id="c-m" hidden>M</i></div>
   <div class="c-keys" id="c-keys"></div>
 </div>
+<div id="tip" role="tooltip" hidden></div>
 <div class="modal" id="pmodal" hidden><div class="panel"><p><b>Bạn tên là gì?</b><br><span class="mute">Tên chỉ để lưu lịch sử làm bài riêng của bạn trên thiết bị này. Không cần mật khẩu.</span></p><input id="p-in" maxlength="30" autocomplete="nickname" placeholder="Nhập tên của bạn" style="width:100%;box-sizing:border-box;padding:12px 14px;margin:6px 0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit"><div class="row"><button class="pri" id="p-ok">Bắt đầu</button><button id="p-cancel" hidden>Hủy</button></div></div></div>
 <div class="modal" id="modal" hidden><div class="panel"><p id="m-text"></p><div class="row"><button class="pri" id="m-yes">Nộp bài</button><button id="m-no">Làm tiếp</button></div></div></div>
 
@@ -273,7 +292,7 @@ const topPct=x=>x>=99.95?'cao nhất':'cao hơn khoảng '+fp(Math.round(x))+'% 
 function rEst(r){const t=TESTS[r.test];if(t){const s=t.sections.find(x=>x.key===r.sec);if(s)return estSec(s,r.answers||{})}return r.est||null}
 function testTotal(id){const rs=['Q','V','DI'].map(k=>RESULTS[id+'_'+k]);if(rs.some(r=>!r))return null;const e=rs.map(rEst);if(e.some(x=>!x))return null;return estTotal(e[0].s,e[1].s,e[2].s)}
 
-let INDEX=[],TESTS={},RESULTS=ls.get('gm-results',{}),db=null,cur=null,tick=null,brk=null;
+let INDEX=[],TESTS={},RESULTS=ls.get('gm-results',{}),db=null,cur=null,tick=null,brk=null,backY=0;
 /* Từ đề 22/12: thi như GMAT thật (phải trả lời mới sang câu, cuối phần sửa tối đa 3 câu, hết giờ tự nộp). */
 const STRICT=id=>id>='2026-12-22',MAXEDIT=3;
 const fullDone=id=>['Q','V','DI'].every(k=>RESULTS[id+'_'+k]);
@@ -427,27 +446,107 @@ function renderHome(){
   $('eps').innerHTML=t.sections.map(s=>{const r=RESULTS[t.id+'_'+s.key];
     return `<div class="ep"><span class="n" style="background:linear-gradient(150deg,${COL[s.key][0]},${COL[s.key][1]})">${esc(s.key)}</span>
     <div><b>${esc(s.ten)}</b><small>${s.items.length} câu · ${s.phut} phút${r&&r.seconds?' · làm trong '+Math.round(r.seconds/60)+' phút':''}</small></div>
-    ${r?`<button data-go="${esc(t.id)}|${esc(s.key)}|review">${hid(t.id)?'<small>Đã nộp</small>':`<span class="score">${(rEst(r)||{}).s??''}</span> <small>${r.correct}/${r.total}</small>`}</button>`:`<button class="pri" data-go="${esc(t.id)}|${esc(s.key)}">Làm</button>`}</div>`}).join('');
+    ${r?`<button data-go="${esc(t.id)}|${esc(s.key)}|review">${hid(t.id)?'<small>Đã nộp</small>':`<span class="score">${(rEst(r)||{}).s??''}</span> <small>${r.correct}/${r.total} · ${pc(r.correct,r.total)}%</small>`}</button>`:`<button class="pri" data-go="${esc(t.id)}|${esc(s.key)}">Làm</button>`}</div>`}).join('');
   $('ring').innerHTML=ringSvg(t);
   drawLevel();const sd=streakDays();$('streak').hidden=!sd;$('streak').textContent='Chuỗi '+sd+' ngày liên tiếp';
   $('shelf').innerHTML=INDEX.filter(x=>x.id.slice(0,10)<=today()).reverse().map((x,i)=>{const done=['Q','V','DI'].map(k=>RESULTS[x.id+'_'+k]).filter(Boolean);
     const c=done.reduce((a,r)=>a+r.correct,0),n=done.reduce((a,r)=>a+r.total,0);const hue=(x.so*47)%360;
-    return `<button class="poster" data-go="${esc(x.id)}" style="--c1:hsl(${hue} 70% 48%);--c2:hsl(${(hue+40)%360} 60% 24%)"><div class="art"><small>${esc(x.ngay)}</small><span>Đề ${esc(x.so)}</span></div><div class="meta"><b>${testTotal(x.id)?'Ước tính '+testTotal(x.id).t:done.length&&hid(x.id)?'Đang làm dở':n?c+'/'+n+' câu đúng':'Chưa làm'}</b>${done.length}/3 phần đã làm</div></button>`}).join('');
+    return `<button class="poster" data-go="${esc(x.id)}" style="--c1:hsl(${hue} 70% 48%);--c2:hsl(${(hue+40)%360} 60% 24%)"><div class="art"><small>${esc(x.ngay)}</small><span>Đề ${esc(x.so)}</span></div><div class="meta"><b>${testTotal(x.id)?testTotal(x.id).t+' điểm · đúng '+pc(c,n)+'%':done.length&&hid(x.id)?'Đang làm dở':n?'Đúng '+c+'/'+n+' câu ('+pc(c,n)+'%)':'Chưa làm'}</b>${testTotal(x.id)?c+'/'+n+' câu · '+topPct(testTotal(x.id).pctl):done.length+'/3 phần đã làm'}</div></button>`}).join('');
   renderProg();
   $('scale').innerHTML=[505,555,605,655,705,755,805].map(t=>{const p=TOT[(t-205)/10],g=t===755;return `<div class="bar" style="grid-template-columns:4em minmax(0,1fr) 7.5em"><b style="color:${g?'var(--acc)':'var(--ink)'}">${t}</b><div style="height:18px"><i style="width:${p}%;background:${g?'var(--acc)':'var(--sky)'}"></i></div><span>${g?'<b style="color:var(--acc)">mục tiêu 755+ · </b>':''}${fp(p)}%</span></div>`}).join('');
 }
-function renderProg(){
-  const all=Object.values(RESULTS).filter(r=>!hid(r.test));
-  $('prog').innerHTML=[['Q','Toán'],['V','Verbal'],['DI','Data Insights']].map(([k,n])=>{
-    const rs=all.filter(r=>r.sec===k).sort((a,b)=>a.test<b.test?-1:1);const last=rs.slice(-7);
-    const avg=rs.length?Math.round(100*rs.reduce((a,r)=>a+r.correct,0)/rs.reduce((a,r)=>a+r.total,0)):null;
-    const le=rs.length?rEst(rs[rs.length-1]):null;
-    return `<div class="panel"><h3>${n}</h3><div class="big" style="color:${COL[k][0]}">${le?le.s:'–'}</div><span class="mute" style="font-size:14px">${le?'điểm ước tính lần gần nhất, '+topPct(le.pctl)+'. Đúng trung bình '+avg+'% qua '+rs.length+' lần làm':'chưa làm'}</span>
-    <div class="bars">${last.map(r=>{const e=rEst(r)||{s:60};return `<div class="bar"><span>${esc(r.test.slice(8,10)+'/'+r.test.slice(5,7))}</span><div><i style="width:${100*(e.s-60)/30}%;background:${COL[k][0]}"></i></div><span>${e.s}</span></div>`}).join('')}</div></div>`}).join('');
-  const cnt={};all.forEach(r=>(r.wrong||[]).forEach(t=>cnt[t]=(cnt[t]||0)+1));
-  const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,6);
-  if(top.length)$('weak').innerHTML=top.map(([t,n])=>`<li>${esc(t)} <span class="mute">· sai ${n} câu</span></li>`).join('');
+/* ---------- tiến bộ: biểu đồ, bảng từng đề, toàn bộ câu sai ---------- */
+const SECS=[['Q','Toán'],['V','Verbal'],['DI','Data Insights']];
+const CV=k=>'var(--c-'+k.toLowerCase()+')';
+const pc=(c,n)=>n?Math.round(100*c/n):0;
+const dm=id=>id.slice(8,10)+'/'+id.slice(5,7);
+/* Gộp chủ đề từng câu thành dạng lớn để đếm lỗi lặp lại. Thứ tự luật quan trọng. */
+const GROUPS={
+  Q:[[/xác suất|hoán vị|tổ hợp|tập hợp|đếm|chọn nhóm|xếp hàng|phần giao/i,'Đếm, xác suất, tập hợp'],[/hình|tam giác|khối lập|parabol/i,'Hình học'],[/vận tốc|chuyển động|năng suất|làm chung|chạy/i,'Chuyển động, năng suất'],[/bội|số dư|chẵn lẻ|chia hết|số nguyên|tận cùng|số ước|lũy thừa|lập phương|chữ số|giai thừa|căn bậc/i,'Số học (chia hết, số dư, lũy thừa)'],[/trung bình|trung vị/i,'Trung bình, thống kê'],[/phần trăm|tỉ lệ|lãi|lợi nhuận|giảm giá|pha |hợp kim|giá vốn|phân số/i,'Phần trăm, tỉ lệ, lãi lỗ'],[/./,'Đại số (phương trình, bất đẳng thức, dãy số)']],
+  V:[[/^RC/i,'Đọc hiểu (RC)'],[/giả định/i,'Giả định'],[/làm yếu/i,'Làm yếu lập luận'],[/làm mạnh|củng cố/i,'Làm mạnh lập luận'],[/lỗi lập luận/i,'Lỗi lập luận'],[/đánh giá/i,'Đánh giá lập luận'],[/boldface|in đậm|vai trò/i,'Câu in đậm'],[/nghịch lý/i,'Giải thích nghịch lý'],[/suy luận|hoàn thành/i,'Suy luận, hoàn thành lập luận'],[/./,'Lập luận khác']],
+  DI:[[/^DS/i,'Data Sufficiency (đủ dữ kiện)'],[/^two-part/i,'Two-part (chọn hai cột)'],[/^phân tích bảng/i,'Phân tích bảng'],[/^multi-source/i,'Nhiều nguồn dữ liệu'],[/./,'Đọc biểu đồ']]};
+const groupOf=(k,c)=>GROUPS[k].find(([re])=>re.test(c||''))[1];
+const doneTests=()=>INDEX.filter(x=>!hid(x.id)&&SECS.some(([k])=>RESULTS[x.id+'_'+k])).map(x=>{
+  const sec={};let c=0,n=0;for(const [k] of SECS){const r=RESULTS[x.id+'_'+k];if(!r)continue;const e=rEst(r);sec[k]={c:r.correct,n:r.total,p:pc(r.correct,r.total),s:e?e.s:null};c+=r.correct;n+=r.total}
+  return {id:x.id,so:x.so,sec,c,n,tt:testTotal(x.id)}});
+
+const svgWrap=(W,H,label,body)=>`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}">${body}</svg>`;
+const legend=()=>`<div class="legend">${SECS.map(([k,n])=>`<span><i style="background:${CV(k)}"></i>${n}</span>`).join('')}</div>`;
+const tipOf=d=>'Đề '+d.so+' · '+dm(d.id)+'|'+SECS.filter(([k])=>d.sec[k]).map(([k,n])=>n+': đúng '+d.sec[k].c+'/'+d.sec[k].n+' ('+d.sec[k].p+'%) · '+d.sec[k].s+' điểm').join('|')+(d.tt?'|Tổng: '+d.tt.t+' điểm':'');
+function frame(W,H,data,y0,y1,step,unit){
+  const L=46,R=44,T=16,B=30,bw=(W-L-R)/data.length;
+  const X=i=>L+bw*(i+0.5),Y=v=>T+(H-T-B)*(1-(v-y0)/(y1-y0));
+  let o='';for(let v=y0;v<=y1;v+=step)o+=`<line class="gr" x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v}${unit}</text>`;
+  const every=Math.ceil(46/bw);
+  data.forEach((d,i)=>{const end=data.length-1;if(i===end||(i%every===0&&end-i>=every))o+=`<text x="${X(i)}" y="${H-10}" text-anchor="middle">${dm(d.id)}</text>`});
+  /* từ 21/12 đề dài và khó hơn: vạch mốc để không so thẳng hai bên */
+  const h=data.findIndex(d=>d.id>='2026-12-21');
+  if(h>0)o+=`<line x1="${L+bw*h}" x2="${L+bw*h}" y1="${T}" y2="${H-B}" stroke="var(--mute)" stroke-dasharray="4 4"/><text x="${L+bw*h+4}" y="${T+2}">đề khó hơn →</text>`;
+  const hits=data.map((d,i)=>`<rect class="hitc" x="${L+bw*i}" y="${T}" width="${bw}" height="${H-T-B}" fill="transparent" data-tip="${esc(tipOf(d))}"/>`).join('');
+  return {L,R,T,B,bw,X,Y,o,hits};
 }
+function pctChart(data,W){
+  const H=280,f=frame(W,H,data,0,100,25,'%');let o=f.o;const ends=[];
+  for(const [k] of SECS){let run=[];const flush=()=>{if(run.length>1)o+=`<polyline fill="none" stroke="${CV(k)}" stroke-width="2" stroke-linejoin="round" points="${run.join(' ')}"/>`;run=[]};
+    data.forEach((d,i)=>{const v=d.sec[k];if(!v)return flush();run.push(f.X(i)+','+f.Y(v.p));o+=`<circle cx="${f.X(i)}" cy="${f.Y(v.p)}" r="5" fill="${CV(k)}" stroke="var(--card)" stroke-width="2"/>`});flush();
+    let last=-1;data.forEach((d,i)=>{if(d.sec[k])last=i});if(last>=0)ends.push({k,x:f.X(last),y:f.Y(data[last].sec[k].p),p:data[last].sec[k].p})}
+  /* nhãn cuối mỗi đường, đẩy ra để không chồng nhau */
+  ends.sort((a,b)=>a.y-b.y).forEach((e,i)=>{e.ly=Math.max(e.y,i?ends[i-1].ly+15:0);o+=`<text x="${e.x+10}" y="${e.ly+4}" style="fill:var(--ink);font-weight:700">${e.p}%</text>`});
+  return svgWrap(W,H,'Tỉ lệ đúng từng phần qua các đề',o+f.hits)+legend();
+}
+function wrongChart(data,W){
+  const H=250,max=Math.max(4,...data.map(d=>d.n-d.c)),step=Math.ceil(max/4),f=frame(W,H,data,0,step*4,step,'');let o=f.o;const w=Math.min(34,f.bw*0.62);
+  data.forEach((d,i)=>{let base=0;const parts=SECS.filter(([k])=>d.sec[k]&&d.sec[k].n>d.sec[k].c);
+    parts.forEach(([k],j)=>{const v=d.sec[k].n-d.sec[k].c,x=f.X(i)-w/2,top=f.Y(base+v),h=f.Y(base)-top-(j?2:0),r=j===parts.length-1?Math.min(4,h):0;
+      o+=`<path fill="${CV(k)}" d="M${x} ${top+h}V${top+r}q0 ${-r} ${r} ${-r}h${w-2*r}q${r} 0 ${r} ${r}V${top+h}Z"/>`;base+=v});
+    o+=`<text x="${f.X(i)}" y="${f.Y(base)-5}" text-anchor="middle" style="fill:var(--ink);font-weight:700">${base}</text>`});
+  return svgWrap(W,H,'Số câu sai mỗi đề, chia theo phần',o+f.hits)+legend();
+}
+function totalChart(data,W){
+  const d2=data.filter(d=>d.tt);if(!d2.length)return '<p class="mute">Cần làm đủ 3 phần của một đề để có điểm tổng.</p>';
+  const H=250,lo=Math.min(605,Math.floor((Math.min(...d2.map(d=>d.tt.t))-5)/50)*50+5),f=frame(W,H,d2,lo,805,50,'');let o=f.o;
+  o+=`<line x1="${f.L}" x2="${W-f.R}" y1="${f.Y(755)}" y2="${f.Y(755)}" stroke="var(--ok)" stroke-width="2" stroke-dasharray="7 5"/><text x="${W-f.R+4}" y="${f.Y(755)+4}" style="fill:var(--ink)">755</text>`;
+  if(d2.length>1)o+=`<polyline fill="none" stroke="var(--c-q)" stroke-width="2" stroke-linejoin="round" points="${d2.map((d,i)=>f.X(i)+','+f.Y(d.tt.t)).join(' ')}"/>`;
+  d2.forEach((d,i)=>o+=`<circle cx="${f.X(i)}" cy="${f.Y(d.tt.t)}" r="5" fill="var(--c-q)" stroke="var(--card)" stroke-width="2"/><text x="${f.X(i)}" y="${f.Y(d.tt.t)-10}" text-anchor="middle" style="fill:var(--ink);font-weight:700">${d.tt.t}</text>`);
+  return svgWrap(W,H,'Điểm tổng ước tính qua các đề',o+f.hits);
+}
+function testTable(data){
+  const cell=(d,k)=>{const v=d.sec[k];return v?`<td><button class="cellb" data-go="${esc(d.id)}|${k}|review"><b>${v.s}</b><small>${v.c}/${v.n} · ${v.p}%</small></button></td>`:'<td class="mute">chưa làm</td>'};
+  return `<div class="scroll"><table class="tests"><thead><tr><th>Đề</th>${SECS.map(([,n])=>`<th>${n}</th>`).join('')}<th>Cả đề</th></tr></thead><tbody>${data.slice().reverse().map(d=>`<tr><td><b>Đề ${d.so}</b><small>${dm(d.id)}</small></td>${SECS.map(([k])=>cell(d,k)).join('')}<td><b>${d.tt?d.tt.t+' điểm':'–'}</b><small>đúng ${d.c}/${d.n} (${pc(d.c,d.n)}%)</small>${d.tt?`<small>${topPct(d.tt.pctl)}</small>`:''}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function errorList(data){
+  const open=new Set([...document.querySelectorAll('#errors details[open]')].map(e=>e.dataset.g));
+  return SECS.map(([k,name])=>{const g={};let tw=0,tn=0;
+    for(const d of data){const r=RESULTS[d.id+'_'+k],s=r&&TESTS[d.id]&&TESTS[d.id].sections.find(x=>x.key===k);if(!s)continue;
+      s.items.forEach((it,i)=>{const name=groupOf(k,it.chude),x=g[name]||(g[name]={n:0,w:[]});x.n++;tn++;
+        if(r.wrongIds?r.wrongIds.includes(it.id):!isRight(it,(r.answers||{})[it.id])){x.w.push({d,i,chude:it.chude});tw++}})}
+    if(!tn)return '';
+    const bad=Object.entries(g).filter(([,x])=>x.w.length).sort((a,b)=>b[1].w.length-a[1].w.length||b[1].w.length/b[1].n-a[1].w.length/a[1].n),good=Object.entries(g).filter(([,x])=>!x.w.length);
+    return `<div class="panel" style="margin-top:14px"><h3>${name} <span class="mute" style="font-weight:500">· sai ${tw}/${tn} câu (${pc(tw,tn)}%)</span></h3>${bad.map(([t,x])=>`<details data-g="${esc(k+t)}" ${open.has(k+t)?'open':''}><summary><span class="gname">${esc(t)}</span><span class="gbar"><i style="width:${pc(x.w.length,x.n)}%;background:${CV(k)}"></i></span><span class="gnum">sai ${x.w.length}/${x.n} · ${pc(x.w.length,x.n)}%</span></summary><ul class="wl">${x.w.slice().reverse().map(w=>`<li><button class="cellb" data-go="${esc(w.d.id)}|${k}|review|${w.i}">${dm(w.d.id)} · Đề ${w.d.so} · câu ${w.i+1}: ${esc(w.chude)} <u>xem lời giải</u></button></li>`).join('')}</ul></details>`).join('')}${good.length?`<p class="mute" style="font-size:.8rem;margin:10px 0 0">Chưa sai: ${good.map(([t,x])=>esc(t)+' ('+x.n+' câu)').join(', ')}.</p>`:''}</div>`}).join('');
+}
+function drawCharts(){
+  const data=doneTests();if(!data.length)return;
+  const W=Math.max(300,Math.min(1200,$('ch-pct').clientWidth||900));
+  $('ch-pct').innerHTML=pctChart(data,W);$('ch-wrong').innerHTML=wrongChart(data,W);$('ch-total').innerHTML=totalChart(data,W);
+}
+function renderProg(){
+  const data=doneTests();
+  $('prog').innerHTML=SECS.map(([k,n])=>{
+    const ds=data.filter(d=>d.sec[k]),last=ds.length?ds[ds.length-1].sec[k]:null,prev=ds.slice(0,-1);
+    const pp=prev.length?pc(prev.reduce((a,d)=>a+d.sec[k].c,0),prev.reduce((a,d)=>a+d.sec[k].n,0)):null,diff=pp==null?0:last.p-pp;
+    return `<div class="panel"><h3><i class="dot" style="background:${CV(k)}"></i>${n}</h3><div class="big">${last?last.p+'%':'–'}</div><span class="mute" style="font-size:14px">${last?'đúng ở lần gần nhất ('+dm(ds[ds.length-1].id)+'), '+last.s+' điểm':'chưa làm'}</span>${pp==null?'':`<p style="margin:8px 0 0;font-weight:700;color:var(--${diff>0?'ok':diff<0?'bad':'mute'})">${diff>0?'▲ Tăng '+diff:diff<0?'▼ Giảm '+(-diff):'● Không đổi'}${diff?' điểm %':''} <span class="mute" style="font-weight:500">so với trung bình các lần trước (${pp}%)</span></p>`}</div>`}).join('');
+  $('prog-body').hidden=!data.length;
+  if(!data.length){$('prog-range').textContent='Chưa có dữ liệu. Làm xong một phần để thấy.';return}
+  const c=data.reduce((a,d)=>a+d.c,0),n=data.reduce((a,d)=>a+d.n,0),np=data.reduce((a,d)=>a+Object.keys(d.sec).length,0);
+  $('prog-range').innerHTML=`Số liệu từ <b>${dm(data[0].id)}</b> đến <b>${dm(data[data.length-1].id)}</b>: ${data.length} đề, ${np} phần, ${n} câu, đúng ${c} (${pc(c,n)}%), sai ${n-c}.`;
+  drawCharts();$('tests').innerHTML=testTable(data);$('errors').innerHTML=errorList(data);
+}
+{const tip=$('tip');
+  const show=e=>{const r=e.target.closest&&e.target.closest('.hitc');if(!r){tip.hidden=true;return}
+    tip.innerHTML=r.dataset.tip.split('|').map((l,i)=>i?esc(l):'<b>'+esc(l)+'</b>').join('<br>');tip.hidden=false;
+    tip.style.left=Math.max(8,Math.min(innerWidth-tip.offsetWidth-8,e.clientX+14))+'px';tip.style.top=Math.max(8,e.clientY-tip.offsetHeight-12)+'px'};
+  document.addEventListener('pointermove',show);document.addEventListener('pointerdown',show);addEventListener('scroll',()=>tip.hidden=true,{passive:true});
+  let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(()=>{if($('exam').hidden&&INDEX.length)drawCharts()},200)});}
 function route(){
   const h=location.hash.slice(1)||'hom-nay';
   [['n-home','hom-nay'],['n-kho','kho-de'],['n-tb','tien-bo'],['n-td','thang-diem']].forEach(([id,k])=>h===k?$(id).setAttribute('aria-current','page'):$(id).removeAttribute('aria-current'));
@@ -482,7 +581,7 @@ function drawRes(){
   const cheer=k>=.9?'Quá đỉnh! Gần như tuyệt đối, cứ giữ phong độ này nhé.':k>=.7?'Tốt lắm! Xem lại mấy câu sai là bạn tiến thêm một bậc.':k>=.5?'Ổn rồi đó. Đọc kỹ lời giải các câu đỏ, mai làm sẽ chắc tay hơn.':'Không sao cả, đề này khó. Mỗi câu sai hôm nay là một bẫy bạn sẽ không mắc lần sau.';
   const gain=Object.keys(r.answers||{}).length*5+r.correct*15;
   $('x-res').innerHTML=`<div class="cheer" style="display:flex;gap:12px;align-items:center">${mascot(k>=.7?2:1,xpInfo().lv,56)}<div>${cheer} <span style="color:var(--acc)">+${gain} XP</span>${streakDays()>1?' Chuỗi luyện tập: '+streakDays()+' ngày liên tiếp.':''}</div></div><div class="res"><div class="panel" style="border-color:var(--acc)"><span class="mute">Điểm ${esc(cur.s.ten)} ước tính (thang 60–90)</span><div class="big" style="color:var(--acc)">${e.s}</div><span class="mute">khoảng ${e.lo}–${e.hi} · ${topPct(e.pctl)}</span>${r.seconds>cur.s.phut*60?'<br><span style="color:var(--bad);font-size:14px">Bạn làm quá giờ, thi thật sẽ thấp hơn.</span>':''}</div>
-  <div class="panel"><span class="mute">Số câu đúng</span><div class="big">${r.correct}/${r.total}</div><span class="mute">${tt?'Tổng cả đề ước tính: <b style="color:var(--ink)">'+tt.t+'</b> ('+topPct(tt.pctl)+')':'Làm đủ 3 phần để có điểm tổng'}</span></div>
+  <div class="panel"><span class="mute">Số câu đúng</span><div class="big">${r.correct}/${r.total}</div><span class="mute">đúng <b style="color:var(--ink)">${pc(r.correct,r.total)}%</b></span><br><span class="mute">${tt?'Tổng cả đề ước tính: <b style="color:var(--ink)">'+tt.t+'</b> ('+topPct(tt.pctl)+')':'Làm đủ 3 phần để có điểm tổng'}</span></div>
   <div class="panel"><span class="mute">Thời gian</span><div class="big">${Math.floor(r.seconds/60)}′${String(r.seconds%60).padStart(2,'0')}</div><span class="mute">giới hạn ${cur.s.phut} phút</span></div>
   <div class="panel"><span class="mute">Tiếp theo</span><div class="row" style="margin-top:8px">${next?`<button class="pri" data-go="${esc(cur.t.id)}|${esc(next.key)}">Làm ${esc(next.ten)}</button>`:''}<button id="x-redo">Làm lại phần này</button></div></div></div>
   <p class="mute">Bấm số câu ở thanh trên để xem lời giải. Câu xanh là đúng, câu đỏ là sai.</p>`;
@@ -578,7 +677,7 @@ function showDone(late){
   const b=$('x-break');if(b)b.onclick=()=>{ls.set(bk,1);b.hidden=true;const end=Date.now()+600000;const tickB=()=>{const s=Math.max(0,Math.round((end-Date.now())/1000));$('x-brk').textContent=s?'Đang nghỉ, còn '+String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'):'Hết giờ nghỉ. Làm tiếp thôi.';if(!s)clearInterval(brk)};tickB();brk=setInterval(tickB,1000)};
   window.scrollTo(0,0);
 }
-function exitExam(){clearInterval(tick);clearInterval(brk);calcMount(false);if(cur&&!cur.review&&!cur.sent)keep();$('exam').hidden=true;$('home').hidden=false;document.querySelector('nav').hidden=false;renderHome();window.scrollTo(0,0)}
+function exitExam(){clearInterval(tick);clearInterval(brk);calcMount(false);if(cur&&!cur.review&&!cur.sent)keep();$('exam').hidden=true;$('home').hidden=false;document.querySelector('nav').hidden=false;renderHome();window.scrollTo(0,backY)}
 
 /* ---------- máy tính trên màn hình (chỉ phần Data Insights, như GMAT Focus) ---------- */
 const CALC={d:'0',acc:null,op:null,fresh:true,mem:0,expr:''};
@@ -633,7 +732,7 @@ document.addEventListener('keydown',e=>{
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{
   const g=e.target.closest('[data-go]');
-  if(g){const [id,key,rv]=g.dataset.go.split('|');if(key)openSec(id,key,rv==='review');else loadTest(id).then(t=>{const s=t.sections.find(x=>!RESULTS[id+'_'+x.key])||t.sections[0];openSec(id,s.key,!!RESULTS[id+'_'+s.key])});return}
+  if(g){const [id,key,rv,qi]=g.dataset.go.split('|');if($('exam').hidden)backY=window.scrollY;if(key)openSec(id,key,rv==='review').then(()=>{if(qi!==undefined){cur.i=+qi;drawQ()}});else loadTest(id).then(t=>{const s=t.sections.find(x=>!RESULTS[id+'_'+x.key])||t.sections[0];openSec(id,s.key,!!RESULTS[id+'_'+s.key])});return}
   const d=e.target.closest('[data-j]');if(d){cur.i=+d.dataset.j;drawQ();return}
   const rv=e.target.closest('[data-rv]');if(rv){cur.i=+rv.dataset.rv;cur.list=false;drawQ();return}
   const tb=e.target.closest('[data-tab]');if(tb){cur.tab=+tb.dataset.tab;drawQ();return}
