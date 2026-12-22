@@ -149,6 +149,9 @@ mark.bf .bfn{display:inline-grid;place-items:center;width:1.5em;height:1.5em;mar
 .bfhint{margin:0 0 12px;padding:8px 12px;border-radius:10px;background:color-mix(in srgb,#ffd43b 22%,var(--card));font-size:.875rem}
 [hidden]{display:none!important}
 :root{--c-q:#257de0;--c-v:#f47230;--c-di:#00b894}@media(prefers-color-scheme:dark){:root{--c-q:#338ced;--c-v:#e76624;--c-di:#00a888}}
+.lv{display:inline-block;padding:1px 10px;border-radius:999px;border:1.5px solid currentColor;font-size:.75rem;font-weight:700;line-height:1.6;vertical-align:middle;white-space:nowrap;letter-spacing:0}
+.lv-h{color:var(--bad)}.lv-m{color:var(--sky)}.lv-e{color:var(--ok)}
+.meter{display:inline-block;width:44px;height:6px;margin-left:8px;border-radius:3px;background:var(--line);overflow:hidden;vertical-align:middle}.meter i{display:block;height:100%;background:currentColor}
 .dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px}
 .legend i{border-radius:2px}
 #tip{position:fixed;z-index:30;pointer-events:none;background:var(--ink);color:var(--card);border-radius:10px;padding:8px 12px;font-size:13px;line-height:1.5;max-width:min(320px,90vw)}
@@ -199,6 +202,7 @@ summary .gname::before{content:"▸ ";color:var(--mute)}details[open] summary .g
   <section class="band" id="kho-de"><div class="wrap">
     <h2>Kho đề</h2>
     <p class="mute">Tất cả đề đã phát. Làm lại đề cũ bất cứ lúc nào.</p>
+    <p class="mute" style="font-size:.85rem"><b>Độ khó thang 10:</b> câu trung bình tính 6 điểm, câu khó 9 điểm, lấy trung bình cả đề (toàn câu trung bình là 6, toàn câu khó là 9). Mức của từng câu do người soạn tự gắn, không phải thang của GMAC. Verbal ở các đề trước 22/12 thực tế dễ hơn con số, vì đáp án đúng thường là lựa chọn dài nhất.</p>
     <div class="shelf" id="shelf"></div>
   </div></section>
 
@@ -441,7 +445,7 @@ function renderHome(){
   const e=pickToday();if(!e)return;const t=TESTS[e.id];
   if(!t){loadTest(e.id).then(renderHome).catch(()=>{});return} /* sang ngày mới: tải đề mới rồi vẽ lại */
   $('h-tag').textContent=(e.id.slice(0,10)===today()?'Đề hôm nay':'Đề mới nhất')+' · '+t.ngay;
-  $('h-title').textContent='Đề số '+t.so;
+  $('h-title').innerHTML='Đề số '+esc(t.so)+' '+lvBadge(e.id);
   $('h-note').textContent=e.id.slice(0,10)===today()?'':'Đề hôm nay có sẵn từ 7 giờ sáng.';
   $('eps').innerHTML=t.sections.map(s=>{const r=RESULTS[t.id+'_'+s.key];
     return `<div class="ep"><span class="n" style="background:linear-gradient(150deg,${COL[s.key][0]},${COL[s.key][1]})">${esc(s.key)}</span>
@@ -451,7 +455,7 @@ function renderHome(){
   drawLevel();const sd=streakDays();$('streak').hidden=!sd;$('streak').textContent='Chuỗi '+sd+' ngày liên tiếp';
   $('shelf').innerHTML=INDEX.filter(x=>x.id.slice(0,10)<=today()).reverse().map((x,i)=>{const done=['Q','V','DI'].map(k=>RESULTS[x.id+'_'+k]).filter(Boolean);
     const c=done.reduce((a,r)=>a+r.correct,0),n=done.reduce((a,r)=>a+r.total,0);const hue=(x.so*47)%360;
-    return `<button class="poster" data-go="${esc(x.id)}" style="--c1:hsl(${hue} 70% 48%);--c2:hsl(${(hue+40)%360} 60% 24%)"><div class="art"><small>${esc(x.ngay)}</small><span>Đề ${esc(x.so)}</span></div><div class="meta"><b>${testTotal(x.id)?testTotal(x.id).t+' điểm · đúng '+pc(c,n)+'%':done.length&&hid(x.id)?'Đang làm dở':n?'Đúng '+c+'/'+n+' câu ('+pc(c,n)+'%)':'Chưa làm'}</b>${testTotal(x.id)?c+'/'+n+' câu · '+topPct(testTotal(x.id).pctl):done.length+'/3 phần đã làm'}</div></button>`}).join('');
+    return `<button class="poster" data-go="${esc(x.id)}" style="--c1:hsl(${hue} 70% 48%);--c2:hsl(${(hue+40)%360} 60% 24%)"><div class="art"><small>${esc(x.ngay)}</small><span>Đề ${esc(x.so)}</span></div><div class="meta">${lvBadge(x.id)} <small>${lvText(x.id)}</small><b>${testTotal(x.id)?testTotal(x.id).t+' điểm · đúng '+pc(c,n)+'%':done.length&&hid(x.id)?'Đang làm dở':n?'Đúng '+c+'/'+n+' câu ('+pc(c,n)+'%)':'Chưa làm'}</b>${testTotal(x.id)?c+'/'+n+' câu · '+topPct(testTotal(x.id).pctl):done.length+'/3 phần đã làm'}</div></button>`}).join('');
   renderProg();
   $('scale').innerHTML=[505,555,605,655,705,755,805].map(t=>{const p=TOT[(t-205)/10],g=t===755;return `<div class="bar" style="grid-template-columns:4em minmax(0,1fr) 7.5em"><b style="color:${g?'var(--acc)':'var(--ink)'}">${t}</b><div style="height:18px"><i style="width:${p}%;background:${g?'var(--acc)':'var(--sky)'}"></i></div><span>${g?'<b style="color:var(--acc)">mục tiêu 755+ · </b>':''}${fp(p)}%</span></div>`}).join('');
 }
@@ -466,13 +470,18 @@ const GROUPS={
   V:[[/^RC/i,'Đọc hiểu (RC)'],[/giả định/i,'Giả định'],[/làm yếu/i,'Làm yếu lập luận'],[/làm mạnh|củng cố/i,'Làm mạnh lập luận'],[/lỗi lập luận/i,'Lỗi lập luận'],[/đánh giá/i,'Đánh giá lập luận'],[/boldface|in đậm|vai trò/i,'Câu in đậm'],[/nghịch lý/i,'Giải thích nghịch lý'],[/suy luận|hoàn thành/i,'Suy luận, hoàn thành lập luận'],[/./,'Lập luận khác']],
   DI:[[/^DS/i,'Data Sufficiency (đủ dữ kiện)'],[/^two-part/i,'Two-part (chọn hai cột)'],[/^phân tích bảng/i,'Phân tích bảng'],[/^multi-source/i,'Nhiều nguồn dữ liệu'],[/./,'Đọc biểu đồ']]};
 const groupOf=(k,c)=>GROUPS[k].find(([re])=>re.test(c||''))[1];
+/* Độ khó thang 10: mỗi câu dễ (kho 1) tính 3, trung bình (kho 2) 6, khó (kho 3) 9, rồi lấy trung bình cả đề. */
+function level(id){const t=TESTS[id];if(!t)return null;const a=t.sections.flatMap(s=>s.items),d=a.reduce((x,i)=>x+3*(i.kho||2),0)/a.length;
+  return {d,s:d.toFixed(1).replace('.',','),p:pc(a.filter(i=>i.kho===3).length,a.length),cls:d>=7.8?'h':d>=6?'m':'e',real:STRICT(id)}}
+const lvBadge=id=>{const l=level(id);return l?`<span class="lv lv-${l.cls}">Độ khó ${l.s}/10<span class="meter"><i style="width:${l.d*10}%"></i></span></span>`:''};
+const lvText=id=>{const l=level(id);return l?l.p+'% câu khó'+(l.real?' · chuẩn thi thật':''):''};
 const doneTests=()=>INDEX.filter(x=>!hid(x.id)&&SECS.some(([k])=>RESULTS[x.id+'_'+k])).map(x=>{
   const sec={};let c=0,n=0;for(const [k] of SECS){const r=RESULTS[x.id+'_'+k];if(!r)continue;const e=rEst(r);sec[k]={c:r.correct,n:r.total,p:pc(r.correct,r.total),s:e?e.s:null};c+=r.correct;n+=r.total}
   return {id:x.id,so:x.so,sec,c,n,tt:testTotal(x.id)}});
 
 const svgWrap=(W,H,label,body)=>`<svg class="ch" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}">${body}</svg>`;
 const legend=()=>`<div class="legend">${SECS.map(([k,n])=>`<span><i style="background:${CV(k)}"></i>${n}</span>`).join('')}</div>`;
-const tipOf=d=>'Đề '+d.so+' · '+dm(d.id)+'|'+SECS.filter(([k])=>d.sec[k]).map(([k,n])=>n+': đúng '+d.sec[k].c+'/'+d.sec[k].n+' ('+d.sec[k].p+'%) · '+d.sec[k].s+' điểm').join('|')+(d.tt?'|Tổng: '+d.tt.t+' điểm':'');
+const tipOf=d=>'Đề '+d.so+' · '+dm(d.id)+'|Độ khó '+(level(d.id)||{}).s+'/10 ('+lvText(d.id)+')|'+SECS.filter(([k])=>d.sec[k]).map(([k,n])=>n+': đúng '+d.sec[k].c+'/'+d.sec[k].n+' ('+d.sec[k].p+'%) · '+d.sec[k].s+' điểm').join('|')+(d.tt?'|Tổng: '+d.tt.t+' điểm':'');
 function frame(W,H,data,y0,y1,step,unit){
   const L=46,R=44,T=16,B=30,bw=(W-L-R)/data.length;
   const X=i=>L+bw*(i+0.5),Y=v=>T+(H-T-B)*(1-(v-y0)/(y1-y0));
@@ -512,7 +521,7 @@ function totalChart(data,W){
 }
 function testTable(data){
   const cell=(d,k)=>{const v=d.sec[k];return v?`<td><button class="cellb" data-go="${esc(d.id)}|${k}|review"><b>${v.s}</b><small>${v.c}/${v.n} · ${v.p}%</small></button></td>`:'<td class="mute">chưa làm</td>'};
-  return `<div class="scroll"><table class="tests"><thead><tr><th>Đề</th>${SECS.map(([,n])=>`<th>${n}</th>`).join('')}<th>Cả đề</th></tr></thead><tbody>${data.slice().reverse().map(d=>`<tr><td><b>Đề ${d.so}</b><small>${dm(d.id)}</small></td>${SECS.map(([k])=>cell(d,k)).join('')}<td><b>${d.tt?d.tt.t+' điểm':'–'}</b><small>đúng ${d.c}/${d.n} (${pc(d.c,d.n)}%)</small>${d.tt?`<small>${topPct(d.tt.pctl)}</small>`:''}</td></tr>`).join('')}</tbody></table></div>`;
+  return `<div class="scroll"><table class="tests"><thead><tr><th>Đề</th>${SECS.map(([,n])=>`<th>${n}</th>`).join('')}<th>Cả đề</th></tr></thead><tbody>${data.slice().reverse().map(d=>`<tr><td><b>Đề ${d.so}</b><small>${dm(d.id)}</small>${lvBadge(d.id)}<small>${lvText(d.id)}</small></td>${SECS.map(([k])=>cell(d,k)).join('')}<td><b>${d.tt?d.tt.t+' điểm':'–'}</b><small>đúng ${d.c}/${d.n} (${pc(d.c,d.n)}%)</small>${d.tt?`<small>${topPct(d.tt.pctl)}</small>`:''}</td></tr>`).join('')}</tbody></table></div>`;
 }
 function errorList(data){
   const open=new Set([...document.querySelectorAll('#errors details[open]')].map(e=>e.dataset.g));
@@ -781,7 +790,7 @@ if(!window.claude){
 (async()=>{
   await readSeed();
   try{INDEX=(await getJSON('de/index.json')).de;const e=pickToday();await loadTest(e.id);renderHome();route();
-    for(const x of INDEX)if(['Q','V','DI'].some(k=>RESULTS[x.id+'_'+k])&&!TESTS[x.id])await loadTest(x.id).catch(()=>{});renderHome()}
+    for(const x of INDEX)if(!TESTS[x.id])await loadTest(x.id).catch(()=>{});renderHome()} /* tải hết để hiện độ khó trong Kho đề */
   catch(err){$('h-tag').textContent='Không tải được đề';$('h-lead').textContent='Kiểm tra kết nối rồi tải lại trang.'}
   connectDb();
 })();
