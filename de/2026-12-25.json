@@ -1,0 +1,905 @@
+{
+"id": "2026-12-25",
+"so": 10,
+"ngay": "25/12/2026",
+"sections": [
+{
+"key": "Q",
+"ten": "Toán",
+"ten_en": "Quantitative",
+"phut": 24,
+"ghichu": "11 câu Problem Solving, 24 phút, không dùng máy tính. Chỉ số học và đại số.",
+"items": [
+{
+"id": "Q1",
+"type": "mc",
+"kho": 2,
+"chude": "Chuỗi tỉ số",
+"stem": "Cho x/y = 3/4 và y/z = 2/5, với x, y, z khác 0. Giá trị của (x + y)/z là bao nhiêu?",
+"choices": [
+"7/10",
+"3/4",
+"4/5",
+"7/5",
+"10/7"
+],
+"answer": "A",
+"explain": "x : y : z = 3 : 4 : 10 nên (x + y)/z = 7/10. Bẫy: cộng thẳng 3/4 với 2/5."
+},
+{
+"id": "Q2",
+"type": "mc",
+"kho": 2,
+"chude": "Lương làm thêm giờ",
+"stem": "Một nhân viên được trả 80 nghìn đồng mỗi giờ cho 40 giờ đầu trong tuần; mỗi giờ sau đó được trả gấp rưỡi. Tuần này người đó nhận 4,16 triệu đồng. Người đó đã làm bao nhiêu giờ?",
+"choices": [
+"46",
+"48",
+"50",
+"52",
+"56"
+],
+"answer": "B",
+"explain": "40 giờ đầu được 3,2 triệu. Còn 960 nghìn, mỗi giờ 120 nghìn, là 8 giờ. Tổng 48."
+},
+{
+"id": "Q3",
+"type": "mc",
+"kho": 2,
+"chude": "Số lập phương",
+"stem": "Số nguyên dương n nhỏ nhất để 180n là lập phương của một số nguyên là bao nhiêu?",
+"choices": [
+"30",
+"50",
+"60",
+"90",
+"150"
+],
+"answer": "E",
+"explain": "180 = 2² · 3² · 5, cần thêm 2 · 3 · 5² = 150. Bẫy: 30 bỏ sót một thừa số 5."
+},
+{
+"id": "Q4",
+"type": "mc",
+"kho": 2,
+"chude": "Đếm theo giá trị tuyệt đối",
+"stem": "Có bao nhiêu số nguyên x thỏa mãn 2 < |x| ≤ 7?",
+"choices": [
+"5",
+"8",
+"9",
+"10",
+"12"
+],
+"answer": "D",
+"explain": "x thuộc ±3, ±4, ±5, ±6, ±7: 10 số. Bẫy: quên các số âm."
+},
+{
+"id": "Q5",
+"type": "mc",
+"kho": 3,
+"chude": "Hằng đẳng thức nghịch đảo",
+"stem": "Cho số thực x khác 0 thỏa mãn x − 1/x = 3. Giá trị của x⁴ + 1/x⁴ là bao nhiêu?",
+"choices": [
+"79",
+"81",
+"119",
+"121",
+"123"
+],
+"answer": "C",
+"explain": "x² + 1/x² = 9 + 2 = 11; x⁴ + 1/x⁴ = 121 − 2 = 119. Bẫy: 79 do trừ 2 thay vì cộng 2 ở bước đầu."
+},
+{
+"id": "Q6",
+"type": "mc",
+"kho": 3,
+"chude": "Chia hết cho đúng một số",
+"stem": "Trong các số nguyên từ 1 đến 200, có bao nhiêu số chia hết cho đúng một trong hai số 4 và 6?",
+"choices": [
+"34",
+"35",
+"51",
+"67",
+"83"
+],
+"answer": "C",
+"explain": "Bội của 4: 50; của 6: 33; của 12: 16. Đúng một: 50 + 33 − 2 · 16 = 51. Bẫy: 67 là số chia hết cho ít nhất một."
+},
+{
+"id": "Q7",
+"type": "mc",
+"kho": 3,
+"chude": "Hai giao dịch cùng giá bán",
+"stem": "Một cửa hàng bán hai chiếc máy với cùng một giá. Chiếc thứ nhất lãi 25% so với giá vốn của nó, chiếc thứ hai lỗ 25% so với giá vốn của nó. Tính chung cả hai, cửa hàng lỗ 2 triệu đồng. Giá bán mỗi chiếc là bao nhiêu triệu đồng?",
+"choices": [
+"15",
+"16",
+"18",
+"24",
+"30"
+],
+"answer": "A",
+"explain": "Giá vốn là 0,8s và 4s/3, tổng 32s/15. Lỗ 32s/15 − 2s = 2s/15 = 2 nên s = 15."
+},
+{
+"id": "Q8",
+"type": "mc",
+"kho": 3,
+"chude": "Xác suất chữ số tăng dần",
+"stem": "Một mã gồm 3 chữ số, mỗi chữ số được chọn ngẫu nhiên và độc lập từ 0 đến 9. Xác suất để chữ số thứ hai lớn hơn chữ số thứ nhất và chữ số thứ ba lớn hơn chữ số thứ hai là bao nhiêu?",
+"choices": [
+"1/12",
+"3/25",
+"1/6",
+"9/50",
+"18/25"
+],
+"answer": "B",
+"explain": "Mỗi bộ 3 chữ số khác nhau chỉ có một thứ tự tăng: C(10, 3) = 120 mã trên 1.000, bằng 3/25. Bẫy: 1/6 bỏ qua khả năng trùng chữ số."
+},
+{
+"id": "Q9",
+"type": "mc",
+"kho": 3,
+"chude": "Dãy tuần hoàn",
+"stem": "Dãy số có a₁ = 3 và aₙ₊₁ = 1/(1 − aₙ) với mọi n ≥ 1. Tổng 100 số hạng đầu tiên của dãy bằng bao nhiêu?",
+"choices": [
+"104,5",
+"106",
+"107",
+"107,5",
+"109"
+],
+"answer": "D",
+"explain": "Chu kỳ: 3; −1/2; 2/3, tổng 19/6. 33 chu kỳ cho 104,5; cộng a₁₀₀ = 3 được 107,5."
+},
+{
+"id": "Q10",
+"type": "mc",
+"kho": 3,
+"chude": "Nghiệm nguyên",
+"stem": "Một người mua một số bút giá 7 nghìn đồng một chiếc và một số vở giá 11 nghìn đồng một quyển, mỗi loại ít nhất một, hết đúng 200 nghìn đồng. Tổng số bút và vở ít nhất có thể là bao nhiêu?",
+"choices": [
+"20",
+"22",
+"24",
+"26",
+"28"
+],
+"answer": "A",
+"explain": "7a + 11b = 200 có nghiệm (a, b) = (27, 1), (16, 8), (5, 15). Tổng ít nhất 5 + 15 = 20."
+},
+{
+"id": "Q11",
+"type": "mc",
+"kho": 3,
+"chude": "Trung vị lớn nhất",
+"stem": "Bảy số nguyên dương đôi một khác nhau có trung bình cộng bằng 20. Giá trị lớn nhất có thể của trung vị là bao nhiêu?",
+"choices": [
+"28",
+"29",
+"30",
+"31",
+"32"
+],
+"answer": "E",
+"explain": "Tổng 140. Ba số nhỏ nhất là 1, 2, 3; còn 134 ≥ 4m + 6 nên m ≤ 32."
+}
+]
+},
+{
+"key": "V",
+"ten": "Verbal",
+"ten_en": "Verbal",
+"phut": 22,
+"ghichu": "11 câu, 22 phút: Lập luận (CR) và Đọc hiểu (RC).",
+"passages": {
+"p1": [
+"(1) Ở hầu hết các loài thú, con cái còn sinh sản cho đến gần cuối đời. Phụ nữ thì khác: khả năng sinh con chấm dứt trong khi nhiều người còn sống thêm hàng chục năm. Nếu chọn lọc tự nhiên ưu ái những cá thể để lại nhiều hậu duệ, một quãng đời dài không sinh sản là điều khó hiểu. Nhà nhân học Kristen Hawkes và cộng sự đề xuất “giả thuyết người bà”, sau khi quan sát những phụ nữ lớn tuổi ở cộng đồng săn bắt hái lượm Hadza chăm chỉ đào củ, một nguồn thức ăn mà trẻ nhỏ không tự kiếm được. Theo giả thuyết này, bằng cách nuôi giúp cháu, người bà cho phép con gái cai sữa sớm và sinh đứa tiếp theo nhanh hơn, nhờ đó gen của bà vẫn được truyền lại dù bản thân bà không còn sinh nở.",
+"(2) Một số dữ liệu lịch sử phù hợp với ý tưởng trên. Ghi chép giáo xứ ở Phần Lan và Canada trong các thế kỷ trước cho thấy người có mẹ sống lâu thường có nhiều con hơn và nuôi được nhiều con đến tuổi trưởng thành hơn. Tuy vậy, những người hoài nghi nêu hai điểm. Thứ nhất, các gia đình khỏe mạnh hoặc khá giả có thể vừa giúp người bà sống lâu, vừa giúp con cháu đông đúc. Thứ hai, và nghiêm trọng hơn, một số mô hình toán cho rằng phần gen thu được qua việc chăm cháu quá nhỏ để bù cho những đứa con mà người phụ nữ lẽ ra có thể tự sinh, vì cháu chỉ mang trung bình một phần tư gen của bà, còn con mang một nửa.",
+"(3) Phản bác thứ hai không nhất thiết đánh đổ giả thuyết. Phép so sánh ấy ngầm giả định rằng nếu không mãn kinh, người phụ nữ lớn tuổi vẫn sinh và nuôi con thành công như khi còn trẻ. Trên thực tế, sinh nở muộn kéo theo nhiều rủi ro cho mẹ, và một người mẹ qua đời có thể để lại những đứa con nhỏ khó sống sót. Khi cái lợi từ việc chăm cháu được cộng với cái giá tránh được, cán cân có thể đổi chiều. Dù thế, lời giải thích này vẫn để ngỏ một câu hỏi: vì sao ở voi, loài mà những con cái già cũng góp phần dẫn dắt và bảo vệ đàn, mãn kinh lại dường như không xuất hiện."
+]
+},
+"items": [
+{
+"id": "V1",
+"type": "mc",
+"kho": 2,
+"chude": "CR · Giả định",
+"stem": "Trường dạy lái xe N thấy nhiều học viên thi trượt phần sa hình. Trường định cho mỗi học viên tập thêm năm giờ trên phần mềm mô phỏng và cho rằng nhờ đó tỉ lệ đỗ sẽ tăng.\n\nLập luận trên dựa vào giả định nào sau đây?",
+"choices": [
+"Tập trên phần mềm mô phỏng giúp học viên tiến bộ nhanh hơn so với tập trên xe thật ngoài bãi.",
+"Những lỗi khiến học viên trượt sa hình có thể được sửa phần nào nhờ tập trên mô phỏng.",
+"Phần lớn học viên của trường sẵn sàng trả thêm học phí để được tập năm giờ trên mô phỏng.",
+"Các trường lái khác trong vùng chưa cho học viên tập sa hình bằng phần mềm mô phỏng.",
+"Học viên thi trượt chủ yếu vì tâm lý căng thẳng khi phải lái trước mặt giám khảo chấm thi."
+],
+"answer": "B",
+"explain": {
+"dang": "Giả định.",
+"ketluan": "Tập thêm trên mô phỏng sẽ tăng tỉ lệ đỗ.",
+"lohong": "Nếu lỗi gây trượt không luyện được trên mô phỏng thì năm giờ thêm vô ích.",
+"dapan": "(B). (A) quá mạnh: không cần hơn xe thật, chỉ cần có tác dụng."
+}
+},
+{
+"id": "V2",
+"type": "mc",
+"kho": 2,
+"chude": "CR · Nghịch lý",
+"stem": "Để khuyến khích cư dân đi xe đạp, một chung cư bỏ phí gửi xe đạp dưới hầm và không thay đổi gì về chỗ để. Sau đó, số xe đạp gửi dưới hầm lại giảm, dù số cư dân có xe đạp không giảm.\n\nĐiều nào sau đây, nếu đúng, giải thích hiện tượng trên hợp lý nhất?",
+"choices": [
+"Nhiều cư dân cho rằng mức phí gửi xe đạp trước đây vốn thấp nên việc bỏ phí không đáng kể với họ.",
+"Phí gửi xe máy trong hầm được giữ nguyên nên một số cư dân vẫn tiếp tục đi xe máy như trước.",
+"Một số cư dân mới dọn đến chung cư chưa biết rằng việc gửi xe đạp dưới hầm hiện đã được miễn phí.",
+"Hết thu phí, ban quản lý thôi thuê người trông khu xe đạp nên cư dân sợ mất và mang xe lên nhà.",
+"Khu xe đạp dưới hầm có đủ chỗ cho số xe nhiều gấp đôi so với số xe cư dân đang gửi ở đó hiện nay."
+],
+"answer": "D",
+"explain": {
+"dang": "Nghịch lý.",
+"ketluan": "Miễn phí mà xe gửi lại ít đi.",
+"lohong": "Cần một yếu tố đi kèm việc bỏ phí làm việc gửi xe kém hấp dẫn hơn trước.",
+"dapan": "(D). (B), (C), (E) chỉ giải thích vì sao khó tăng, không giải thích vì sao giảm."
+}
+},
+{
+"id": "V3",
+"type": "mc",
+"kho": 2,
+"chude": "RC · Ý chính",
+"stem": "Mục đích chính của bài văn là gì?",
+"choices": [
+"Giới thiệu một giả thuyết, cân nhắc các phản bác và chỉ ra điều nó còn chưa giải thích được.",
+"Chứng minh rằng việc người bà chăm cháu là nguyên nhân duy nhất làm xuất hiện mãn kinh.",
+"So sánh vai trò của con cái lớn tuổi trong đời sống xã hội ở loài người và ở các đàn voi.",
+"Bác bỏ giả thuyết người bà vì các dữ liệu lịch sử dùng để ủng hộ nó đều không đáng tin.",
+"Trình bày cách các mô hình toán đã thay thế quan sát thực địa trong nghiên cứu tiến hóa."
+],
+"answer": "A",
+"explain": {
+"dang": "RC, ý chính.",
+"ketluan": "Đoạn 1 nêu giả thuyết, đoạn 2 bằng chứng và phản bác, đoạn 3 đáp lại và nêu câu hỏi mở.",
+"lohong": "(B) quá mạnh, (D) trái đoạn 3, (C) chỉ là chi tiết.",
+"dapan": "(A)."
+},
+"passage": "p1"
+},
+{
+"id": "V4",
+"type": "mc",
+"kho": 2,
+"chude": "RC · Chi tiết",
+"stem": "Theo đoạn (1), việc người bà kiếm thức ăn cho cháu có thể làm tăng số hậu duệ bằng cách nào?",
+"choices": [
+"Trẻ nhỏ học được cách đào củ sớm hơn và nhờ đó tự nuôi được mình từ khi còn rất bé.",
+"Người bà giữ được sức khỏe nhờ lao động nên tiếp tục sinh thêm con cho đến lúc cuối đời.",
+"Con gái của bà được nghỉ kiếm ăn hoàn toàn và nhờ đó sống lâu hơn hẳn những người khác.",
+"Những đứa cháu được bà nuôi sẽ mang nhiều gen của bà hơn so với những đứa cháu còn lại.",
+"Con gái của bà có thể cai sữa sớm hơn và nhờ đó sinh đứa tiếp theo sau một khoảng ngắn hơn."
+],
+"answer": "E",
+"explain": {
+"dang": "RC, chi tiết.",
+"ketluan": "Nuôi giúp cháu rút ngắn khoảng cách giữa các lần sinh.",
+"lohong": "(A) trái ý trẻ nhỏ không tự kiếm được củ.",
+"dapan": "(E)."
+},
+"passage": "p1"
+},
+{
+"id": "V5",
+"type": "mc",
+"kho": 3,
+"chude": "RC · Suy luận",
+"stem": "Đoạn văn ủng hộ nhiều nhất cho nhận định nào sau đây về các dữ liệu giáo xứ ở đoạn (2)?",
+"choices": [
+"Chúng cho thấy các gia đình khá giả thời đó có nhiều con hơn hẳn những gia đình nghèo khó.",
+"Chúng chứng tỏ các mô hình toán nêu ở cuối đoạn (2) đã dùng sai tỉ lệ gen chung bà cháu.",
+"Tự chúng chưa đủ cho thấy chính sự giúp đỡ của người bà làm tăng số con cháu sống sót.",
+"Chúng không thể dùng được vì xã hội nông nghiệp khác quá xa cộng đồng săn bắt hái lượm.",
+"Chúng cho thấy phụ nữ thời ấy thường mãn kinh muộn hơn so với phụ nữ Hadza ngày nay."
+],
+"answer": "C",
+"explain": {
+"dang": "RC, suy luận.",
+"ketluan": "Dữ liệu chỉ là tương quan.",
+"lohong": "Sức khỏe hoặc của cải có thể giải thích cả hai; (B) biến khả năng đó thành sự thật.",
+"dapan": "(C)."
+},
+"passage": "p1"
+},
+{
+"id": "V6",
+"type": "mc",
+"kho": 3,
+"chude": "RC · Cấu trúc logic",
+"stem": "Trong đoạn (3), tác giả đáp lại phản bác thứ hai chủ yếu bằng cách nào?",
+"choices": [
+"Đưa ra dữ liệu mới cho thấy cháu thực ra mang nhiều gen của bà hơn mức các mô hình đã tính.",
+"Chỉ ra một giả định ngầm của phép so sánh và nêu lý do để nghi ngờ rằng giả định ấy đúng.",
+"Chấp nhận kết quả của các mô hình rồi cho rằng gen không quyết định việc xuất hiện mãn kinh.",
+"Dẫn trường hợp loài voi để chứng minh rằng chăm sóc con cháu luôn đem lại lợi ích sinh sản.",
+"Cho rằng các mô hình toán đã bỏ qua khả năng những gia đình khỏe mạnh vừa sống lâu vừa đông."
+],
+"answer": "B",
+"explain": {
+"dang": "RC, cấu trúc logic.",
+"ketluan": "Phép so sánh giả định sinh muộn thành công như sinh sớm.",
+"lohong": "(E) lẫn với phản bác thứ nhất; (C) voi được nêu như câu hỏi còn ngỏ.",
+"dapan": "(B)."
+},
+"passage": "p1"
+},
+{
+"id": "V7",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Giả định",
+"stem": "Trên đất ngọt, giống lúa chịu mặn M cho năng suất thấp hơn giống đang trồng ở xã K. Tuy nhiên, nước mặn đang lấn dần vào đồng ruộng của xã. Vì vậy, nếu chuyển sang giống M, sản lượng lúa của xã trong vài năm tới sẽ cao hơn so với khi giữ giống cũ.\n\nLập luận trên dựa vào giả định nào sau đây?",
+"choices": [
+"Trong những năm tới, giống M trồng ở ruộng bị mặn sẽ cho năng suất bằng khi trồng ở đất ngọt.",
+"Ngoài việc đổi giống lúa, xã K không còn cách nào khác để ngăn nước mặn lấn vào đồng ruộng.",
+"Giá bán lúa của giống M trên thị trường sẽ không thấp hơn giá bán lúa của giống đang trồng.",
+"Trong những năm tới, ruộng của xã sẽ mặn đến mức giống cũ cho năng suất thua giống M.",
+"Nước mặn đã làm sản lượng của giống đang trồng ở xã K giảm liên tục trong nhiều năm vừa qua."
+],
+"answer": "D",
+"explain": {
+"dang": "Giả định.",
+"ketluan": "Đổi sang M sẽ cho sản lượng cao hơn giữ giống cũ.",
+"lohong": "Xâm mặn có thể quá nhẹ, chưa đủ xóa lợi thế của giống cũ.",
+"dapan": "(D). (A) quá mạnh; (C) về giá, còn kết luận về sản lượng; (E) không cần."
+}
+},
+{
+"id": "V8",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Boldface",
+"stem": "Ban quản lý khu du lịch S lo rằng **tăng giá vé vào cổng sẽ làm lượng khách giảm mạnh**, vì khu bên cạnh đã mất nhiều khách sau khi tăng giá. Nhưng **phần lớn khách đến S đi theo tour trọn gói, trong đó vé vào cổng chỉ chiếm một phần rất nhỏ**. Do đó, nhiều khả năng việc tăng giá sẽ không làm S mất khách đáng kể.\n\nHai phần in đậm đóng vai trò nào trong lập luận?",
+"choices": [
+"Phần đầu là bằng chứng mà tác giả phản đối; phần sau là kết luận tác giả rút ra từ đó.",
+"Phần đầu là dự đoán mà tác giả ủng hộ; phần sau là ngoại lệ làm dự đoán ấy yếu đi ít nhiều.",
+"Phần đầu là dự đoán mà tác giả phản đối; phần sau là bằng chứng để chống lại dự đoán ấy.",
+"Phần đầu là kết luận chính của tác giả; phần sau là bằng chứng đỡ cho kết luận chính ấy.",
+"Phần đầu là sự việc đã xảy ra ở nơi khác; phần sau là giả định mà tác giả còn nghi ngờ."
+],
+"answer": "C",
+"explain": {
+"dang": "Boldface.",
+"ketluan": "Tăng giá nhiều khả năng không làm S mất khách đáng kể.",
+"lohong": "Sự việc ở khu bên cạnh là căn cứ của dự đoán, không phải phần in đậm thứ nhất.",
+"dapan": "(C)."
+}
+},
+{
+"id": "V9",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Đánh giá kế hoạch",
+"stem": "Nhiều bệnh nhân của phòng nha H nói họ khó đến khám trong giờ hành chính. Phòng nha định mở thêm ca tối, thuê thêm nhân viên cho ca này và kỳ vọng lợi nhuận tăng.\n\nTrả lời câu hỏi nào sau đây giúp ích nhất cho việc đánh giá kế hoạch?",
+"choices": [
+"Bệnh nhân nói khó đến khám trong giờ hành chính thường làm những công việc thuộc ngành nào?",
+"Nhân viên đang làm ca ngày ở phòng nha có muốn được chuyển sang làm ca tối hay không?",
+"Phần lớn các phòng nha khác trong cùng quận hiện đóng cửa vào lúc mấy giờ mỗi buổi tối?",
+"Giá mỗi dịch vụ ở ca tối sẽ được niêm yết trên trang mạng hay chỉ được báo tại quầy?",
+"Khách đến ca tối chủ yếu là khách mới hay là khách ban ngày chỉ đơn giản đổi giờ hẹn?"
+],
+"answer": "E",
+"explain": {
+"dang": "Đánh giá kế hoạch.",
+"ketluan": "Mở ca tối sẽ tăng lợi nhuận.",
+"lohong": "Chi phí tăng thêm chỉ được bù nếu doanh thu là phần thêm mới, không phải dịch chuyển.",
+"dapan": "(E). (B) không quyết định vì sẽ thuê thêm người."
+}
+},
+{
+"id": "V10",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Lỗi lập luận",
+"stem": "Quản lý kho: Quý trước, 4% đơn hàng bị giao nhầm; quý này chỉ còn 3%. Vậy số khách nhận phải hàng nhầm trong quý này đã ít hơn quý trước.\n\nLập luận của quản lý mắc lỗi nào sau đây?",
+"choices": [
+"Suy ra số lượng tuyệt đối đã giảm chỉ từ tỉ lệ mà không biết tổng số đơn thay đổi ra sao.",
+"Cho rằng nguyên nhân làm giao nhầm ít đi chắc chắn là do nhân viên kho làm việc cẩn thận hơn.",
+"Dùng kết quả của riêng hai quý để khẳng định rằng tỉ lệ giao nhầm sẽ còn tiếp tục giảm nữa.",
+"Coi tỉ lệ giao nhầm của toàn kho cũng là tỉ lệ giao nhầm của từng nhân viên trong kho.",
+"Bỏ qua khả năng một số khách nhận hàng nhầm nhưng không phản hồi lại cho phía bộ phận kho."
+],
+"answer": "A",
+"explain": {
+"dang": "Lỗi lập luận (tỉ lệ và số lượng).",
+"ketluan": "Số khách nhận hàng nhầm đã giảm.",
+"lohong": "3% của một tổng lớn hơn nhiều có thể nhiều hơn 4% của tổng cũ.",
+"dapan": "(A). (E) nói về cách đo, lập luận dựa trên đơn bị giao nhầm đã ghi nhận."
+}
+},
+{
+"id": "V11",
+"type": "mc",
+"kho": 3,
+"chude": "CR · Làm yếu (nhân quả)",
+"stem": "Ở công ty T, nhân viên tự nguyện tham gia chương trình đi bộ nghỉ ốm ít hơn 30% so với người không tham gia. Giám đốc kết luận rằng nếu bắt buộc mọi người tham gia, số ngày nghỉ ốm toàn công ty sẽ giảm.\n\nĐiều nào sau đây, nếu đúng, làm yếu kết luận trên nhiều nhất?",
+"choices": [
+"Một số người trong nhóm tham gia không đi đủ số bước mà chương trình đề ra mỗi ngày.",
+"Nhiều người không tham gia cho biết họ thích tập bơi hoặc đạp xe hơn là tập đi bộ.",
+"Trước khi có chương trình, nhóm tham gia vốn đã nghỉ ốm ít hơn nhóm kia chừng 30%.",
+"Chi phí tổ chức chương trình cho toàn công ty cao hơn nhiều so với dự toán ban đầu.",
+"Số ngày nghỉ ốm của toàn công ty năm nay gần bằng mức trung bình của cả ngành đó."
+],
+"answer": "C",
+"explain": {
+"dang": "Làm yếu (tự chọn mẫu).",
+"ketluan": "Bắt buộc đi bộ sẽ giảm ngày nghỉ ốm.",
+"lohong": "Khác biệt có thể do ai tự nguyện tham gia, không do đi bộ.",
+"dapan": "(C). (A) thậm chí không làm yếu rõ rệt vì không cho biết đi ít thì sao."
+}
+}
+]
+},
+{
+"key": "DI",
+"ten": "Data Insights",
+"ten_en": "Data Insights",
+"phut": 23,
+"ghichu": "10 câu, 23 phút. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+"data": {
+"g1": {
+"kind": "line",
+"title": "Thu và chi của một quán trong sáu tháng (triệu đồng)",
+"x": [
+"T1",
+"T2",
+"T3",
+"T4",
+"T5",
+"T6"
+],
+"series": [
+{
+"name": "Thu",
+"values": [
+100,
+120,
+110,
+150,
+180,
+160
+]
+},
+{
+"name": "Chi",
+"values": [
+80,
+90,
+100,
+90,
+130,
+140
+]
+}
+],
+"ymin": 0,
+"ymax": 200,
+"ynum": 20
+},
+"ta": {
+"kind": "table",
+"sort": true,
+"title": "Mười trạm sạc xe điện trong một ngày điển hình",
+"head": [
+"Trạm",
+"Khu vực",
+"Số trụ",
+"Lượt sạc",
+"kWh mỗi lượt",
+"Giờ ngừng trong tháng"
+],
+"rows": [
+[
+"S01",
+"Nội thành",
+"8",
+"64",
+"20",
+"6"
+],
+[
+"S02",
+"Nội thành",
+"12",
+"90",
+"18",
+"14"
+],
+[
+"S03",
+"Nội thành",
+"6",
+"54",
+"15",
+"3"
+],
+[
+"S04",
+"Nội thành",
+"10",
+"60",
+"25",
+"20"
+],
+[
+"S05",
+"Nội thành",
+"4",
+"30",
+"22",
+"8"
+],
+[
+"S06",
+"Ngoại thành",
+"6",
+"30",
+"35",
+"5"
+],
+[
+"S07",
+"Ngoại thành",
+"8",
+"40",
+"40",
+"12"
+],
+[
+"S08",
+"Ngoại thành",
+"5",
+"35",
+"30",
+"2"
+],
+[
+"S09",
+"Ngoại thành",
+"10",
+"45",
+"32",
+"18"
+],
+[
+"S10",
+"Ngoại thành",
+"4",
+"26",
+"28",
+"9"
+]
+],
+"note": "Điện bán trong ngày của một trạm = lượt sạc × kWh mỗi lượt."
+},
+"msr": {
+"kind": "tabs",
+"tabs": [
+{
+"name": "Quy định công tác phí",
+"paras": [
+"Từ: Phòng Nhân sự",
+"Khách sạn: hoàn theo giá thực trả, tối đa 900 nghìn đồng mỗi đêm ở Hà Nội và TP. Hồ Chí Minh, 700 nghìn đồng ở nơi khác.",
+"Tiền ăn: khoán 250 nghìn đồng mỗi ngày công tác; trừ 50 nghìn cho mỗi bữa sáng, 100 nghìn cho mỗi bữa trưa hoặc tối do ban tổ chức đãi.",
+"Đi lại: quãng đường một chiều trên 500 km được hoàn vé máy bay; từ 500 km trở xuống chỉ hoàn tối đa bằng giá vé tàu."
+]
+},
+{
+"name": "Thư của chị Hạnh",
+"paras": [
+"Từ: Hạnh, làm việc tại Hà Nội",
+"Tôi dự hội thảo ở Đà Nẵng 3 ngày, ở khách sạn 2 đêm, giá 800 nghìn đồng mỗi đêm. Ban tổ chức đãi bữa trưa cả ba ngày và bữa tối ngày đầu.",
+"Tôi đi và về bằng máy bay, mua vé đúng giá tham khảo."
+]
+},
+{
+"name": "Giá tham khảo",
+"head": [
+"Từ Hà Nội đến",
+"Quãng đường một chiều (km)",
+"Vé máy bay khứ hồi (nghìn)",
+"Vé tàu khứ hồi (nghìn)"
+],
+"rows": [
+[
+"Vinh",
+"300",
+"1.900",
+"600"
+],
+[
+"Đà Nẵng",
+"760",
+"2.600",
+"1.500"
+],
+[
+"TP. Hồ Chí Minh",
+"1.700",
+"3.400",
+"2.200"
+]
+],
+"note": "Giá áp dụng cho tháng này."
+}
+]
+},
+"g2": {
+"kind": "scatter",
+"title": "Quãng đường và thời gian của 12 đơn giao hàng",
+"points": [
+[
+1,
+15
+],
+[
+2,
+15
+],
+[
+3,
+15
+],
+[
+4,
+30
+],
+[
+5,
+25
+],
+[
+6,
+35
+],
+[
+7,
+30
+],
+[
+7,
+45
+],
+[
+8,
+40
+],
+[
+9,
+55
+],
+[
+10,
+55
+],
+[
+11,
+50
+]
+],
+"xmin": 0,
+"xmax": 12,
+"xnum": 12,
+"ymin": 0,
+"ymax": 60,
+"ynum": 12,
+"xlabel": "Quãng đường (km)",
+"ylabel": "Thời gian giao (phút)"
+}
+},
+"items": [
+{
+"id": "DI1",
+"type": "ds",
+"kho": 2,
+"chude": "DS · Tỉ số",
+"stem": "Một câu lạc bộ có số nam và số nữ theo tỉ số 2 : 3. Câu lạc bộ có bao nhiêu người?",
+"s1": "Số nữ nhiều hơn số nam 8 người.",
+"s2": "Tổng số người lớn hơn 30 và nhỏ hơn 50.",
+"answer": "A",
+"explain": "Đặt nam 2k, nữ 3k. (1) k = 8, tổng 40: đủ. (2) 5k có thể là 35, 40, 45: không đủ."
+},
+{
+"id": "DI2",
+"type": "blanks",
+"kho": 2,
+"data": "g1",
+"chude": "Đồ thị đường",
+"stem": "Lợi nhuận mỗi tháng bằng thu trừ chi. Dựa vào đồ thị, chọn đáp án cho từng chỗ trống.",
+"blanks": [
+{
+"label": "Tỉ lệ lợi nhuận trên thu cao nhất là ở tháng ___.",
+"options": [
+"T2",
+"T4",
+"T5",
+"T6"
+],
+"answer": "T4"
+},
+{
+"label": "Tổng lợi nhuận ba tháng cuối cao hơn tổng lợi nhuận ba tháng đầu khoảng ___.",
+"options": [
+"54%",
+"117%",
+"130%",
+"217%"
+],
+"answer": "117%"
+}
+],
+"explain": "Lợi nhuận: 20, 30, 10, 60, 50, 20. Tỉ lệ cao nhất T4 (40%). Ba tháng đầu 60, ba tháng cuối 130: cao hơn 70/60 ≈ 117%."
+},
+{
+"id": "DI3",
+"type": "twopart",
+"kho": 2,
+"chude": "Two-part · Pha trộn",
+"stem": "Một xưởng rang trộn cà phê loại A giá 180 nghìn đồng/kg với loại B giá 260 nghìn đồng/kg để được 40 kg hỗn hợp có giá vốn đúng 210 nghìn đồng/kg.\n\nChọn số kg mỗi loại cần dùng.",
+"cols": [
+"Số kg loại A",
+"Số kg loại B"
+],
+"options": [
+"10",
+"15",
+"20",
+"25",
+"30",
+"35"
+],
+"answer": [
+"25",
+"15"
+],
+"explain": "A + B = 40 và 180A + 260B = 8.400 cho B = 15, A = 25."
+},
+{
+"id": "DI4",
+"type": "ds",
+"kho": 3,
+"chude": "DS · Số nguyên trong khoảng",
+"stem": "x là số nguyên dương. Giá trị của x là bao nhiêu?",
+"s1": "x² − 10x + 21 < 0.",
+"s2": "x là số nguyên tố.",
+"answer": "C",
+"explain": "(1) 3 < x < 7 nên x là 4, 5 hoặc 6. (2) vô số số nguyên tố. Kết hợp: chỉ còn 5."
+},
+{
+"id": "DI5",
+"type": "tf",
+"kho": 3,
+"data": "ta",
+"chude": "Phân tích bảng",
+"stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+"statements": [
+"Trạm bán nhiều điện nhất trong ngày cũng là trạm có số lượt sạc trên mỗi trụ cao nhất.",
+"Trung vị của số lượt sạc trên mỗi trụ ở mười trạm lớn hơn 7.",
+"Tính gộp, mỗi trụ ở Ngoại thành bán được nhiều điện hơn mỗi trụ ở Nội thành."
+],
+"answer": [
+"S",
+"S",
+"D"
+],
+"explain": "(a) Bán nhiều nhất là S02 (1.620 kWh, 7,5 lượt/trụ) hay S07 (1.600), còn lượt/trụ cao nhất là S03 (9). (b) Lượt/trụ xếp tăng: 4,5; 5; 5; 6; 6,5; 7; 7,5; 7,5; 8; 9, trung vị 6,75. (c) Ngoại thành 5.868/33 ≈ 178 kWh; Nội thành 5.870/40 ≈ 147 kWh."
+},
+{
+"id": "DI6",
+"type": "mc",
+"kho": 3,
+"chude": "Multi-source · Tính tiền hoàn",
+"stem": "Theo các nguồn, tổng số tiền chị Hạnh được hoàn cho chuyến đi là bao nhiêu triệu đồng?",
+"choices": [
+"3,75",
+"3,95",
+"4,15",
+"4,35",
+"4,55"
+],
+"answer": "D",
+"explain": "Khách sạn 2 × 700 = 1.400; ăn 750 − 300 − 100 = 350; vé máy bay 2.600 (760 km). Tổng 4.350 nghìn.",
+"data": "msr"
+},
+{
+"id": "DI7",
+"type": "tf",
+"kho": 3,
+"data": "msr",
+"chude": "Multi-source · Thay đổi điều kiện",
+"stem": "Các nguồn có cho thấy mỗi nhận định sau là đúng không? Chọn **Có** hoặc **Không**.",
+"labels": [
+"Có",
+"Không"
+],
+"statements": [
+"Nếu giá phòng ở Đà Nẵng là 650 nghìn đồng mỗi đêm, tiền hoàn khách sạn giảm đúng 100 nghìn.",
+"Nếu hội thảo tổ chức ở Vinh và chị Hạnh vẫn bay, tiền đi lại được hoàn tối đa 600 nghìn.",
+"Nếu hội thảo tổ chức ở TP. Hồ Chí Minh, giá phòng không đổi, tổng tiền hoàn tăng hơn 1 triệu."
+],
+"answer": [
+"D",
+"D",
+"S"
+],
+"explain": "(a) Từ 1.400 xuống 1.300. (b) 300 km nên chỉ hoàn tối đa bằng vé tàu 600. (c) Khách sạn tăng 200, vé tăng 800: đúng 1 triệu, không hơn."
+},
+{
+"id": "DI8",
+"type": "blanks",
+"kho": 3,
+"data": "g2",
+"chude": "Biểu đồ phân tán",
+"stem": "Một đường xu hướng thẳng được kẻ qua hai điểm (2; 15) và (10; 55). Chọn đáp án cho từng chỗ trống.",
+"blanks": [
+{
+"label": "Số đơn có thời gian giao ngắn hơn mức đường xu hướng cho ở cùng quãng đường là ___.",
+"options": [
+"3",
+"4",
+"5",
+"8"
+],
+"answer": "5"
+},
+{
+"label": "Trong các đơn có quãng đường trên 6 km, tỉ lệ đơn giao lâu hơn 35 phút là ___.",
+"options": [
+"1/2",
+"2/3",
+"3/4",
+"5/6"
+],
+"answer": "5/6"
+}
+],
+"explain": "Đường y = 5x + 5. Năm điểm nằm dưới: x = 3, 5, 7 (30 phút), 8, 11. Trên 6 km có 6 đơn, 5 đơn quá 35 phút."
+},
+{
+"id": "DI9",
+"type": "twopart",
+"kho": 3,
+"chude": "Two-part · Giả định và làm yếu",
+"stem": "Rạp H định đóng quầy vé, chỉ bán vé qua ứng dụng. Quản lý cho rằng nhờ vậy rạp giảm được chi phí nhân sự mà doanh thu vé không giảm.\n\nChọn một giả định mà lập luận cần và một phát biểu, nếu đúng, làm yếu lập luận nhiều nhất.",
+"cols": [
+"Giả định cần",
+"Làm yếu nhất"
+],
+"options": [
+"Phần lớn người đang mua ở quầy sẽ chịu chuyển sang ứng dụng thay vì thôi đến rạp.",
+"Nhiều khách mua ở quầy là người lớn tuổi không dùng điện thoại có cài được ứng dụng.",
+"Ứng dụng của rạp H được đánh giá cao hơn ứng dụng của mọi rạp chiếu trong khu vực.",
+"Toàn bộ nhân viên quầy vé sau đó sẽ được rạp chuyển sang bán bắp rang và nước uống.",
+"Một số khách quen đã mua vé qua ứng dụng từ trước khi rạp công bố kế hoạch này.",
+"Vé mua qua ứng dụng cho phép khách chọn chỗ ngồi trước khi đến rạp xem phim."
+],
+"answer": [
+"Phần lớn người đang mua ở quầy sẽ chịu chuyển sang ứng dụng thay vì thôi đến rạp.",
+"Nhiều khách mua ở quầy là người lớn tuổi không dùng điện thoại có cài được ứng dụng."
+],
+"explain": "Doanh thu không giảm đòi hỏi khách quầy không bỏ đi. Khách quầy không thể dùng ứng dụng đánh thẳng vào điều đó."
+},
+{
+"id": "DI10",
+"type": "ds",
+"kho": 3,
+"chude": "DS · Chia hết",
+"stem": "m và n là các số nguyên dương. Tích mn có chia hết cho 4 không?",
+"s1": "m + n là số lẻ.",
+"s2": "Số dư khi chia m² + n² cho 4 là 1.",
+"answer": "E",
+"explain": "Cả hai điều kiện đều chỉ cho biết một số chẵn, một số lẻ. mn có thể là 2 (không) hoặc 4 (có): không đủ."
+}
+]
+}
+]
+}
