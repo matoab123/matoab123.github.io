@@ -473,8 +473,9 @@ function renderHome(){
   $('h-note').textContent=e.id.slice(0,10)===today()?'':'Đề hôm nay có sẵn từ 7 giờ sáng.';
   $('eps').innerHTML=t.sections.map(s=>{const r=RESULTS[t.id+'_'+s.key];
     return `<div class="ep"><span class="n" style="background:linear-gradient(150deg,${COL[s.key][0]},${COL[s.key][1]})">${esc(s.key)}</span>
-    <div><b>${esc(s.ten)}</b><small>${s.items.length} câu · ${s.phut} phút${r&&r.seconds?' · làm trong '+Math.round(r.seconds/60)+' phút':''}</small></div>
+    <div><b>${esc(s.ten)}</b><small>${counted(s,r).items.length} câu · ${s.phut} phút${r&&r.seconds?' · làm trong '+Math.round(r.seconds/60)+' phút':''}</small></div>
     ${r?`<button data-go="${esc(t.id)}|${esc(s.key)}|review">${hid(t.id)?'<small>Đã nộp</small>':`<span class="score">${(rEst(r)||{}).s??''}</span> <small>${r.correct}/${r.total} · ${pc(r.correct,r.total)}%</small>`}</button>`:closed(t.id)?'<small class="mute">Không tính</small>':`<button class="pri" data-go="${esc(t.id)}|${esc(s.key)}">Làm</button>`}</div>`}).join('');
+  $('start-all').textContent=closed(t.id)?'Xem lại đề':'Làm cả đề';
   $('ring').innerHTML=ringSvg(t);
   drawLevel();const sd=streakDays();$('streak').hidden=!sd;$('streak').textContent='Chuỗi '+sd+' ngày liên tiếp';
   $('shelf').innerHTML=INDEX.filter(x=>x.id.slice(0,10)<=today()).reverse().map((x,i)=>{const done=['Q','V','DI'].map(k=>RESULTS[x.id+'_'+k]).filter(Boolean);
@@ -551,7 +552,7 @@ function errorList(data){
   const open=new Set([...document.querySelectorAll('#errors details[open]')].map(e=>e.dataset.g));
   return SECS.map(([k,name])=>{const g={};let tw=0,tn=0;
     for(const d of data){const r=RESULTS[d.id+'_'+k],s=r&&TESTS[d.id]&&TESTS[d.id].sections.find(x=>x.key===k);if(!s)continue;
-      s.items.forEach((it,i)=>{if(skipped(r,it))return;const name=groupOf(k,it.chude),x=g[name]||(g[name]={n:0,w:[]});x.n++;tn++;
+      counted(s,r).items.forEach((it,i)=>{const name=groupOf(k,it.chude),x=g[name]||(g[name]={n:0,w:[]});x.n++;tn++;
         if(r.wrongIds?r.wrongIds.includes(it.id):!isRight(it,(r.answers||{})[it.id])){x.w.push({d,i,chude:it.chude});tw++}})}
     if(!tn)return '';
     const bad=Object.entries(g).filter(([,x])=>x.w.length).sort((a,b)=>b[1].w.length-a[1].w.length||b[1].w.length/b[1].n-a[1].w.length/a[1].n),good=Object.entries(g).filter(([,x])=>!x.w.length);
@@ -589,7 +590,7 @@ function route(){
 
 /* ---------- exam ---------- */
 async function openSec(id,key,review){
-  const t=await loadTest(id);const s=t.sections.find(x=>x.key===key);
+  const t=await loadTest(id);let s=t.sections.find(x=>x.key===key);if(review)s=counted(s,RESULTS[id+'_'+key]); /* đề chốt sớm: xem lại chỉ còn câu đã làm */
   const dk='gm-draft-'+id+'_'+key;const r=RESULTS[id+'_'+key];const d=ls.get(dk,{});
   cur={t,s,dk,i:0,review:!!(review&&r),ans:review&&r?r.answers:(d.ans||{}),el:review&&r?r.seconds:(d.el||0),res:review?r:null,tab:0,sort:{}};
   cur.strict=STRICT(id)&&!cur.review;cur.marks=cur.strict?(d.marks||{}):{};cur.phase=cur.strict?(d.phase||'work'):'';cur.snap=d.snap||null;cur.list=cur.phase==='edit';
@@ -616,10 +617,12 @@ function drawRes(){
   $('x-res').innerHTML=`<div class="cheer" style="display:flex;gap:12px;align-items:center">${mascot(k>=.7?2:1,xpInfo().lv,56)}<div>${cheer} <span style="color:var(--acc)">+${gain} XP</span>${streakDays()>1?' Chuỗi luyện tập: '+streakDays()+' ngày liên tiếp.':''}</div></div><div class="res"><div class="panel" style="border-color:var(--acc)"><span class="mute">Điểm ${esc(cur.s.ten)} ước tính (thang 60–90)</span><div class="big" style="color:var(--acc)">${e.s}</div><span class="mute">khoảng ${e.lo}–${e.hi} · ${topPct(e.pctl)}</span>${r.seconds>cur.s.phut*60?'<br><span style="color:var(--bad);font-size:14px">Bạn làm quá giờ, thi thật sẽ thấp hơn.</span>':''}</div>
   <div class="panel"><span class="mute">Số câu đúng</span><div class="big">${r.correct}/${r.total}</div><span class="mute">đúng <b style="color:var(--ink)">${pc(r.correct,r.total)}%</b></span><br><span class="mute">${tt?'Tổng cả đề ước tính: <b style="color:var(--ink)">'+tt.t+'</b> ('+topPct(tt.pctl)+')':'Làm đủ 3 phần để có điểm tổng'}</span></div>
   <div class="panel"><span class="mute">Thời gian</span><div class="big">${Math.floor(r.seconds/60)}′${String(r.seconds%60).padStart(2,'0')}</div><span class="mute">giới hạn ${cur.s.phut} phút</span></div>
-  <div class="panel"><span class="mute">Tiếp theo</span><div class="row" style="margin-top:8px">${next?`<button class="pri" data-go="${esc(cur.t.id)}|${esc(next.key)}">Làm ${esc(next.ten)}</button>`:''}<button id="x-redo">Làm lại phần này</button></div></div></div>
-  <p class="mute">Bấm số câu ở thanh trên để xem lời giải. Câu xanh là đúng, câu đỏ là sai.${r.only?' Câu không tô màu là chưa làm, không tính điểm.':''}</p>`;
+  <div class="panel"><span class="mute">Tiếp theo</span><div class="row" style="margin-top:8px">${next?`<button class="pri" data-go="${esc(cur.t.id)}|${esc(next.key)}">Làm ${esc(next.ten)}</button>`:''}<button id="x-redo" ${r.only?'hidden':''}>Làm lại phần này</button></div></div></div>
+  <p class="mute">Bấm số câu ở thanh trên để xem lời giải. Câu xanh là đúng, câu đỏ là sai.${r.only?' Đề này đã chốt: chỉ còn những câu bạn đã làm.':''}</p>`;
   $('x-redo').onclick=()=>{ls.set(cur.dk,{});openSec(cur.t.id,cur.s.key,false)};
 }
+/* Bấm vào một đề: phần chưa làm đầu tiên; đề đã chốt thì mở phần đã chấm để xem lại. */
+function startSec(t){const has=x=>RESULTS[t.id+'_'+x.key];return (closed(t.id)?t.sections.find(has):t.sections.find(x=>!has(x)))||t.sections[0]}
 function nextSec(){if(closed(cur.t.id))return;const i=cur.t.sections.indexOf(cur.s);return cur.t.sections.slice(i+1).find(s=>!RESULTS[cur.t.id+'_'+s.key])}
 const num=x=>parseFloat(String(x).replace(/\./g,'').replace(',','.'));
 function tbl(d,key){
@@ -663,7 +666,7 @@ function drawQ(){
   const work=cur.phase==='work',edit=cur.phase==='edit',off=review||(edit&&!changed(it)&&edits()>=MAXEDIT);
   if(it.data!==cur.lastData){cur.tab=0;cur.lastData=it.data}
   document.querySelector('.nav2').hidden=false;
-  $('x-dots').innerHTML=s.items.map((q,j)=>`<button data-j="${j}" ${(work&&j!==i)||edit?'disabled':''} class="${j===i?'on ':''}${cur.marks[q.id]?'mk ':''}${review?(skipped(cur.res,q)?'':isRight(q,ans[q.id])?'ok':'no'):(answered(q,ans[q.id])?'done':'')}">${j+1}</button>`).join('');
+  $('x-dots').innerHTML=s.items.map((q,j)=>`<button data-j="${j}" ${(work&&j!==i)||edit?'disabled':''} class="${j===i?'on ':''}${cur.marks[q.id]?'mk ':''}${review?(isRight(q,ans[q.id])?'ok':'no'):(answered(q,ans[q.id])?'done':'')}">${j+1}</button>`).join('');
   const side=dataBlock(cur.t,s,it);$('x-side').innerHTML=side;$('x-side').hidden=!side;$('x-grid').classList.toggle('one',!side);
   let h=`<p class="mute" style="font-size:14px">Câu ${i+1}/${s.items.length}${review?' · '+esc(it.chude):''}</p>${edit&&off?`<p class="bfhint">Bạn đã sửa đủ ${MAXEDIT} câu, câu này chỉ xem được.</p>`:''}${isBF(it)?'<p class="bfhint">Các phần in đậm được <b>tô nền vàng và đánh số 1, 2</b> để bạn dễ phân biệt khi chọn đáp án.</p>':''}<div class="stem">${isBF(it)?fmtBF(it.stem):fmt(it.stem)}</div>`;
   const cls=(v,right)=>review?(v===right?'right':(a===v?'wrong':'')):(a===v?'sel':'');
@@ -680,7 +683,7 @@ function drawQ(){
     return `<div class="blank"><label for="bl${k}">${esc(b.label)}${key}</label>${sel}</div>`}).join('')}
   if(review){
     const ok=isRight(it,a),ex=it.explain;
-    h+=`<div class="ex"><b style="color:${skipped(cur.res,it)?'var(--mute)':ok?'var(--ok)':'var(--bad)'}">${skipped(cur.res,it)?'Chưa làm, không tính':ok?'Đúng':(answered(it,a)?'Sai':'Bỏ trống')}</b>${it.type==='mc'||it.type==='ds'?` · đáp án ${esc(it.answer)}`:''}${it.type==='tf'?' · đáp án '+it.answer.map(x=>lab[x==='D'?0:1]).join(', '):''}${it.type==='twopart'?' · ô xanh là đáp án đúng':''}`+
+    h+=`<div class="ex"><b style="color:${ok?'var(--ok)':'var(--bad)'}">${ok?'Đúng':(answered(it,a)?'Sai':'Bỏ trống')}</b>${it.type==='mc'||it.type==='ds'?` · đáp án ${esc(it.answer)}`:''}${it.type==='tf'?' · đáp án '+it.answer.map(x=>lab[x==='D'?0:1]).join(', '):''}${it.type==='twopart'?' · ô xanh là đáp án đúng':''}`+
       (typeof ex==='string'?`<p style="margin-top:8px">${esc(ex)}</p>`:`<dl><dt>1. Dạng câu</dt><dd>${esc(ex.dang)}</dd><dt>2. Kết luận</dt><dd>${esc(ex.ketluan)}</dd><dt>3. Lỗ hổng</dt><dd>${esc(ex.lohong)}</dd><dt>4. Đáp án</dt><dd>${esc(ex.dapan)}</dd></dl>`)+'</div>';
   }
   $('x-q').innerHTML=h;
@@ -765,7 +768,7 @@ document.addEventListener('keydown',e=>{
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{
   const g=e.target.closest('[data-go]');
-  if(g){const [id,key,rv,qi]=g.dataset.go.split('|');if($('exam').hidden)backY=window.scrollY;if(key)openSec(id,key,rv==='review').then(()=>{if(qi!==undefined){cur.i=+qi;drawQ()}});else loadTest(id).then(t=>{const s=t.sections.find(x=>!RESULTS[id+'_'+x.key])||t.sections[0];openSec(id,s.key,!!RESULTS[id+'_'+s.key])});return}
+  if(g){const [id,key,rv,qi]=g.dataset.go.split('|');if($('exam').hidden)backY=window.scrollY;if(key)openSec(id,key,rv==='review').then(()=>{if(qi!==undefined){cur.i=+qi;drawQ()}});else loadTest(id).then(t=>{const s=startSec(t);openSec(id,s.key,!!RESULTS[id+'_'+s.key])});return}
   const d=e.target.closest('[data-j]');if(d){cur.i=+d.dataset.j;drawQ();return}
   const rv=e.target.closest('[data-rv]');if(rv){cur.i=+rv.dataset.rv;cur.list=false;drawQ();return}
   const tb=e.target.closest('[data-tab]');if(tb){cur.tab=+tb.dataset.tab;drawQ();return}
@@ -784,7 +787,7 @@ $('x-list').onclick=()=>{cur.list=true;drawQ()};
 $('x-mark').onclick=()=>{const id=cur.s.items[cur.i].id;cur.marks[id]=!cur.marks[id];keep();drawQ()};
 $('x-submit').onclick=askSubmit;$('x-submit2').onclick=askSubmit;$('m-yes').onclick=submit;$('m-no').onclick=()=>$('modal').hidden=true;
 $('x-back').onclick=exitExam;
-$('start-all').onclick=async()=>{const e=pickToday();if(!e)return;const t=await loadTest(e.id);const s=t.sections.find(x=>!RESULTS[t.id+'_'+x.key])||t.sections[0];openSec(t.id,s.key,!!RESULTS[t.id+'_'+s.key])};
+$('start-all').onclick=async()=>{const e=pickToday();if(!e)return;const t=await loadTest(e.id);const s=startSec(t);openSec(t.id,s.key,!!RESULTS[t.id+'_'+s.key])};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&INDEX.length&&$('exam').hidden)renderHome()});
 document.addEventListener('keydown',e=>{if($('exam').hidden||e.target.tagName==='SELECT'||cur.strict)return;if(e.key==='ArrowRight'&&cur.i<cur.s.items.length-1){cur.i++;drawQ()}if(e.key==='ArrowLeft'&&cur.i>0){cur.i--;drawQ()}});
 addEventListener('hashchange',()=>{if(!$('exam').hidden)exitExam();route()});
