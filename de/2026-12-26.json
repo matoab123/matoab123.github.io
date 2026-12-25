@@ -1,0 +1,870 @@
+{
+ "id": "2026-12-26",
+ "so": 11,
+ "ngay": "26/12/2026",
+ "sections": [
+  {
+   "key": "Q",
+   "ten": "Toán",
+   "ten_en": "Quantitative",
+   "phut": 24,
+   "ghichu": "11 câu Problem Solving, 24 phút, không dùng máy tính. Chỉ số học và đại số.",
+   "items": [
+    {
+     "id": "Q1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Tỉ trọng sau khi bán",
+     "stem": "Trong một kho, gạo tẻ chiếm 70% tổng khối lượng, còn lại là gạo nếp. Sau khi bán một nửa số gạo tẻ và một phần sáu số gạo nếp, gạo tẻ chiếm bao nhiêu phần trăm khối lượng còn lại trong kho?",
+     "choices": [
+      "35%",
+      "40%",
+      "50%",
+      "56%",
+      "58⅓%"
+     ],
+     "answer": "E",
+     "explain": "Giả sử kho có 100 kg: còn 35 kg tẻ và 25 kg nếp, nên tẻ chiếm 35/60 = 58⅓%. Bẫy: 35% chia cho tổng cũ."
+    },
+    {
+     "id": "Q2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Phương trình mũ",
+     "stem": "Nếu 2^(x+3) − 2^x = 224 thì 2^(2x) bằng bao nhiêu?",
+     "choices": [
+      "32",
+      "64",
+      "256",
+      "1024",
+      "4096"
+     ],
+     "answer": "D",
+     "explain": "2^x · (8 − 1) = 224 nên 2^x = 32, do đó 2^(2x) = 32² = 1024."
+    },
+    {
+     "id": "Q3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Thay một phần tử, trung bình đổi",
+     "stem": "Khối lượng trung bình của 12 kiện hàng là 15 kg. Khi thay một kiện nặng 9 kg bằng một kiện khác, khối lượng trung bình của 12 kiện tăng thêm 0,5 kg. Kiện thay vào nặng bao nhiêu kg?",
+     "choices": [
+      "9,5",
+      "12",
+      "15",
+      "15,5",
+      "21"
+     ],
+     "answer": "C",
+     "explain": "Tổng tăng 12 · 0,5 = 6 kg nên kiện mới nặng 9 + 6 = 15 kg. Bẫy: 21 do lấy 15 + 6."
+    },
+    {
+     "id": "Q4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Bất phương trình bậc hai",
+     "stem": "Có bao nhiêu số nguyên x thỏa mãn x² < 5x + 14?",
+     "choices": [
+      "7",
+      "8",
+      "9",
+      "12",
+      "14"
+     ],
+     "answer": "B",
+     "explain": "(x − 7)(x + 2) < 0 nên −2 < x < 7: gồm −1, 0, ..., 6, có 8 số."
+    },
+    {
+     "id": "Q5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Biểu thức theo hai nghiệm",
+     "stem": "Phương trình x² − 7x + 2 = 0 có hai nghiệm r và s. Giá trị của r²/s + s²/r là bao nhiêu?",
+     "choices": [
+      "287/2",
+      "301/2",
+      "315/2",
+      "343/2",
+      "385/2"
+     ],
+     "answer": "B",
+     "explain": "r + s = 7, rs = 2. r³ + s³ = 343 − 3 · 2 · 7 = 301, chia cho rs được 301/2. Bẫy: 385/2 do cộng thay vì trừ."
+    },
+    {
+     "id": "Q6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Chia hết của tích hai số liên tiếp",
+     "stem": "Có bao nhiêu số nguyên dương n không vượt quá 100 sao cho n(n + 1) chia hết cho 12?",
+     "choices": [
+      "16",
+      "24",
+      "32",
+      "33",
+      "34"
+     ],
+     "answer": "D",
+     "explain": "Cần n chia 4 dư 0 hoặc 3, và n chia 3 dư 0 hoặc 2: theo mod 12 là 0, 3, 8, 11. Từ 1 đến 96 có 32 số, thêm n = 99. Tổng 33."
+    },
+    {
+     "id": "Q7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Giữ nguyên tổng lợi nhuận",
+     "stem": "Một sản phẩm có giá vốn bằng 60% giá bán. Khi giá vốn mỗi sản phẩm tăng 10%, cửa hàng tăng giá bán thêm p% và số sản phẩm bán được giảm 20%. Nếu tổng lợi nhuận không đổi thì p bằng bao nhiêu?",
+     "choices": [
+      "16",
+      "20",
+      "25",
+      "30",
+      "34"
+     ],
+     "answer": "A",
+     "explain": "Đặt giá bán 100, vốn 60, bán 1 đơn vị lãi 40. Mới: 0,8 · (P − 66) = 40 nên P = 116."
+    },
+    {
+     "id": "Q8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đếm số có đúng hai chữ số 7",
+     "stem": "Có bao nhiêu số nguyên dương có bốn chữ số trong đó có đúng hai chữ số 7?",
+     "choices": [
+      "459",
+      "486",
+      "522",
+      "540",
+      "630"
+     ],
+     "answer": "A",
+     "explain": "Chữ số đầu là 7: 3 · 9 · 9 = 243. Chữ số đầu khác 7 (và khác 0): 8 · 3 · 9 = 216. Tổng 459. Bẫy: 486 = 6 · 81 bỏ qua chữ số 0 đứng đầu."
+    },
+    {
+     "id": "Q9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đến sớm, đến muộn",
+     "stem": "Một xe tải đi một quãng đường với vận tốc không đổi. Nếu chạy nhanh hơn dự định 10 km/h, xe đến sớm 1 giờ; nếu chạy chậm hơn dự định 10 km/h, xe đến muộn 1 giờ 30 phút. Quãng đường dài bao nhiêu km?",
+     "choices": [
+      "200",
+      "240",
+      "250",
+      "280",
+      "300"
+     ],
+     "answer": "E",
+     "explain": "d = v(v + 10)/10 và d = 1,5v(v − 10)/10 nên v + 10 = 1,5(v − 10), v = 50, d = 300."
+    },
+    {
+     "id": "Q10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Xác suất đúng một cặp",
+     "stem": "Có bốn cặp anh em ruột, tổng cộng 8 người. Chọn ngẫu nhiên 4 người. Xác suất để trong 4 người được chọn có đúng một cặp anh em ruột là bao nhiêu?",
+     "choices": [
+      "8/35",
+      "18/35",
+      "24/35",
+      "27/35",
+      "6/7"
+     ],
+     "answer": "C",
+     "explain": "Chọn cặp: 4. Chọn hai cặp khác trong ba cặp còn lại: 3, mỗi cặp lấy một người: 4. Được 48/70 = 24/35. Bẫy: 27/35 là ít nhất một cặp."
+    },
+    {
+     "id": "Q11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Số nghiệm của phương trình chứa trị tuyệt đối",
+     "stem": "Có bao nhiêu giá trị nguyên của k để phương trình |x² − 6x| = k + 2 có đúng bốn nghiệm thực phân biệt?",
+     "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "answer": "E",
+     "explain": "Đồ thị |x² − 6x| cắt đường y = m tại 4 điểm khi 0 < m < 9. Do đó 0 < k + 2 < 9, k từ −1 đến 6: 8 giá trị."
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "ten": "Verbal",
+   "ten_en": "Verbal",
+   "phut": 22,
+   "ghichu": "11 câu, 22 phút: Lập luận (CR) và Đọc hiểu (RC).",
+   "passages": {
+    "p1": [
+     "(1) Khi một bức bích họa cổ bị bong mất nhiều mảng, người phục chế đứng trước một lựa chọn không thuần túy kỹ thuật. Có thể vẽ lại những chỗ mất để người xem thấy một hình ảnh liền mạch, hoặc để nguyên các khoảng trống như dấu vết của thời gian. Suốt thế kỷ 19, nhiều xưởng phục chế chọn cách thứ nhất và làm rất khéo, đến mức các thế hệ sau khó phân biệt nét của họa sĩ với nét của thợ sửa. Một số học giả đã dựa vào chính những đoạn vẽ thêm ấy để bàn về phong cách của một thời mà chúng không hề thuộc về. Cách thứ hai trung thực hơn, nhưng cái giá cũng rõ: một mảng trắng lớn giữa bức tranh hút mắt người xem đến mức phần còn lại, vốn là thứ cần được gìn giữ, trở thành nền cho chính chỗ hỏng.",
+     "(2) Giữa thế kỷ 20, nhà lý luận người Ý Cesare Brandi đề xuất một hướng khác. Theo ông, tác phẩm vừa là một hình ảnh cần được nhìn như một thể thống nhất, vừa là một chứng tích lịch sử không được phép làm giả. Từ đó có kỹ thuật tratteggio: chỗ mất được lấp bằng những vạch màu mảnh, song song. Đứng xa, mắt người hòa các vạch vào tổng thể; đến gần, ai cũng nhận ra đâu là phần thêm vào. Người phục chế vì thế không phải bắt chước tay nghề của họa sĩ, và cũng không được phép sửa lại những gì mình cho là vụng về trong bản gốc. Brandi cũng yêu cầu mọi can thiệp phải có thể tháo gỡ, để người đời sau sửa được sai lầm của người đời nay.",
+     "(3) Nguyên tắc ấy nghe như đã hòa giải được hai đòi hỏi, nhưng trong thực hành nó chỉ dời sự phán đoán sang chỗ khác. Vạch màu chỉ dùng được khi phần còn lại đủ để đoán phần đã mất; nếu cả một khuôn mặt biến mất, mọi đường nét điền vào đều là phỏng đoán, dù được vẽ bằng kỹ thuật dễ nhận ra đến đâu. Người xem đứng xa vẫn sẽ thấy một khuôn mặt, và ít ai tự hỏi khuôn mặt ấy từ đâu ra. Tính tháo gỡ được cũng không tuyệt đối, vì dung môi dùng để lấy đi lớp sửa có thể kéo theo một ít sắc tố gốc. Những hạn chế này không khiến đề xuất của Brandi mất giá trị. Chúng cho thấy giá trị ấy không nằm ở một công thức áp dụng máy móc, mà ở việc buộc người phục chế nói rõ mình biết gì, đoán gì, và để cho người khác kiểm tra được ranh giới đó."
+    ]
+   },
+   "items": [
+    {
+     "id": "V1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Giả định",
+     "stem": "Một công ty thấy các cuộc họp thường kéo dài quá giờ. Công ty quyết định bỏ ghế trong một số phòng họp và cho rằng họp đứng sẽ rút ngắn thời gian họp.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Nhân viên của công ty thích họp đứng hơn họp ngồi vì cảm thấy tỉnh táo và tập trung hơn.",
+      "Số cuộc họp mỗi tuần của công ty sẽ không tăng lên sau khi các phòng họp bị bỏ hết ghế.",
+      "Các cuộc họp kéo dài không chủ yếu do lượng việc buộc phải bàn xong, dù đứng hay ngồi.",
+      "Không có cách nào khác giúp công ty rút ngắn thời gian họp hiệu quả bằng việc bỏ ghế.",
+      "Những phòng họp không còn ghế sẽ chứa được nhiều người dự hơn so với trước đây."
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Bỏ ghế sẽ làm họp ngắn lại.",
+      "lohong": "Nếu nội dung buộc phải bàn quyết định độ dài thì đứng cũng lâu như ngồi.",
+      "dapan": "(C). (B) nói về số cuộc, không phải độ dài; (D) quá mạnh; (A) không cần."
+     }
+    },
+    {
+     "id": "V2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Làm mạnh",
+     "stem": "Một trại nuôi cá thấy cá ở những ao được cho ăn vào chiều muộn lớn nhanh hơn cá ở những ao được cho ăn buổi sáng. Chủ trại kết luận rằng giờ cho ăn là nguyên nhân của sự khác biệt.\n\nĐiều nào sau đây, nếu đúng, củng cố kết luận trên nhiều nhất?",
+     "choices": [
+      "Cá ở các ao cho ăn chiều muộn thường bơi lên đớp thức ăn mạnh hơn so với cá ở ao kia.",
+      "Khi đổi giờ ăn giữa hai nhóm ao, nhóm mới chuyển sang ăn chiều bắt đầu lớn nhanh hơn.",
+      "Nhiều trại nuôi cá khác trong vùng cũng đã chuyển sang cho cá ăn vào lúc chiều muộn.",
+      "Thức ăn dùng cho các ao buổi chiều có giá mỗi kg bằng với thức ăn dùng cho ao buổi sáng.",
+      "Người phụ trách cho ăn buổi chiều là người đã làm việc ở trại lâu năm hơn người buổi sáng."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Làm mạnh (nhân quả).",
+      "ketluan": "Giờ cho ăn làm cá lớn nhanh hơn.",
+      "lohong": "Các ao có thể khác nhau sẵn về nước, giống, mật độ.",
+      "dapan": "(B) giữ nguyên ao, chỉ đổi giờ. (E) còn gợi ra nguyên nhân khác."
+     }
+    },
+    {
+     "id": "V3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Ý chính",
+     "stem": "Mục đích chính của bài văn là gì?",
+     "choices": [
+      "Chứng minh rằng các xưởng phục chế thế kỷ 19 đã cố ý làm giả nhiều bức bích họa cổ.",
+      "Đề nghị bỏ kỹ thuật vạch màu vì nó không giải quyết được trường hợp mất cả khuôn mặt.",
+      "So sánh chi phí và độ bền của những cách lấp chỗ mất được dùng qua nhiều thời kỳ.",
+      "Lập luận rằng tác phẩm cổ nên được giữ nguyên trạng, không thêm bất cứ nét nào.",
+      "Đánh giá một nguyên tắc phục chế, nêu các giới hạn và chỉ ra giá trị thật sự của nó."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "RC, ý chính.",
+      "ketluan": "Đoạn 1 nêu vấn đề, đoạn 2 giải pháp của Brandi, đoạn 3 giới hạn và giá trị.",
+      "lohong": "(B), (D) trái câu cuối; (A) gán ý cố ý không có trong bài.",
+      "dapan": "(E)."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Chi tiết",
+     "stem": "Theo đoạn (2), kỹ thuật tratteggio đáp ứng được hai đòi hỏi của Brandi bằng cách nào?",
+     "choices": [
+      "Lấp chỗ mất bằng chính loại sắc tố mà họa sĩ xưa đã dùng để vẽ phần còn lại.",
+      "Để trống những mảng lớn và chỉ vẽ lại những mảng nhỏ khó thấy đối với người xem.",
+      "Ghi chép đầy đủ mọi phần thêm vào trong một hồ sơ đặt ngay cạnh tác phẩm gốc.",
+      "Cho hình ảnh liền mạch khi nhìn từ xa mà phần thêm vẫn nhận ra được khi đến gần.",
+      "Dùng loại màu mờ dần theo thời gian để phần gốc dần dần nổi rõ trở lại như cũ."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "RC, chi tiết.",
+      "ketluan": "Vạch song song hòa vào khi đứng xa, lộ ra khi đến gần.",
+      "lohong": "(C), (E) không có trong bài.",
+      "dapan": "(D)."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Suy luận",
+     "stem": "Đoạn văn ủng hộ nhiều nhất cho nhận định nào sau đây về việc phục chế ở thế kỷ 19?",
+     "choices": [
+      "Tay nghề càng cao thì việc vẽ lại càng có thể khiến người nghiên cứu sau này hiểu sai.",
+      "Phần lớn thợ phục chế thời đó muốn người đời sau tin rằng nét họ vẽ là của họa sĩ.",
+      "Các bức bích họa được sửa thời đó nay đều không còn giữ được nét nào của bản gốc.",
+      "Học giả thời đó không quan tâm đến việc tác phẩm họ nghiên cứu đã từng bị sửa hay chưa.",
+      "Những lớp vẽ thêm thời đó không thể tháo gỡ được bằng bất kỳ loại dung môi nào."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "RC, suy luận.",
+      "ketluan": "Vẽ thêm khéo khiến khó phân biệt và học giả đã bị dẫn lạc.",
+      "lohong": "(B) gán ý đồ; (C), (D), (E) quá mạnh.",
+      "dapan": "(A)."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Áp dụng",
+     "stem": "Cách làm nào sau đây phù hợp nhất với điều mà tác giả coi là giá trị trong đề xuất của Brandi?",
+     "choices": [
+      "Một nhà khảo cổ dựng lại trọn chiếc bình vỡ bằng đất nung giống hệt để khách dễ hình dung.",
+      "Một biên tập viên in bản thảo thiếu trang, đánh dấu rõ đoạn nào do mình phỏng đoán thêm.",
+      "Một nhạc trưởng viết nốt bản nhạc dang dở sao cho người nghe không nhận ra chỗ nối tiếp.",
+      "Một thủ thư cất bản đồ rách vào kho và không cho ai xem để tránh làm nó hư hại thêm nữa.",
+      "Một thợ mộc thay mọi bộ phận mục của ngôi đình bằng gỗ mới theo đúng mẫu vẽ còn lưu."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "RC, áp dụng.",
+      "ketluan": "Giá trị là nói rõ biết gì, đoán gì để người khác kiểm tra được.",
+      "lohong": "Các lựa chọn khác hoặc xóa ranh giới gốc và thêm, hoặc không can thiệp gì.",
+      "dapan": "(B)."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Giả định",
+     "stem": "Số đơn khiếu nại gửi đến ban quản lý chợ Q năm nay chỉ bằng một nửa năm ngoái. Trưởng ban kết luận rằng tiểu thương trong chợ đang buôn bán trung thực hơn trước.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Ban quản lý chợ đã xử phạt nghiêm mọi tiểu thương từng bị khách khiếu nại trong năm ngoái.",
+      "Số khách đến chợ năm nay không thấp hơn năm ngoái quá một nửa và cũng không tăng thêm.",
+      "Đa số khách từng khiếu nại trong năm ngoái vẫn tiếp tục đến mua hàng ở chợ trong năm nay.",
+      "Khi bị bán gian, khách năm nay không kém sẵn lòng gửi đơn khiếu nại hơn khách năm ngoái.",
+      "Không có chợ nào khác trong quận ghi nhận số đơn khiếu nại giảm mạnh như ở chợ Q năm nay."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Tiểu thương trung thực hơn.",
+      "lohong": "Đơn giảm có thể vì khách ngại khiếu nại, không vì gian lận ít đi.",
+      "dapan": "(D). (B) quá cụ thể và quá mạnh: khách tăng thì kết luận càng vững."
+     }
+    },
+    {
+     "id": "V8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Suy luận",
+     "stem": "Ở thư viện T, mọi sách thuộc kho quý đều chỉ được đọc tại chỗ. Một số sách được số hóa thuộc kho quý. Không sách nào chỉ được đọc tại chỗ lại được cho mượn liên thư viện.\n\nNếu các phát biểu trên đúng, điều nào sau đây cũng phải đúng?",
+     "choices": [
+      "Mọi sách không được cho mượn liên thư viện đều là sách thuộc kho quý của thư viện T.",
+      "Một số sách được cho mượn liên thư viện là sách đã được thư viện T số hóa từ trước.",
+      "Mọi sách đã được số hóa của thư viện T đều không được đem cho mượn liên thư viện.",
+      "Mọi sách chỉ được đọc tại chỗ ở thư viện T đều là những cuốn nằm trong kho quý.",
+      "Một số sách đã được số hóa của thư viện T không được cho mượn liên thư viện."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Suy luận bắt buộc.",
+      "ketluan": "Có sách số hóa thuộc kho quý, nên đọc tại chỗ, nên không cho mượn.",
+      "lohong": "(C) biến “một số” thành “mọi”; (A), (D) đảo chiều điều kiện.",
+      "dapan": "(E)."
+     }
+    },
+    {
+     "id": "V9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Hoàn thành lập luận",
+     "stem": "Một hãng trà thấy các cửa hàng trưng sản phẩm của hãng ở kệ ngang tầm mắt bán được nhiều hơn hẳn các cửa hàng khác. Tuy nhiên, chủ cửa hàng thường tự quyết định vị trí và hay dành kệ đẹp cho những mặt hàng vốn đã bán chạy ở tiệm mình. Vì vậy, số liệu trên ______\n\nPhương án nào sau đây hoàn thành lập luận hợp lý nhất?",
+     "choices": [
+      "chưa cho biết việc đưa trà lên kệ ngang tầm mắt có tự nó làm bán được nhiều hơn hay không.",
+      "cho thấy việc đưa trà lên kệ ngang tầm mắt chắc chắn không làm tăng được lượng trà bán ra.",
+      "cho thấy hãng nên trả thêm tiền để mọi cửa hàng đưa trà lên kệ ngang tầm mắt khách mua.",
+      "chưa cho biết các cửa hàng bán được nhiều trà có thu lãi cao hơn các cửa hàng khác hay không.",
+      "cho thấy chủ cửa hàng hiểu rõ hơn hãng trà về việc khách thường nhìn vào kệ nào trước tiên."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Hoàn thành lập luận (nhân quả ngược).",
+      "ketluan": "Tương quan chưa chứng minh vị trí kệ làm tăng bán.",
+      "lohong": "Bán chạy có thể là nguyên nhân được lên kệ đẹp.",
+      "dapan": "(A). (B) quá mạnh; (C) coi như đã có nhân quả; (D) lạc sang lãi."
+     }
+    },
+    {
+     "id": "V10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Đánh giá lập luận",
+     "stem": "Một phòng khám vật lý trị liệu thấy bệnh nhân tập đủ 12 buổi hồi phục tốt hơn bệnh nhân bỏ dở. Giám đốc kết luận rằng tập đủ số buổi giúp bệnh nhân hồi phục tốt hơn.\n\nTrả lời câu hỏi nào sau đây giúp ích nhất cho việc đánh giá lập luận trên?",
+     "choices": [
+      "Bệnh nhân tập đủ 12 buổi trả tổng chi phí cao hơn người bỏ dở khoảng bao nhiêu lần?",
+      "Phòng khám khác trong thành phố thường đề nghị bệnh nhân tập bao nhiêu buổi một đợt?",
+      "Người bỏ dở có thường nghỉ vì thấy đau tăng lên hoặc không tiến triển sau vài buổi đầu?",
+      "Bệnh nhân tập đủ 12 buổi thường đặt lịch vào buổi sáng hay vào buổi chiều trong tuần?",
+      "Số bệnh nhân đăng ký tập tại phòng khám năm nay có nhiều hơn số của năm ngoái không?"
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Đánh giá.",
+      "ketluan": "Tập đủ buổi làm hồi phục tốt hơn.",
+      "lohong": "Có thể chính việc không hồi phục khiến họ bỏ dở.",
+      "dapan": "(C): trả lời “có” làm lập luận yếu hẳn."
+     }
+    },
+    {
+     "id": "V11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Phương pháp lập luận",
+     "stem": "Hạnh: Từ khi quán đổi sang ly giấy, doanh thu giảm, nên khách không thích ly giấy.\nPhúc: Chi nhánh bên kia sông vẫn dùng ly nhựa mà cùng thời gian đó doanh thu cũng giảm gần bằng quán mình.\n\nPhúc phản hồi Hạnh bằng cách nào?",
+     "choices": [
+      "Chỉ ra rằng số liệu doanh thu mà Hạnh dựa vào được thu thập bằng cách không đáng tin cậy.",
+      "Nêu một trường hợp không có nguyên nhân Hạnh đưa ra mà kết quả tương tự vẫn xảy ra.",
+      "Cho rằng Hạnh đã đảo ngược quan hệ, vì chính doanh thu giảm khiến quán phải đổi ly.",
+      "Nêu một trường hợp có nguyên nhân Hạnh đưa ra nhưng kết quả được dự đoán không xảy ra.",
+      "Đưa ra bằng chứng trực tiếp rằng phần lớn khách của quán thích ly giấy hơn ly nhựa."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Phương pháp lập luận.",
+      "ketluan": "Phúc nghi ngờ ly giấy là nguyên nhân.",
+      "lohong": "(D) là kiểu ngược lại: có nguyên nhân mà không có kết quả.",
+      "dapan": "(B)."
+     }
+    }
+   ]
+  },
+  {
+   "key": "DI",
+   "ten": "Data Insights",
+   "ten_en": "Data Insights",
+   "phut": 23,
+   "ghichu": "10 câu, 23 phút. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+   "data": {
+    "bars": {
+     "kind": "bars",
+     "title": "Lượng nước tiêu thụ của một tòa nhà văn phòng",
+     "bars": [
+      [
+       "T1",
+       400
+      ],
+      [
+       "T2",
+       360
+      ],
+      [
+       "T3",
+       450
+      ],
+      [
+       "T4",
+       540
+      ],
+      [
+       "T5",
+       600
+      ],
+      [
+       "T6",
+       530
+      ]
+     ],
+     "unit": "m³"
+    },
+    "ta": {
+     "kind": "table",
+     "sort": true,
+     "title": "Mười xe giao hàng trong một tuần",
+     "head": [
+      "Xe",
+      "Loại",
+      "Số đơn",
+      "Quãng đường (km)",
+      "Chi phí năng lượng (nghìn)",
+      "Đơn trễ"
+     ],
+     "rows": [
+      [
+       "X01",
+       "Điện",
+       "120",
+       "300",
+       "150",
+       "6"
+      ],
+      [
+       "X02",
+       "Điện",
+       "150",
+       "480",
+       "264",
+       "12"
+      ],
+      [
+       "X03",
+       "Điện",
+       "90",
+       "315",
+       "142",
+       "3"
+      ],
+      [
+       "X04",
+       "Điện",
+       "140",
+       "392",
+       "196",
+       "7"
+      ],
+      [
+       "X05",
+       "Điện",
+       "100",
+       "360",
+       "216",
+       "8"
+      ],
+      [
+       "X06",
+       "Xăng",
+       "160",
+       "640",
+       "704",
+       "8"
+      ],
+      [
+       "X07",
+       "Xăng",
+       "200",
+       "560",
+       "672",
+       "18"
+      ],
+      [
+       "X08",
+       "Xăng",
+       "110",
+       "385",
+       "385",
+       "4"
+      ],
+      [
+       "X09",
+       "Xăng",
+       "130",
+       "338",
+       "406",
+       "9"
+      ],
+      [
+       "X10",
+       "Xăng",
+       "100",
+       "240",
+       "264",
+       "5"
+      ]
+     ],
+     "note": "Số liệu tính trong cùng một tuần làm việc."
+    },
+    "ms": {
+     "kind": "tabs",
+     "tabs": [
+      {
+       "name": "Quy định đổi trả",
+       "paras": [
+        "Thời hạn trả tính từ ngày nhận hàng: đồ điện 7 ngày, hàng khác 14 ngày. Thành viên hạng Vàng được thêm 7 ngày cho mọi mặt hàng.",
+        "Hàng lỗi: hoàn đủ số tiền đã trả cho món đó, đồng thời hoàn phí giao của đơn.",
+        "Hàng không lỗi: hoàn số tiền đã trả cho món đó trừ 10% phí xử lý, không hoàn phí giao. Thành viên hạng Vàng được miễn phí xử lý. Đồ điện đã mở hộp mà không lỗi thì không được trả.",
+        "Mã giảm giá áp cho cả đơn được trừ vào từng món theo cùng một tỉ lệ."
+       ]
+      },
+      {
+       "name": "Thư của chị Lan",
+       "paras": [
+        "Từ: Lan, thành viên hạng Vàng",
+        "Tôi nhận đơn hàng ngày 3/3, gồm ba món trong bảng. Tôi dùng mã giảm 10% cho cả đơn và trả 40 nghìn đồng phí giao.",
+        "Ngày 15/3 tôi gửi trả nồi chiên, đã mở hộp và bị lỗi không nóng, cùng chiếc chăn không lỗi nhưng tôi không ưng màu. Bộ ly tôi giữ lại."
+       ]
+      },
+      {
+       "name": "Đơn hàng",
+       "head": [
+        "Món",
+        "Nhóm hàng",
+        "Giá niêm yết (nghìn)"
+       ],
+       "rows": [
+        [
+         "Nồi chiên",
+         "Đồ điện",
+         "1.200"
+        ],
+        [
+         "Chăn",
+         "Đồ vải",
+         "800"
+        ],
+        [
+         "Bộ ly",
+         "Gia dụng",
+         "500"
+        ]
+       ],
+       "note": "Giá niêm yết chưa trừ mã giảm giá."
+      }
+     ]
+    },
+    "ln": {
+     "kind": "line",
+     "title": "Lượt khách mỗi tháng ở hai cơ sở (trăm lượt)",
+     "x": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+     ],
+     "series": [
+      {
+       "name": "Cơ sở A",
+       "values": [
+        40,
+        48,
+        54,
+        60,
+        66,
+        72
+       ]
+      },
+      {
+       "name": "Cơ sở B",
+       "values": [
+        80,
+        76,
+        70,
+        70,
+        66,
+        60
+       ]
+      }
+     ],
+     "ymin": 0,
+     "ymax": 100,
+     "ynum": 10
+    }
+   },
+   "items": [
+    {
+     "id": "DI1",
+     "type": "ds",
+     "kho": 2,
+     "chude": "DS · Tỉ số và hiệu",
+     "stem": "Một lớp có 40 học viên, gồm nam và nữ. Lớp có bao nhiêu học viên nữ?",
+     "s1": "Số học viên nam bằng 3/5 số học viên nữ.",
+     "s2": "Số học viên nữ nhiều hơn số học viên nam 10 người.",
+     "answer": "D",
+     "explain": "(1) nam : nữ = 3 : 5 trên 40 người nên nữ 25. (2) nữ − nam = 10, nữ + nam = 40 nên nữ 25. Mỗi dữ kiện đều đủ."
+    },
+    {
+     "id": "DI2",
+     "type": "blanks",
+     "kho": 2,
+     "data": "bars",
+     "chude": "Biểu đồ cột",
+     "stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Mức tăng phần trăm lớn nhất so với tháng liền trước là ___.",
+       "options": [
+        "11%",
+        "20%",
+        "25%",
+        "90%"
+       ],
+       "answer": "25%"
+      },
+      {
+       "label": "Để trung bình bảy tháng đầu năm đạt đúng 500 m³, tháng 7 phải tiêu thụ ___ m³.",
+       "options": [
+        "500",
+        "520",
+        "620",
+        "720"
+       ],
+       "answer": "620"
+      }
+     ],
+     "explain": "Các mức tăng: 450/360 là 25%, 540/450 là 20%, 600/540 khoảng 11%. Sáu tháng cộng 2.880; 7 · 500 − 2.880 = 620."
+    },
+    {
+     "id": "DI3",
+     "type": "twopart",
+     "kho": 2,
+     "chude": "Two-part · Hai loại bó hoa",
+     "stem": "Mỗi bó nhỏ dùng 3 bông hồng và 5 bông cúc; mỗi bó lớn dùng 6 bông hồng và 4 bông cúc. Một tiệm hoa dùng vừa hết 96 bông hồng và 100 bông cúc để bó hai loại này.\n\nChọn số bó mỗi loại.",
+     "cols": [
+      "Số bó nhỏ",
+      "Số bó lớn"
+     ],
+     "options": [
+      "8",
+      "10",
+      "12",
+      "16",
+      "18",
+      "20"
+     ],
+     "answer": [
+      "12",
+      "10"
+     ],
+     "explain": "3a + 6b = 96 và 5a + 4b = 100 cho a = 12, b = 10."
+    },
+    {
+     "id": "DI4",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Lũy thừa và chia hết",
+     "stem": "n là số nguyên dương. n có chia hết cho 8 không?",
+     "s1": "n² chia hết cho 32.",
+     "s2": "n³ chia hết cho 64.",
+     "answer": "A",
+     "explain": "Gọi a là số mũ của 2 trong n. (1) 2a ≥ 5 nên a ≥ 3: đủ. (2) 3a ≥ 6 nên a ≥ 2: n = 4 hoặc 8, không đủ."
+    },
+    {
+     "id": "DI5",
+     "type": "tf",
+     "kho": 3,
+     "data": "ta",
+     "chude": "Phân tích bảng",
+     "stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+     "statements": [
+      "Tính gộp, tỉ lệ đơn trễ của nhóm xe điện thấp hơn của nhóm xe xăng.",
+      "Xe có chi phí năng lượng mỗi km thấp nhất cũng là xe có chi phí mỗi đơn thấp nhất.",
+      "Trung vị của quãng đường trên mỗi đơn ở mười xe lớn hơn 3 km."
+     ],
+     "answer": [
+      "D",
+      "S",
+      "S"
+     ],
+     "explain": "(a) Xe điện 36/600 = 6%, xe xăng 44/700 = 6,29%. (b) Chi phí mỗi km thấp nhất là X03, chi phí mỗi đơn thấp nhất là X01. (c) Trung vị km mỗi đơn là 3."
+    },
+    {
+     "id": "DI6",
+     "type": "mc",
+     "kho": 3,
+     "data": "ms",
+     "chude": "Multi-source · Số tiền hoàn",
+     "stem": "Theo các nguồn, chị Lan được hoàn tổng cộng bao nhiêu triệu đồng cho lần trả hàng này?",
+     "choices": [
+      "1,768",
+      "1,800",
+      "1,840",
+      "1,960",
+      "2,040"
+     ],
+     "answer": "C",
+     "explain": "Nồi chiên lỗi, ngày thứ 12, trong hạn 7 + 7 ngày: 1.080 + 40 phí giao. Chăn không lỗi, Vàng miễn phí xử lý: 720. Tổng 1.840 nghìn."
+    },
+    {
+     "id": "DI7",
+     "type": "tf",
+     "kho": 3,
+     "data": "ms",
+     "chude": "Multi-source · Thay đổi điều kiện",
+     "stem": "Các nguồn có cho thấy mỗi nhận định sau là đúng không? Chọn **Có** hoặc **Không**.",
+     "labels": [
+      "Có",
+      "Không"
+     ],
+     "statements": [
+      "Nếu chị Lan không phải thành viên Vàng, nồi chiên lỗi vẫn được nhận trả vào ngày 15/3.",
+      "Nếu chị Lan không phải thành viên Vàng, tiền hoàn cho chiếc chăn ít đi 72 nghìn đồng.",
+      "Nếu nồi chiên đã mở hộp nhưng không lỗi, tổng tiền hoàn giảm đúng 1,08 triệu đồng."
+     ],
+     "answer": [
+      "S",
+      "D",
+      "S"
+     ],
+     "explain": "(a) Đã 12 ngày, quá hạn 7 ngày của đồ điện. (b) Ngày 12 vẫn trong 14 ngày, mất 10% của 720. (c) Nồi không được trả và cũng không được hoàn phí giao: giảm 1,12 triệu."
+    },
+    {
+     "id": "DI8",
+     "type": "blanks",
+     "kho": 3,
+     "data": "ln",
+     "chude": "Đồ thị đường",
+     "stem": "Dựa vào đồ thị, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Tỉ trọng của cơ sở A trong tổng lượt khách hai cơ sở ở T6 cao hơn ở T1 khoảng ___ điểm phần trăm.",
+       "options": [
+        "12",
+        "21",
+        "32",
+        "80"
+       ],
+       "answer": "21"
+      },
+      {
+       "label": "Sau T6, nếu mỗi tháng A tăng và B giảm đúng bằng mức thay đổi trung bình mỗi tháng từ T1 đến T6 của mình, thì tháng đầu tiên A đông ít nhất gấp đôi B là ___.",
+       "options": [
+        "T9",
+        "T10",
+        "T11",
+        "T12"
+       ],
+       "answer": "T10"
+      }
+     ],
+     "explain": "Tỉ trọng A: 40/120 ≈ 33%, 72/132 ≈ 55%. Mỗi tháng A tăng 6,4, B giảm 4: T9 có 91,2 và 48 (chưa đủ), T10 có 97,6 và 44."
+    },
+    {
+     "id": "DI9",
+     "type": "twopart",
+     "kho": 3,
+     "chude": "Two-part · Làm mạnh, làm yếu",
+     "stem": "Từ tháng 3, nhà hàng N chuyển sang bật nhạc chậm vào buổi tối, và hóa đơn trung bình mỗi bàn buổi tối tăng 12% so với tháng 2. Quản lý kết luận rằng nhạc chậm khiến khách ngồi lâu hơn và vì thế gọi thêm món.\n\nChọn một phát biểu, nếu đúng, củng cố kết luận này nhiều nhất và một phát biểu làm yếu nó nhiều nhất.",
+     "cols": [
+      "Củng cố",
+      "Làm yếu"
+     ],
+     "options": [
+      "Thời gian ngồi trung bình của mỗi bàn buổi tối đã tăng rõ rệt kể từ khi nhà hàng đổi nhạc.",
+      "Từ đầu tháng 3, nhà hàng cũng tăng giá phần lớn món trong thực đơn buổi tối thêm khoảng 12%.",
+      "Phần lớn khách buổi tối được hỏi cho biết họ thích nghe nhạc chậm hơn là nghe nhạc sôi động.",
+      "Chi nhánh còn lại của nhà hàng nằm ở khu có khách chủ yếu là nhân viên văn phòng trẻ tuổi.",
+      "Nhà hàng trả phí bản quyền cho danh sách nhạc chậm cao hơn so với danh sách nhạc đã dùng cũ.",
+      "Một số nhân viên phục vụ nói rằng nhạc chậm khiến ca làm buổi tối có cảm giác dài hơn trước."
+     ],
+     "answer": [
+      "Thời gian ngồi trung bình của mỗi bàn buổi tối đã tăng rõ rệt kể từ khi nhà hàng đổi nhạc.",
+      "Từ đầu tháng 3, nhà hàng cũng tăng giá phần lớn món trong thực đơn buổi tối thêm khoảng 12%."
+     ],
+     "explain": "Khách ngồi lâu hơn là mắt xích giữa nhạc và hóa đơn. Tăng giá 12% giải thích trọn mức tăng mà không cần đến nhạc."
+    },
+    {
+     "id": "DI10",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Bất đẳng thức lũy thừa",
+     "stem": "x là số thực. Có phải x³ > x không?",
+     "s1": "x² > x.",
+     "s2": "x > −1.",
+     "answer": "C",
+     "explain": "x³ > x khi −1 < x < 0 hoặc x > 1. (1) x < 0 hoặc x > 1: x = −2 sai, x = 2 đúng. (2) x = 0,5 sai, x = 2 đúng. Kết hợp: −1 < x < 0 hoặc x > 1, luôn đúng."
+    }
+   ]
+  }
+ ]
+}
