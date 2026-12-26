@@ -1,0 +1,887 @@
+{
+ "id": "2026-12-27",
+ "so": 12,
+ "ngay": "27/12/2026",
+ "sections": [
+  {
+   "key": "Q",
+   "ten": "Toán",
+   "ten_en": "Quantitative",
+   "phut": 24,
+   "ghichu": "11 câu Problem Solving, 24 phút, không dùng máy tính. Chỉ số học và đại số.",
+   "items": [
+    {
+     "id": "Q1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Phần trăm sau khi hai nhóm cùng giảm",
+     "stem": "Ở một câu lạc bộ, số thành viên nữ bằng 80% số thành viên nam. Sau đó 25% số nam và 10% số nữ rời câu lạc bộ. Khi đó số nữ bằng bao nhiêu phần trăm số nam?",
+     "choices": [
+      "65%",
+      "96%",
+      "100%",
+      "104%",
+      "120%"
+     ],
+     "answer": "B",
+     "explain": "Giả sử có 100 nam, 80 nữ. Còn 75 nam và 72 nữ, 72/75 = 96%. Bẫy: 65% do trừ thẳng 15 điểm."
+    },
+    {
+     "id": "Q2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Hệ phương trình và hiệu hai bình phương",
+     "stem": "Nếu 3x + 2y = 16 và 2x + 3y = 14 thì x² − y² bằng bao nhiêu?",
+     "choices": [
+      "2",
+      "4",
+      "8",
+      "12",
+      "20"
+     ],
+     "answer": "D",
+     "explain": "Cộng hai phương trình: x + y = 6. Trừ: x − y = 2. Vậy x² − y² = 6 · 2 = 12."
+    },
+    {
+     "id": "Q3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Số lập phương đúng",
+     "stem": "Số nguyên dương n nhỏ nhất sao cho 360n là lập phương của một số nguyên là số nào?",
+     "choices": [
+      "75",
+      "150",
+      "225",
+      "360",
+      "675"
+     ],
+     "answer": "A",
+     "explain": "360 = 2³ · 3² · 5. Cần thêm một thừa số 3 và hai thừa số 5: n = 3 · 25 = 75."
+    },
+    {
+     "id": "Q4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Năng suất vòi nước chảy vào và xả ra",
+     "stem": "Vòi A bơm đầy một bể rỗng trong 6 giờ, còn vòi B xả cạn bể đầy trong 10 giờ. Bể đang chứa sẵn một phần ba dung tích. Nếu mở cả hai vòi cùng lúc thì sau bao nhiêu giờ bể đầy?",
+     "choices": [
+      "3",
+      "4",
+      "5",
+      "8",
+      "10"
+     ],
+     "answer": "E",
+     "explain": "Mỗi giờ bể thêm 1/6 − 1/10 = 1/15. Còn thiếu 2/3 nên cần 10 giờ. Bẫy: 5 giờ do cộng hai năng suất."
+    },
+    {
+     "id": "Q5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Phương trình nghiệm nguyên dạng phân số",
+     "stem": "Có bao nhiêu cặp số nguyên dương (x, y) thỏa mãn 1/x + 2/y = 1/3?",
+     "choices": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "12"
+     ],
+     "answer": "C",
+     "explain": "Quy đồng: xy = 6x + 3y, tức (x − 3)(y − 6) = 18. Cặp thừa số âm làm y không dương. 18 có 6 ước dương nên có 6 cặp."
+    },
+    {
+     "id": "Q6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Xác suất tổng chia hết cho 3",
+     "stem": "Chọn ngẫu nhiên ba số khác nhau từ các số nguyên 1 đến 10. Xác suất để tổng ba số đó chia hết cho 3 là bao nhiêu?",
+     "choices": [
+      "1/4",
+      "3/10",
+      "1/3",
+      "7/20",
+      "2/5"
+     ],
+     "answer": "D",
+     "explain": "Theo số dư khi chia 3 có 3 số dư 0, 4 số dư 1, 3 số dư 2. Cùng số dư: 1 + 4 + 1 = 6 cách; mỗi loại một số: 36 cách. 42/120 = 7/20."
+    },
+    {
+     "id": "Q7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Giá bán đợt hai để đạt mức lãi",
+     "stem": "Một cửa hàng nhập một lô áo cùng giá vốn. Họ bán 60% số áo với mức lãi 25% trên giá vốn, rồi bán hết số còn lại với một giá thấp hơn. Nếu cả lô lãi 5% trên tổng vốn, thì giá bán đợt sau bằng bao nhiêu phần trăm giá bán đợt đầu?",
+     "choices": [
+      "60%",
+      "64%",
+      "75%",
+      "80%",
+      "84%"
+     ],
+     "answer": "A",
+     "explain": "Đặt vốn mỗi áo là 1, lô 100 áo: cần thu 105, đợt đầu thu 75, còn 30 cho 40 áo nên giá 0,75. So với 1,25 là 60%. Bẫy: 75% là so với giá vốn."
+    },
+    {
+     "id": "Q8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đếm cách xếp chữ không kề nhau",
+     "stem": "Có bao nhiêu cách xếp sáu chữ cái A, A, B, B, C, C thành một hàng sao cho không có hai chữ cái giống nhau nào đứng cạnh nhau?",
+     "choices": [
+      "18",
+      "24",
+      "30",
+      "36",
+      "48"
+     ],
+     "answer": "C",
+     "explain": "Tổng 90 cách. Trừ các cách có cặp kề nhau bằng bù trừ: 90 − 3·30 + 3·12 − 6 = 30."
+    },
+    {
+     "id": "Q9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Hàm bậc hai đối xứng",
+     "stem": "Hàm số bậc hai f có giá trị nhỏ nhất bằng −5 và f(1) = f(7) = 13. Giá trị f(10) là bao nhiêu?",
+     "choices": [
+      "31",
+      "45",
+      "49",
+      "62",
+      "67"
+     ],
+     "answer": "E",
+     "explain": "Trục đối xứng x = 4 nên f(x) = a(x − 4)² − 5. 9a − 5 = 13 cho a = 2. f(10) = 2 · 36 − 5 = 67."
+    },
+    {
+     "id": "Q10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Tổng các số không chia hết cho 2 và 5",
+     "stem": "Tổng tất cả các số nguyên từ 1 đến 200 không chia hết cho 2 và cũng không chia hết cho 5 là bao nhiêu?",
+     "choices": [
+      "6000",
+      "8000",
+      "9000",
+      "10100",
+      "12100"
+     ],
+     "answer": "B",
+     "explain": "Tổng 20100, trừ bội của 2 (10100), trừ bội của 5 (4100), cộng lại bội của 10 (2100): 8000."
+    },
+    {
+     "id": "Q11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Số nguyên thỏa đồng thời hai bất đẳng thức",
+     "stem": "Có bao nhiêu số nguyên x thỏa mãn đồng thời |x − 2| + |x + 4| < 10 và (x² − 4)(x − 1) > 0?",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": "C",
+     "explain": "Điều kiện đầu cho −6 < x < 4. Điều kiện sau cho −2 < x < 1 hoặc x > 2. Giao lại: −1, 0, 3, có 3 số."
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "ten": "Verbal",
+   "ten_en": "Verbal",
+   "phut": 22,
+   "ghichu": "11 câu, 22 phút: Lập luận (CR) và Đọc hiểu (RC).",
+   "passages": {
+    "p1": [
+     "(1) Một đồng cỏ, một ngư trường hay một mạch nước ngầm mà nhiều người cùng dùng thường được xem là nơi chắc chắn sẽ bị khai thác cạn. Lập luận quen thuộc như sau: mỗi người hưởng trọn lợi ích của việc lấy thêm một phần, trong khi thiệt hại do tài nguyên suy giảm lại chia đều cho tất cả. Vì thế ai cũng có lý do để lấy thêm, kể cả khi biết kết cục chung sẽ xấu. Lập luận này gọn gàng và có sức thuyết phục, nhất là khi người ta nhớ đến những vùng biển đã cạn cá hay những cánh đồng bị chăn thả đến trơ đất. Từ đó, nhiều nhà hoạch định chính sách kết luận rằng chỉ có hai lối thoát: nhà nước đứng ra quản lý, hoặc chia tài nguyên thành các phần sở hữu riêng.",
+     "(2) Nghiên cứu thực địa của Elinor Ostrom và các cộng sự cho thấy bức tranh ấy thiếu một khả năng. Ở nhiều nơi, chính những người sử dụng đã tự đặt ra quy tắc và giữ được tài nguyên qua nhiều thế hệ, chẳng hạn các hội tưới tiêu phân lượt lấy nước hay các làng quy định mùa được vào rừng. Những hệ thống bền vững thường có vài điểm chung: ranh giới rõ về ai được dùng, quy tắc phù hợp với điều kiện địa phương, người bị ràng buộc được tham gia sửa quy tắc, việc giám sát do chính thành viên hoặc người chịu trách nhiệm trước họ thực hiện, và hình phạt tăng dần theo mức vi phạm. Nhờ vậy, mỗi người có lý do để tin rằng phần mình nhịn lại hôm nay sẽ không bị người khác lấy mất ngay ngày mai.",
+     "(3) Phát hiện này không có nghĩa cứ để cộng đồng tự lo là mọi việc sẽ ổn. Bản thân Ostrom cũng ghi nhận nhiều trường hợp tự quản thất bại. Khi người dùng quá đông và không quen biết nhau, khi nguồn lợi di chuyển qua nhiều địa phận, hoặc khi giá thị trường tăng vọt khiến lợi trước mắt lớn hơn hẳn giá trị của quan hệ lâu dài, những quy tắc từng hiệu quả có thể tan rã nhanh chóng. Điều đáng học ở đây không phải là một công thức thay cho hai công thức cũ. Đó là lời nhắc rằng việc một tài nguyên được dùng chung chưa đủ để đoán số phận của nó; phải xem những người dùng nó đang chịu những quy tắc nào, ai làm ra các quy tắc ấy và ai kiểm tra việc tuân thủ."
+    ]
+   },
+   "items": [
+    {
+     "id": "V1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Giả định",
+     "stem": "Một phòng gym thấy nhiều hội viên bỏ tập sau tháng đầu. Phòng gym định cho mỗi hội viên mới một buổi hướng dẫn riêng miễn phí, vì cho rằng cách này sẽ giảm số người bỏ tập.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Phần lớn hội viên cũ của phòng gym từng phải tự trả tiền để được hướng dẫn riêng.",
+      "Huấn luyện viên của phòng gym được trả thêm tiền cho mỗi buổi hướng dẫn miễn phí.",
+      "Ít nhất một phần người bỏ tập là do chưa biết cách tập sao cho phù hợp với mình.",
+      "Các phòng gym khác trong khu vực chưa áp dụng buổi hướng dẫn riêng cho người mới.",
+      "Hội viên bỏ tập sau tháng đầu vẫn tiếp tục đóng phí đầy đủ cho những tháng sau."
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Buổi hướng dẫn sẽ giảm bỏ tập.",
+      "lohong": "Nếu không ai bỏ vì thiếu hướng dẫn (chỉ vì bận, xa) thì buổi đó vô ích.",
+      "dapan": "(C). Phủ định (C) thì kế hoạch sụp. (A), (B), (D), (E) không quyết định buổi hướng dẫn có giữ được người hay không."
+     }
+    },
+    {
+     "id": "V2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Nghịch lý",
+     "stem": "Một thư viện bỏ hoàn toàn tiền phạt trả sách trễ. Nhiều người lo sách sẽ bị giữ lâu hơn, nhưng sau một năm, số sách quá hạn chưa trả lại giảm đáng kể.\n\nĐiều nào sau đây, nếu đúng, giải thích tốt nhất kết quả trên?",
+     "choices": [
+      "Trước đây, nhiều người nợ tiền phạt đã tránh đến thư viện nên giữ luôn sách quá hạn.",
+      "Trước đây, mức phạt của thư viện vốn thấp hơn mức phạt ở phần lớn thư viện lân cận.",
+      "Trong năm qua, thư viện mua thêm nhiều đầu sách mới được bạn đọc hỏi mượn thường xuyên.",
+      "Trong năm qua, số người đăng ký thẻ mới tại thư viện tăng gần gấp đôi so với năm trước.",
+      "Nhiều bạn đọc cho biết họ chưa hề hay tin thư viện đã bỏ tiền phạt từ đầu năm ngoái."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Giải thích nghịch lý.",
+      "ketluan": "Bỏ phạt mà sách quá hạn lại giảm.",
+      "lohong": "Cần một cơ chế khiến tiền phạt từng cản việc trả sách.",
+      "dapan": "(A). (D) còn làm sách quá hạn dễ tăng; (E) nếu đúng thì hành vi không đổi."
+     }
+    },
+    {
+     "id": "V3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Ý chính",
+     "stem": "Ý chính của bài văn là gì?",
+     "choices": [
+      "Chứng minh rằng cộng đồng tự quản luôn giữ tài nguyên tốt hơn nhà nước hay tư nhân.",
+      "Cho thấy số phận tài nguyên chung tùy vào quy tắc chi phối, không định sẵn là cạn kiệt.",
+      "Giải thích vì sao các hội tưới tiêu bền vững hơn những cộng đồng khai thác rừng.",
+      "Đề xuất một bộ năm quy tắc chắc chắn ngăn được việc khai thác quá mức ở mọi nơi.",
+      "Phê phán Ostrom đã bỏ qua hẳn những trường hợp người dùng tự quản tài nguyên thất bại."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "RC, ý chính.",
+      "ketluan": "Đoạn 1 nêu quan niệm, đoạn 2 phản chứng, đoạn 3 giới hạn và bài học.",
+      "lohong": "Đáp án phải bao cả phản bác lẫn giới hạn.",
+      "dapan": "(B). (A), (D) quá mạnh, trái đoạn 3; (E) trái bài; (C) không có so sánh này."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Chi tiết",
+     "stem": "Theo bài, điều nào sau đây là một đặc điểm thường thấy ở các hệ thống tự quản bền vững?",
+     "choices": [
+      "Mọi thành viên được lấy một lượng tài nguyên bằng nhau, không kể điều kiện của họ.",
+      "Việc giám sát được giao cho một cơ quan độc lập không chịu ảnh hưởng của người dùng.",
+      "Người vi phạm lần đầu bị loại ngay khỏi nhóm để răn đe những thành viên còn lại.",
+      "Những người phải tuân theo quy tắc cũng có phần trong việc thay đổi các quy tắc ấy.",
+      "Tài nguyên được chia thành nhiều phần sở hữu riêng có ranh giới rõ cho từng hộ."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "RC, chi tiết.",
+      "ketluan": "Đoạn 2 liệt kê: người bị ràng buộc được tham gia sửa quy tắc.",
+      "lohong": "Bẫy đảo: giám sát phải do người chịu trách nhiệm trước thành viên; phạt tăng dần.",
+      "dapan": "(D)."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Suy luận",
+     "stem": "Từ bài văn, có thể suy ra điều nào sau đây về lập luận được trình bày ở đoạn (1)?",
+     "choices": [
+      "Nó sai vì trên thực tế người dùng không hề được lợi khi lấy thêm phần cho riêng mình.",
+      "Nó chỉ đúng với những tài nguyên di chuyển được, chẳng hạn các đàn cá ở ngư trường.",
+      "Nó đúng với mọi tài nguyên dùng chung mà nhà nước chưa đứng ra trực tiếp quản lý.",
+      "Nó được Ostrom chấp nhận hoàn toàn đối với các cộng đồng có số thành viên nhỏ.",
+      "Nó ngầm bỏ qua khả năng người dùng cùng đặt ra giới hạn cho hành vi của nhau."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "RC, suy luận.",
+      "ketluan": "Đoạn 2: bức tranh ấy thiếu một khả năng là tự đặt quy tắc.",
+      "lohong": "Bài không phủ nhận động cơ lấy thêm, chỉ nói quy tắc có thể kìm nó.",
+      "dapan": "(E). (A) phủ nhận quá mức; (B), (C), (D) thêm phạm vi không có."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Áp dụng",
+     "stem": "Tình huống nào sau đây giống nhất với một trường hợp mà theo bài, quy tắc tự quản vốn hiệu quả dễ bị tan rã?",
+     "choices": [
+      "Một làng chài quen biết nhau thấy giá tôm hùm tăng gấp năm lần chỉ sau một mùa đánh bắt.",
+      "Một hội tưới tiêu lâu đời đổi người giữ cống sau khi người cũ nghỉ vì tuổi đã cao.",
+      "Một làng giữ rừng quyết định lùi ngày mở mùa hái măng vì năm nay mùa mưa đến muộn hơn hẳn.",
+      "Một nhóm hộ chung giếng tăng dần mức phạt với hộ nhiều lần bơm nước quá lượt của mình.",
+      "Một hợp tác xã đồng cỏ họp các hộ chăn nuôi để sửa lại số gia súc mỗi hộ được thả."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "RC, áp dụng.",
+      "ketluan": "Đoạn 3: giá thị trường tăng vọt làm lợi trước mắt lấn át quan hệ lâu dài.",
+      "lohong": "Các lựa chọn khác là vận hành bình thường của hệ thống bền vững.",
+      "dapan": "(A)."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Giả định",
+     "stem": "Trong một năm, những tài xế của hãng K tự đăng ký dùng ứng dụng nhắc nghỉ giải lao gặp ít va chạm hơn hẳn các tài xế không đăng ký. Trưởng bộ phận an toàn kết luận rằng nếu bắt buộc mọi tài xế dùng ứng dụng, số va chạm của hãng sẽ giảm.\n\nKết luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Phần lớn tài xế không đăng ký đều sẵn lòng dùng ứng dụng nếu hãng yêu cầu họ làm vậy.",
+      "Ứng dụng nhắc nghỉ này chính xác hơn mọi ứng dụng cùng loại đang được bán trên thị trường.",
+      "Trước khi dùng ứng dụng, nhóm đăng ký gặp số va chạm không kém gì nhóm không đăng ký.",
+      "Chênh lệch va chạm không chỉ do người đăng ký vốn đã là những tài xế cẩn thận hơn.",
+      "Mọi vụ va chạm của tài xế hãng K trong năm đều bắt nguồn từ việc lái xe quá mệt mỏi."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Giả định (tự chọn).",
+      "ketluan": "Bắt buộc dùng sẽ giảm va chạm.",
+      "lohong": "Người tự đăng ký có thể vốn cẩn thận; khi đó ứng dụng không có tác dụng.",
+      "dapan": "(D). (C) mạnh hơn mức cần: nhóm đăng ký trước đó có thể ít va chạm hơn đôi chút mà ứng dụng vẫn có ích. (E) quá mạnh; (A) không cần vì dùng là bắt buộc."
+     }
+    },
+    {
+     "id": "V8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Làm yếu (nhân quả)",
+     "stem": "Ở thành phố L, những khu phố có nhiều quán cà phê mới mở trong năm năm qua cũng là những khu có giá nhà tăng nhanh nhất. Một nhà phân tích kết luận rằng quán cà phê mới đã làm khu phố hấp dẫn hơn và đẩy giá nhà lên.\n\nĐiều nào sau đây, nếu đúng, làm yếu kết luận này nhiều nhất?",
+     "choices": [
+      "Một số khu phố có giá nhà tăng nhanh lại chỉ có thêm rất ít quán cà phê trong năm năm.",
+      "Chủ quán chọn mở ở những khu mà dự án tàu điện đã công bố khiến giá nhà bắt đầu tăng.",
+      "Nhiều quán cà phê mới ở thành phố L phải đóng cửa sau chưa đầy hai năm hoạt động.",
+      "Người mua nhà ở thành phố L thường xem khoảng cách đến trường học là yếu tố hàng đầu.",
+      "Giá thuê mặt bằng ở các khu có nhiều quán cà phê mới cũng tăng cùng với giá nhà."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Làm yếu.",
+      "ketluan": "Quán cà phê làm giá nhà tăng.",
+      "lohong": "Có thể nguyên nhân chung hoặc nhân quả ngược: dự án tàu điện đẩy giá, quán đi theo.",
+      "dapan": "(B). (A) chỉ là vài ngoại lệ; (D) không nói gì về sự thay đổi trong năm năm."
+     }
+    },
+    {
+     "id": "V9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Boldface",
+     "stem": "Nhiều người cho rằng **cửa hàng nên bỏ quầy thử mùi vì nó tốn diện tích mà ít khi trực tiếp tạo ra đơn hàng**. Lý lẽ ấy chưa thuyết phục. Đúng là rất ít khách mua ngay tại quầy, nhưng **phần lớn khách đặt nước hoa trên trang web của cửa hàng đã từng thử mùi ở quầy trước đó**. Vì vậy, bỏ quầy nhiều khả năng sẽ làm doanh số trực tuyến giảm.\n\nHai phần in đậm đóng vai trò gì trong lập luận trên?",
+     "choices": [
+      "Phần 1 là kết luận của tác giả; phần 2 là bằng chứng trực tiếp được dùng để đỡ nó.",
+      "Phần 1 là bằng chứng mà tác giả cho là sai; phần 2 là kết luận chính của lập luận.",
+      "Phần 1 là quan điểm tác giả ủng hộ; phần 2 là ngoại lệ làm yếu quan điểm vừa nêu.",
+      "Phần 1 là dữ kiện mà tác giả thừa nhận; phần 2 là quan điểm mà tác giả muốn phản bác.",
+      "Phần 1 là lập trường tác giả nghi ngờ; phần 2 là căn cứ cho kết luận ngược lại với nó."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Boldface.",
+      "ketluan": "Bỏ quầy sẽ làm giảm doanh số trực tuyến.",
+      "lohong": "Phần 1 là ý bị phản bác; phần 2 là tiền đề đỡ kết luận, không phải kết luận.",
+      "dapan": "(E). (B) sai vì phần 1 là đề xuất, phần 2 không phải kết luận."
+     }
+    },
+    {
+     "id": "V10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Đánh giá kế hoạch",
+     "stem": "Bệnh viện M có nhiều bệnh nhân phải chờ lâu ở quầy lấy thuốc vào buổi sáng. Ban giám đốc định mở thêm hai quầy phát thuốc trong khung giờ đó và cho rằng thời gian chờ lấy thuốc sẽ giảm.\n\nCâu trả lời cho câu hỏi nào sau đây hữu ích nhất để đánh giá kế hoạch?",
+     "choices": [
+      "Bệnh nhân buổi sáng có sẵn sàng trả thêm phí để được nhận thuốc nhanh hơn hay không?",
+      "Các bệnh viện khác trong tỉnh hiện đang bố trí bao nhiêu quầy phát thuốc buổi sáng?",
+      "Phần lớn thời gian chờ là do xếp hàng ở quầy hay do đợi dược sĩ soạn xong đơn thuốc?",
+      "Số bệnh nhân đến khám vào buổi chiều có ít hơn số bệnh nhân đến vào buổi sáng không?",
+      "Chi phí thuê thêm mặt bằng cho hai quầy phát thuốc mới có vượt ngân sách năm nay không?"
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Đánh giá kế hoạch.",
+      "ketluan": "Thêm quầy sẽ giảm chờ.",
+      "lohong": "Chỉ đúng nếu nút thắt nằm ở quầy chứ không phải khâu soạn thuốc.",
+      "dapan": "(C). (E) nói về khả thi tài chính, không về việc thời gian chờ có giảm."
+     }
+    },
+    {
+     "id": "V11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Lỗi lập luận",
+     "stem": "Một trung tâm ngoại ngữ quảng cáo: trong các học viên đạt chứng chỉ bậc cao năm nay, 70% đã học lớp cấp tốc, chỉ 30% học lớp thường. Vì vậy, một người muốn đạt chứng chỉ này có khả năng thành công cao hơn nếu chọn lớp cấp tốc.\n\nLập luận trên mắc lỗi nào sau đây?",
+     "choices": [
+      "Không xét đến số học viên theo học mỗi loại lớp, kể cả những người không đạt chứng chỉ.",
+      "Không xét đến việc học phí lớp cấp tốc có thể cao hơn đáng kể so với học phí lớp thường.",
+      "Cho rằng điều đúng với trung tâm này cũng đúng với mọi trung tâm ngoại ngữ ở nơi khác.",
+      "Lấy chính kết luận cần chứng minh làm một trong những tiền đề để đi đến kết luận đó.",
+      "Dựa vào số liệu của một năm để khẳng định xu hướng sẽ kéo dài trong nhiều năm sau."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Lỗi lập luận (tỉ lệ ngược).",
+      "ketluan": "Học cấp tốc thì dễ đạt hơn.",
+      "lohong": "70% người đạt học cấp tốc không cho biết tỉ lệ đạt trong lớp cấp tốc; có thể 90% học viên học cấp tốc.",
+      "dapan": "(A)."
+     }
+    }
+   ]
+  },
+  {
+   "key": "DI",
+   "ten": "Data Insights",
+   "ten_en": "Data Insights",
+   "phut": 23,
+   "ghichu": "10 câu, 23 phút. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+   "data": {
+    "sc": {
+     "kind": "scatter",
+     "title": "Mười mặt bằng cho thuê trên một con phố",
+     "points": [
+      [
+       20,
+       10
+      ],
+      [
+       30,
+       11
+      ],
+      [
+       30,
+       15
+      ],
+      [
+       40,
+       14
+      ],
+      [
+       50,
+       22
+      ],
+      [
+       60,
+       21
+      ],
+      [
+       60,
+       27
+      ],
+      [
+       70,
+       26
+      ],
+      [
+       80,
+       36
+      ],
+      [
+       90,
+       45
+      ]
+     ],
+     "xmin": 0,
+     "xmax": 100,
+     "xnum": 5,
+     "ymin": 0,
+     "ymax": 50,
+     "ynum": 5,
+     "xlabel": "Diện tích (m²)",
+     "ylabel": "Giá thuê (triệu đồng/tháng)"
+    },
+    "ta": {
+     "kind": "table",
+     "sort": true,
+     "title": "Mười lớp luyện thi chứng chỉ trong một khóa",
+     "head": [
+      "Lớp",
+      "Ca học",
+      "Ghi danh",
+      "Hoàn thành",
+      "Đạt chứng chỉ",
+      "Học phí (triệu/người)"
+     ],
+     "rows": [
+      [
+       "L01",
+       "Tối",
+       "25",
+       "20",
+       "15",
+       "4"
+      ],
+      [
+       "L02",
+       "Tối",
+       "30",
+       "24",
+       "18",
+       "5"
+      ],
+      [
+       "L03",
+       "Tối",
+       "20",
+       "18",
+       "12",
+       "6"
+      ],
+      [
+       "L04",
+       "Tối",
+       "24",
+       "18",
+       "15",
+       "4"
+      ],
+      [
+       "L05",
+       "Tối",
+       "21",
+       "20",
+       "13",
+       "5"
+      ],
+      [
+       "L06",
+       "Cuối tuần",
+       "16",
+       "15",
+       "9",
+       "6"
+      ],
+      [
+       "L07",
+       "Cuối tuần",
+       "20",
+       "17",
+       "14",
+       "5"
+      ],
+      [
+       "L08",
+       "Cuối tuần",
+       "18",
+       "12",
+       "11",
+       "4"
+      ],
+      [
+       "L09",
+       "Cuối tuần",
+       "22",
+       "21",
+       "15",
+       "6"
+      ],
+      [
+       "L10",
+       "Cuối tuần",
+       "14",
+       "13",
+       "10",
+       "7"
+      ]
+     ],
+     "note": "Học phí thu một lần theo số người ghi danh. Chỉ người hoàn thành khóa mới được dự thi."
+    },
+    "ms": {
+     "kind": "tabs",
+     "tabs": [
+      {
+       "name": "Chính sách hỗ trợ",
+       "paras": [
+        "Nhân viên làm việc từ đủ một năm: công ty trả 80% học phí cho khóa liên quan công việc và 50% cho khóa khác, tổng học phí được trả không quá 12 triệu đồng mỗi người mỗi năm.",
+        "Nhân viên làm việc dưới một năm: các tỉ lệ học phí và mức trần nói trên đều giảm một nửa.",
+        "Học phí của một khóa chỉ được trả khi nhân viên đạt chứng chỉ của khóa đó. Lệ phí thi của chứng chỉ đã đạt được trả đủ và không tính vào mức trần."
+       ]
+      },
+      {
+       "name": "Thư của anh Khoa",
+       "paras": [
+        "Từ: Khoa, làm việc tại công ty được ba năm",
+        "Năm nay tôi chưa được hỗ trợ lần nào. Tôi đã học cả ba khóa trong bảng. Tôi đã đạt chứng chỉ Phân tích dữ liệu và Tiếng Nhật; môn Quản lý dự án tôi thi trượt và chưa thi lại."
+       ]
+      },
+      {
+       "name": "Danh sách khóa học",
+       "head": [
+        "Khóa",
+        "Liên quan công việc",
+        "Học phí (nghìn)",
+        "Lệ phí thi (nghìn)"
+       ],
+       "rows": [
+        [
+         "Phân tích dữ liệu",
+         "Có",
+         "10.000",
+         "1.500"
+        ],
+        [
+         "Tiếng Nhật",
+         "Không",
+         "6.000",
+         "800"
+        ],
+        [
+         "Quản lý dự án",
+         "Có",
+         "9.000",
+         "2.000"
+        ]
+       ],
+       "note": "Phân loại liên quan công việc do phòng Nhân sự xác định."
+      }
+     ]
+    },
+    "bars": {
+     "kind": "bars",
+     "title": "Sản lượng của một xưởng gốm",
+     "bars": [
+      [
+       "T1",
+       800
+      ],
+      [
+       "T2",
+       1000
+      ],
+      [
+       "T3",
+       750
+      ],
+      [
+       "T4",
+       900
+      ],
+      [
+       "T5",
+       1200
+      ],
+      [
+       "T6",
+       960
+      ]
+     ],
+     "unit": ""
+    }
+   },
+   "items": [
+    {
+     "id": "DI1",
+     "type": "ds",
+     "kho": 2,
+     "chude": "DS · Số vé bán ra",
+     "stem": "Một rạp bán vé người lớn giá 90 nghìn đồng và vé trẻ em giá 60 nghìn đồng. Trong một suất chiếu, rạp đã bán bao nhiêu vé người lớn?",
+     "s1": "Tổng tiền bán vé của suất chiếu là 1.560 nghìn đồng.",
+     "s2": "Rạp bán tổng cộng 21 vé cho suất chiếu đó.",
+     "answer": "C",
+     "explain": "(1): 3a + 2c = 52 có nhiều nghiệm. (2): chỉ biết a + c = 21. Gộp lại: a = 10. Chọn C."
+    },
+    {
+     "id": "DI2",
+     "type": "blanks",
+     "kho": 2,
+     "data": "sc",
+     "chude": "Đọc biểu đồ · Phân tán",
+     "stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Số mặt bằng có giá thuê trên mỗi m² cao hơn 0,4 triệu đồng là ___.",
+       "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "answer": "6"
+      },
+      {
+       "label": "Nếu bỏ mặt bằng lớn nhất, giá thuê trung bình của các mặt bằng còn lại giảm khoảng ___ triệu đồng.",
+       "options": [
+        "2,0",
+        "2,5",
+        "3,0",
+        "4,5"
+       ],
+       "answer": "2,5"
+      }
+     ],
+     "explain": "Các điểm (20;10), (30;15), (50;22), (60;27), (80;36), (90;45) vượt 0,4: 6 điểm. Trung bình 227/10 = 22,7; bỏ 45 còn 182/9 ≈ 20,2, giảm khoảng 2,5."
+    },
+    {
+     "id": "DI3",
+     "type": "twopart",
+     "kho": 2,
+     "chude": "Two-part · Hai máy in",
+     "stem": "Máy A in 30 trang mỗi phút, máy B in 20 trang mỗi phút. Hai máy cùng bắt đầu in một tập tài liệu 900 trang. Giữa chừng máy A dừng 5 phút rồi chạy tiếp, còn máy B chạy liên tục đến khi xong.\n\nChọn thời gian để in xong và số trang do máy B in.",
+     "cols": [
+      "Số phút",
+      "Trang máy B"
+     ],
+     "options": [
+      "18",
+      "21",
+      "23",
+      "360",
+      "420",
+      "480"
+     ],
+     "answer": [
+      "21",
+      "420"
+     ],
+     "explain": "30(t − 5) + 20t = 900 nên t = 21. Máy B in 20 · 21 = 420 trang."
+    },
+    {
+     "id": "DI4",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Chia hết và bình phương",
+     "stem": "n là số nguyên dương. n có chia hết cho 12 không?",
+     "s1": "n² chia hết cho 48.",
+     "s2": "9n chia hết cho 36.",
+     "answer": "A",
+     "explain": "(1): 48 = 2⁴ · 3 nên n chia hết cho 4 và 3, đủ. (2): chỉ suy ra n chia hết cho 4 (n = 4 hoặc 12), không đủ. Chọn A."
+    },
+    {
+     "id": "DI5",
+     "type": "tf",
+     "kho": 3,
+     "data": "ta",
+     "chude": "Phân tích bảng",
+     "stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+     "statements": [
+      "Trung vị của tỉ lệ đạt chứng chỉ trên số người hoàn thành ở mười lớp nhỏ hơn 75%.",
+      "Tính gộp, tỉ lệ đạt chứng chỉ trên số ghi danh của các lớp cuối tuần cao hơn lớp tối.",
+      "Có đúng ba lớp thu được tổng học phí trên 110 triệu đồng."
+     ],
+     "answer": [
+      "S",
+      "D",
+      "D"
+     ],
+     "explain": "(a) Trung vị đúng bằng 75%, không nhỏ hơn. (b) Cuối tuần 59/90 ≈ 65,6%, tối 73/120 ≈ 60,8%. (c) L02 (150), L03 (120), L09 (132)."
+    },
+    {
+     "id": "DI6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Multi-source · Số tiền được trả",
+     "stem": "Theo chính sách, hiện công ty phải trả cho anh Khoa tổng cộng bao nhiêu?",
+     "choices": [
+      "11,0 triệu đồng",
+      "12,0 triệu đồng",
+      "13,3 triệu đồng",
+      "14,3 triệu đồng",
+      "18,5 triệu đồng"
+     ],
+     "answer": "C",
+     "explain": "Học phí: 80% · 10 + 50% · 6 = 11 triệu, dưới trần 12. Lệ phí thi hai chứng chỉ đã đạt: 2,3. Tổng 13,3 triệu.",
+     "data": "ms"
+    },
+    {
+     "id": "DI7",
+     "type": "tf",
+     "kho": 3,
+     "data": "ms",
+     "chude": "Multi-source · Thay đổi điều kiện",
+     "stem": "Các nguồn có cho thấy mỗi nhận định sau là đúng không? Chọn **Có** hoặc **Không**.",
+     "labels": [
+      "Có",
+      "Không"
+     ],
+     "statements": [
+      "Nếu trong năm anh Khoa thi lại và đạt Quản lý dự án, học phí được trả thêm cho khóa này là 1 triệu đồng.",
+      "Nếu anh Khoa mới làm dưới một năm, tổng số tiền anh được trả hiện nay ít hơn một nửa mức đang được trả.",
+      "Nếu Tiếng Nhật được xếp là liên quan công việc, tổng số tiền anh được trả hiện nay tăng thêm 1,8 triệu."
+     ],
+     "answer": [
+      "D",
+      "S",
+      "S"
+     ],
+     "explain": "(a) Trần còn 12 − 11 = 1. (b) Học phí 4 + 1,5 = 5,5 (dưới trần 6), thêm lệ phí 2,3 là 7,8, lớn hơn 6,65. (c) 8 + 4,8 = 12,8 bị trần 12, chỉ tăng 1 triệu."
+    },
+    {
+     "id": "DI8",
+     "type": "blanks",
+     "kho": 3,
+     "data": "bars",
+     "chude": "Đọc biểu đồ · Cột",
+     "stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Tháng 5 có 5% sản phẩm lỗi. Nếu tháng 6 có số sản phẩm lỗi bằng tháng 5 thì tỉ lệ lỗi tháng 6 là ___.",
+       "options": [
+        "4%",
+        "5%",
+        "6,25%",
+        "7,5%"
+       ],
+       "answer": "6,25%"
+      },
+      {
+       "label": "Để trung bình ba tháng T5 đến T7 cao hơn trung bình ba tháng T1 đến T3 đúng 20%, tháng 7 cần đạt ___ sản phẩm.",
+       "options": [
+        "840",
+        "900",
+        "1020",
+        "1080"
+       ],
+       "answer": "900"
+      }
+     ],
+     "explain": "Lỗi tháng 5: 60; 60/960 = 6,25%. Trung bình T1–T3 là 850, tăng 20% là 1020; 3 · 1020 − 2160 = 900."
+    },
+    {
+     "id": "DI9",
+     "type": "twopart",
+     "kho": 3,
+     "chude": "Two-part · Suy luận điều kiện",
+     "stem": "Tại một quỹ nghiên cứu, mọi đề tài được cấp vốn đều đã qua phản biện, và mọi đề tài vừa qua phản biện vừa có người bảo trợ đều được cấp vốn. Đề tài X đã qua phản biện nhưng không được cấp vốn.\n\nDựa trên các thông tin này, chọn một phát biểu chắc chắn đúng và một phát biểu chắc chắn sai.",
+     "cols": [
+      "Chắc đúng",
+      "Chắc sai"
+     ],
+     "options": [
+      "Mọi đề tài đã được quỹ cấp vốn đều có người bảo trợ đứng tên.",
+      "Đề tài X hiện không có bất kỳ người bảo trợ nào đứng tên cả.",
+      "Đề tài không qua phản biện thì cũng không có người bảo trợ.",
+      "Đề tài X có người bảo trợ đứng tên nhưng đã nộp hồ sơ trễ.",
+      "Đề tài nào không có người bảo trợ thì không được cấp vốn.",
+      "Ngoài đề tài X, mọi đề tài qua phản biện đều được cấp vốn."
+     ],
+     "answer": [
+      "Đề tài X hiện không có bất kỳ người bảo trợ nào đứng tên cả.",
+      "Đề tài X có người bảo trợ đứng tên nhưng đã nộp hồ sơ trễ."
+     ],
+     "explain": "X qua phản biện mà không được cấp vốn nên không có người bảo trợ; phát biểu X có người bảo trợ chắc chắn sai. Các phát biểu khác chưa xác định được."
+    },
+    {
+     "id": "DI10",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Dấu và giá trị tuyệt đối",
+     "stem": "x và y là hai số thực khác 0. |x + y| có nhỏ hơn |x| + |y| không?",
+     "s1": "x/y < 1",
+     "s2": "x³y < 0",
+     "answer": "B",
+     "explain": "Câu hỏi tương đương xy < 0. (1): x/y có thể là 0,5 hoặc −2, không đủ. (2): x³y = x² · xy < 0 nên xy < 0, đủ. Chọn B."
+    }
+   ]
+  }
+ ]
+}
