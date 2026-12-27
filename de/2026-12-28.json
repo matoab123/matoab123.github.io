@@ -1,0 +1,906 @@
+{
+ "id": "2026-12-28",
+ "so": 13,
+ "ngay": "28/12/2026",
+ "sections": [
+  {
+   "key": "Q",
+   "ten": "Toán",
+   "ten_en": "Quantitative",
+   "phut": 24,
+   "ghichu": "11 câu Problem Solving, 24 phút, không dùng máy tính. Chỉ số học và đại số.",
+   "items": [
+    {
+     "id": "Q1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Giá tăng, ngân sách tăng ít hơn",
+     "stem": "Giá xăng tăng 25%. Một tài xế chỉ muốn tổng tiền xăng mỗi tháng tăng 10% so với trước. So với trước, lượng xăng tài xế dùng mỗi tháng phải giảm bao nhiêu phần trăm?",
+     "choices": [
+      "8%",
+      "10%",
+      "12%",
+      "15%",
+      "35%"
+     ],
+     "answer": "C",
+     "explain": "Lượng xăng mới bằng 1,1/1,25 = 0,88 lượng cũ, tức giảm 12%. Bẫy: 15% do lấy 25% trừ 10%."
+    },
+    {
+     "id": "Q2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Biểu thức đối xứng theo tổng và tích",
+     "stem": "Cho a và b là hai số thực thỏa mãn a + b = 7 và ab = 5. Giá trị của a/b + b/a là bao nhiêu?",
+     "choices": [
+      "39/5",
+      "8",
+      "44/5",
+      "49/5",
+      "54/5"
+     ],
+     "answer": "A",
+     "explain": "a/b + b/a = (a² + b²)/ab = (49 − 10)/5 = 39/5. Bẫy: 49/5 do quên trừ 2ab."
+    },
+    {
+     "id": "Q3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Bài toán tuổi qua hai mốc",
+     "stem": "Hiện nay tuổi của chị Hà gấp 4 lần tuổi con. Sau 6 năm nữa, tuổi chị Hà gấp 2,5 lần tuổi con. Tính từ hiện nay, sau bao nhiêu năm thì tuổi chị Hà gấp đôi tuổi con?",
+     "choices": [
+      "6",
+      "8",
+      "9",
+      "10",
+      "12"
+     ],
+     "answer": "E",
+     "explain": "Gọi tuổi con là c: 4c + 6 = 2,5(c + 6) nên c = 6, mẹ 24. 24 + t = 2(6 + t) nên t = 12."
+    },
+    {
+     "id": "Q4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Số dư của biểu thức",
+     "stem": "Số nguyên dương n chia cho 15 dư 11. Số dư khi chia 4n + 7 cho 5 là bao nhiêu?",
+     "choices": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "B",
+     "explain": "n chia 5 dư 1 nên 4n + 7 có số dư như 4 + 7 = 11, tức dư 1."
+    },
+    {
+     "id": "Q5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Giảm người, tăng năng suất giữa chừng",
+     "stem": "Một đội thợ có năng suất như nhau dự định hoàn thành một công trình trong 24 ngày. Sau 6 ngày, 1/4 số thợ chuyển đi nơi khác; từ lúc đó mỗi người còn lại tăng năng suất thêm 20%. Tính từ ngày khởi công, công trình hoàn thành sau bao nhiêu ngày?",
+     "choices": [
+      "22",
+      "24",
+      "25",
+      "26",
+      "30"
+     ],
+     "answer": "D",
+     "explain": "Còn 18 ngày công của cả đội. Năng suất đội mới là 0,75 · 1,2 = 0,9 nên cần 20 ngày. Tổng 26 ngày."
+    },
+    {
+     "id": "Q6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Chia hết của tích n(n + 2)",
+     "stem": "Có bao nhiêu số nguyên dương n không vượt quá 100 sao cho n(n + 2) chia hết cho 24?",
+     "choices": [
+      "33",
+      "37",
+      "41",
+      "50",
+      "66"
+     ],
+     "answer": "A",
+     "explain": "n lẻ thì tích lẻ. Đặt n = 2k: tích là 4k(k + 1), cần k(k + 1) chia hết cho 6, tức k chia 3 dư 0 hoặc 2. Với k từ 1 đến 50 có 16 + 17 = 33 số."
+    },
+    {
+     "id": "Q7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Xác suất không trùng số",
+     "stem": "Một hộp có 5 thẻ đỏ đánh số từ 1 đến 5 và 5 thẻ xanh đánh số từ 1 đến 5. Rút ngẫu nhiên cùng lúc 3 thẻ. Xác suất để không có hai thẻ nào mang cùng một số là bao nhiêu?",
+     "choices": [
+      "1/12",
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3"
+     ],
+     "answer": "E",
+     "explain": "Chọn 3 số khác nhau (10 cách) rồi chọn màu (8 cách): 80 trên C(10,3) = 120, bằng 2/3. Bẫy: 1/3 là xác suất biến cố đối."
+    },
+    {
+     "id": "Q8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Phương trình trị tuyệt đối có tham số",
+     "stem": "Có bao nhiêu giá trị nguyên của k để phương trình |2x − 5| = x + k có hai nghiệm dương phân biệt?",
+     "choices": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "answer": "C",
+     "explain": "Nhánh x ≥ 2,5: x = 5 + k, cần k ≥ −2,5. Nhánh x < 2,5: x = (5 − k)/3, cần k > −2,5. Hai nghiệm phân biệt khi k > −2,5; cùng dương khi k < 5. k từ −2 đến 4: 7 giá trị."
+    },
+    {
+     "id": "Q9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Trung bình có trọng số khi thêm người",
+     "stem": "Một công ty chỉ có nhân viên chính thức và thời vụ, lương trung bình lần lượt là 20 triệu và 12 triệu đồng; lương trung bình toàn công ty là 17 triệu đồng. Sau khi tuyển thêm 10 nhân viên thời vụ với cùng mức trung bình 12 triệu, trung bình toàn công ty còn 16 triệu đồng. Lúc đầu công ty có bao nhiêu nhân viên?",
+     "choices": [
+      "32",
+      "40",
+      "48",
+      "50",
+      "64"
+     ],
+     "answer": "B",
+     "explain": "Gọi n là số người ban đầu: 17n + 120 = 16(n + 10) nên n = 40."
+    },
+    {
+     "id": "Q10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đếm ước có điều kiện",
+     "stem": "Trong các ước nguyên dương của 2⁴ · 3³ · 5², có bao nhiêu ước chia hết cho 6 nhưng không phải số chính phương?",
+     "choices": [
+      "24",
+      "27",
+      "30",
+      "32",
+      "36"
+     ],
+     "answer": "D",
+     "explain": "Bội của 6: số mũ của 2 từ 1 đến 4, của 3 từ 1 đến 3, của 5 từ 0 đến 2: 36 ước. Trong đó số chính phương: 2 · 1 · 2 = 4. Còn 32."
+    },
+    {
+     "id": "Q11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Chuyển động ngược chiều, thời gian sau khi gặp",
+     "stem": "An và Bình khởi hành cùng lúc từ hai đầu P và Q của một con đường, đi về phía nhau với vận tốc không đổi; An đi từ P. Sau khi gặp nhau, An đi thêm 4 giờ thì tới Q, còn Bình đi thêm 9 giờ thì tới P. An đi hết cả quãng đường trong bao nhiêu giờ?",
+     "choices": [
+      "10",
+      "12",
+      "13",
+      "15",
+      "18"
+     ],
+     "answer": "A",
+     "explain": "Gọi t là thời gian đến lúc gặp: t/4 = 9/t nên t = 6. An đi tổng cộng 6 + 4 = 10 giờ."
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "ten": "Verbal",
+   "ten_en": "Verbal",
+   "phut": 22,
+   "ghichu": "11 câu, 22 phút: Lập luận (CR) và Đọc hiểu (RC).",
+   "passages": {
+    "p1": [
+     "(1) Vì sao một chuỗi đã có công thức thành công lại không tự mở mọi cửa hàng mà trao bớt cho người nhận quyền, rồi chấp nhận chia phần lợi nhuận với họ? Cách giải thích từng được ưa chuộng là thiếu vốn. Một thương hiệu trẻ muốn phủ nhanh thị trường nhưng khó vay, nên mượn tiền và công sức của người nhận quyền. Theo logic ấy, nhượng quyền chỉ là giải pháp tạm thời: khi đã lớn và dễ huy động vốn, doanh nghiệp sẽ mua lại các cửa hàng và tự vận hành.",
+     "(2) Cách giải thích này gặp hai khó khăn. Thứ nhất, nhiều chuỗi rất lớn, dư khả năng vay, vẫn tiếp tục nhượng quyền phần lớn điểm bán. Thứ hai, người nhận quyền thường dồn gần hết tiền tiết kiệm vào một hoặc vài cửa hàng ở cùng một khu vực, nên chịu rủi ro cao hơn hẳn một nhà đầu tư góp vốn vào cả chuỗi. Một người như vậy hẳn sẽ đòi mức sinh lời cao hơn, khiến vốn lấy từ họ trở thành vốn đắt chứ không rẻ.",
+     "(3) Cách giải thích thứ hai nhìn vào động cơ. Quản lý làm công ăn lương hưởng gần như cùng một thu nhập dù cửa hàng đông hay vắng, nên trụ sở phải tốn công giám sát. Người nhận quyền thì giữ phần lãi còn lại sau khi nộp phí, vì thế tự có lý do để tuyển người cẩn thận, giữ chi phí và chăm khách. Từ đó có thể dự đoán rằng cửa hàng càng xa trụ sở, càng khó kiểm tra thì càng nên được nhượng quyền, và một số nghiên cứu ghi nhận đúng xu hướng ấy.",
+     "(4) Tuy nhiên, chính việc giữ phần lãi còn lại cũng sinh ra một vấn đề khác. Người nhận quyền có thể bớt chất lượng nguyên liệu để tiết kiệm: phần tiết kiệm thuộc trọn về họ, còn tiếng xấu lại chia cho cả thương hiệu. Sự cám dỗ này mạnh nhất ở những nơi khách ít quay lại, chẳng hạn trạm dừng trên đường dài, vì người bán không phải trả giá cho việc làm khách thất vọng. Do đó, không nên coi nhượng quyền là hình thức luôn ưu việt hơn tự vận hành. Nó chỉ đổi một bài toán giám sát này lấy một bài toán giám sát khác, và lựa chọn khôn ngoan tùy vào bài toán nào tốn kém hơn ở từng địa điểm."
+    ]
+   },
+   "items": [
+    {
+     "id": "V1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Giả định",
+     "stem": "Ban quản lý bến phà B thấy xe máy thường phải chờ lâu vào giờ cao điểm. Họ định bán vé điện tử thay vé giấy và tin rằng nhờ đó thời gian chờ sẽ giảm.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Phần lớn người đi xe máy qua bến phà thường mua vé theo từng tháng.",
+      "Một phần đáng kể thời gian chờ là do khâu mua và soát vé gây ra.",
+      "Giá vé điện tử của bến phà sẽ không cao hơn giá vé giấy đang bán.",
+      "Các bến phà lân cận chưa nơi nào chuyển sang dùng vé điện tử.",
+      "Lượng xe máy qua bến phà vào giờ cao điểm sẽ tăng dần mỗi năm."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Vé điện tử sẽ giảm thời gian chờ.",
+      "lohong": "Nếu xe phải chờ vì thiếu chuyến phà thì đổi loại vé không giúp được.",
+      "dapan": "(B). Phủ định (B): chờ không do vé thì kế hoạch vô tác dụng. Các lựa chọn khác không quyết định thời gian chờ."
+     }
+    },
+    {
+     "id": "V2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Làm yếu",
+     "stem": "Một nhà in cho rằng sai sót trong các đơn hàng tăng là do thợ mới tuyển thiếu kinh nghiệm, vì tỉ lệ đơn bị lỗi bắt đầu tăng đúng vào quý nhà in nhận thêm nhiều thợ mới.\n\nPhát hiện nào sau đây làm yếu lập luận trên nhiều nhất?",
+     "choices": [
+      "Thợ mới của nhà in được trả lương thấp hơn thợ đã làm việc lâu năm.",
+      "Một số thợ mới từng có vài năm làm việc tại những nhà in khác.",
+      "Tổng số đơn hàng của nhà in trong quý đó tăng nhẹ so với quý trước.",
+      "Đơn do thợ cũ tự làm trong quý đó cũng tăng tỉ lệ lỗi tương tự.",
+      "Khách hàng của nhà in ngày nay kiểm tra sản phẩm khá kỹ khi nhận."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Làm yếu (nhân quả).",
+      "ketluan": "Lỗi tăng là do thợ mới.",
+      "lohong": "Có thể một nguyên nhân chung (máy, mực, quy trình) làm mọi người cùng sai nhiều hơn.",
+      "dapan": "(D). Thợ cũ cũng lỗi nhiều hơn nên nguyên nhân không nằm ở tay nghề thợ mới. (B) chỉ nói về một số người."
+     }
+    },
+    {
+     "id": "V3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Ý chính",
+     "stem": "Mục đích chính của đoạn văn là gì?",
+     "choices": [
+      "Chứng minh rằng nhượng quyền giúp chuỗi mở rộng nhanh hơn tự vận hành.",
+      "Phê phán người nhận quyền vì làm tổn hại uy tín chung của thương hiệu.",
+      "Xem xét các cách lý giải vì sao chuỗi nhượng quyền và giới hạn của chúng.",
+      "Mô tả quá trình một thương hiệu trẻ dần mua lại các cửa hàng đã nhượng.",
+      "Đề xuất cách tính phí để người nhận quyền chịu giữ đúng chất lượng."
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Ý chính.",
+      "ketluan": "Bài xét hai cách giải thích rồi nêu giới hạn.",
+      "lohong": "Dễ chọn một chi tiết làm ý chính.",
+      "dapan": "(C) bao quát cả bốn đoạn. (B) chỉ là đoạn (4) và quá gay gắt; (A), (D), (E) không phải điều bài làm."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Chi tiết",
+     "stem": "Theo đoạn văn, vì sao vốn lấy từ người nhận quyền có thể là vốn đắt?",
+     "choices": [
+      "Họ dồn tiền vào ít cửa hàng nên chịu rủi ro lớn và đòi lời cao hơn.",
+      "Họ phải đi vay ngân hàng với lãi suất cao hơn mức chuỗi lớn được vay.",
+      "Họ được giữ toàn bộ doanh thu nên trụ sở mất phần lớn lợi nhuận.",
+      "Họ cần được trụ sở cử người giám sát thường xuyên và rất tốn kém.",
+      "Họ thường bán lại cửa hàng sớm khiến chuỗi phải mua về giá cao."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Chi tiết.",
+      "ketluan": "Đoạn (2) nêu lý do về rủi ro tập trung.",
+      "lohong": "Các lựa chọn khác nghe hợp lý nhưng bài không nói.",
+      "dapan": "(A) đúng với đoạn (2). Bài không nói về lãi vay của người nhận quyền, doanh thu trọn vẹn hay việc bán lại."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Áp dụng",
+     "stem": "Một chuỗi đồ ăn nhanh đang cân nhắc bốn loại địa điểm. Theo lập luận của tác giả, địa điểm nào chuỗi có lý do mạnh nhất để tự vận hành thay vì nhượng quyền?",
+     "choices": [
+      "Cửa hàng ở tỉnh xa trụ sở, nơi phần lớn khách là cư dân quen mặt.",
+      "Cửa hàng ở tỉnh xa trụ sở, nơi quản lý lương cứng khó được kiểm tra.",
+      "Cửa hàng ngay cạnh trụ sở, nơi khách chủ yếu là dân văn phòng gần đó.",
+      "Cửa hàng trong khu dân cư đông, nơi người mua ghé lại nhiều lần mỗi tuần.",
+      "Cửa hàng ở sân bay gần trụ sở, nơi đa số khách chỉ ghé qua một lần."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Áp dụng.",
+      "ketluan": "Tự vận hành đáng chọn khi nguy cơ bớt chất lượng cao và giám sát quản lý lại rẻ.",
+      "lohong": "Cần ghép đoạn (3) và đoạn (4), không chỉ một đoạn.",
+      "dapan": "(E): khách ít quay lại (cám dỗ cao) và gần trụ sở (giám sát rẻ). (A), (B) ở xa nên nghiêng về nhượng quyền; (C), (D) khách quay lại."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Cấu trúc logic",
+     "stem": "Trong đoạn văn, nhận xét rằng nhiều chuỗi rất lớn vẫn tiếp tục nhượng quyền có vai trò gì?",
+     "choices": [
+      "Làm ví dụ cho thấy người nhận quyền tự có lý do để chăm sóc khách hàng.",
+      "Đưa ra một thực tế trái với điều mà cách giải thích thiếu vốn dự đoán.",
+      "Ủng hộ quan điểm rằng nhượng quyền luôn ưu việt hơn việc tự vận hành.",
+      "Nêu một ngoại lệ mà cả hai cách giải thích trong bài đều không lý giải.",
+      "Cho thấy vốn lấy từ người nhận quyền rẻ hơn vốn đi vay từ ngân hàng."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Vai trò của chi tiết.",
+      "ketluan": "Đây là khó khăn thứ nhất của thuyết thiếu vốn.",
+      "lohong": "Thuyết thiếu vốn dự đoán chuỗi lớn sẽ mua lại cửa hàng.",
+      "dapan": "(B). (C) trái với đoạn (4); (E) ngược với đoạn (2); (D) quá mạnh."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Giả định",
+     "stem": "Năm qua, những cây giống được vườn ươm V bọc rễ bằng loại chế phẩm mới có tỉ lệ sống sau khi trồng cao hơn hẳn cây không bọc. Chủ vườn kết luận rằng chế phẩm làm tăng khả năng sống của cây.\n\nKết luận trên dựa vào giả định nào?",
+     "choices": [
+      "Chế phẩm mới có giá đủ thấp để vườn ươm dùng cho toàn bộ cây giống.",
+      "Tỉ lệ sống của cây giống là thước đo duy nhất về chất lượng vườn ươm.",
+      "Cây được chọn để bọc rễ vốn không khỏe hơn đáng kể so với cây còn lại.",
+      "Người mua cây bọc rễ đều được vườn ươm hướng dẫn cách trồng như nhau.",
+      "Không có chế phẩm nào khác trên thị trường giúp cây giống sống tốt hơn."
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Giả định (chọn mẫu).",
+      "ketluan": "Chế phẩm làm cây dễ sống hơn.",
+      "lohong": "Nếu người làm vườn chọn cây khỏe để bọc thì chênh lệch có sẵn từ đầu.",
+      "dapan": "(C). (D) hấp dẫn nhưng không cần: chỉ cần cách trồng không lệch có lợi cho cây bọc rễ, không cần mọi người được hướng dẫn. (A), (B), (E) lạc kết luận."
+     }
+    },
+    {
+     "id": "V8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Đánh giá lập luận",
+     "stem": "Một công ty giao gas thấy từ khi cho khách đặt hàng qua tin nhắn, số cuộc gọi đến tổng đài giảm 30%. Giám đốc kết luận rằng nhiều khách quen gọi điện đã chuyển sang nhắn tin.\n\nCâu trả lời cho câu hỏi nào giúp đánh giá kết luận này nhất?",
+     "choices": [
+      "Nhân viên tổng đài mất bao lâu để xử lý xong một cuộc gọi đặt hàng?",
+      "Chi phí vận hành kênh tin nhắn có thấp hơn chi phí của tổng đài không?",
+      "Khách nhắn tin đặt gas có hài lòng hơn khách gọi điện đến tổng đài không?",
+      "Các hãng gas khác trong vùng có cho khách đặt hàng qua tin nhắn chưa?",
+      "Tổng số đơn đặt gas, tính mọi kênh, có giảm mạnh trong cùng kỳ không?"
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Đánh giá lập luận.",
+      "ketluan": "Khách gọi điện đã chuyển sang nhắn tin.",
+      "lohong": "Cuộc gọi có thể giảm vì mất khách, không phải vì đổi kênh.",
+      "dapan": "(E). Nếu tổng đơn giảm mạnh thì kết luận yếu đi; nếu giữ nguyên thì mạnh lên. (C) nói về hài lòng, không về việc chuyển kênh."
+     }
+    },
+    {
+     "id": "V9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Boldface",
+     "stem": "Huấn luyện viên trưởng: **Sau khi tăng số buổi tập, đội bóng chuyền thắng nhiều trận hơn mùa trước.** Vài người cho rằng vì thế nên tiếp tục tăng buổi tập. Nhưng mùa này đội chủ yếu gặp đối thủ yếu hơn. **Do đó, thành tích ấy chưa cho thấy tập nhiều hơn làm đội mạnh hơn.**\n\nHai phần in đậm đóng vai trò gì?",
+     "choices": [
+      "Phần đầu là sự kiện mà người khác dựa vào; phần sau là kết luận của người nói.",
+      "Phần đầu là kết luận mà người nói ủng hộ; phần sau là bằng chứng cho nó.",
+      "Phần đầu là bằng chứng bị người nói cho là sai; phần sau là kết luận của họ.",
+      "Phần đầu là sự kiện mà người khác dựa vào; phần sau là bằng chứng phản bác.",
+      "Phần đầu là lập trường người nói bác bỏ; phần sau là lập trường thay thế nó."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Boldface.",
+      "ketluan": "Thành tích chưa chứng minh tập nhiều làm đội mạnh hơn.",
+      "lohong": "Người nói không phủ nhận sự kiện, chỉ phủ nhận cách suy ra từ nó.",
+      "dapan": "(A). (C) sai vì người nói không bảo đội không thắng nhiều hơn; (D) sai vì phần sau là kết luận; (E) sai vì phần đầu không phải lập trường."
+     }
+    },
+    {
+     "id": "V10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Suy luận",
+     "stem": "Tại thủy cung H, chỉ hướng dẫn viên đã qua khóa sơ cứu mới được dẫn đoàn học sinh. Mọi đoàn học sinh đến vào thứ Hai đều được dẫn bởi người nói được tiếng Anh. Sáng thứ Hai, chị Mai đã dẫn một đoàn học sinh.\n\nNếu các thông tin trên đúng, điều nào chắc chắn đúng?",
+     "choices": [
+      "Mọi người đã qua khóa sơ cứu ở thủy cung H đều nói được tiếng Anh.",
+      "Chị Mai chỉ được thủy cung phân công dẫn đoàn vào sáng thứ Hai.",
+      "Trong thủy cung, người nói được tiếng Anh đều đã qua khóa sơ cứu.",
+      "Có người đã qua khóa sơ cứu ở thủy cung nói được tiếng Anh.",
+      "Đoàn học sinh đến vào ngày khác không cần người nói tiếng Anh."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Suy luận chắc chắn đúng.",
+      "ketluan": "Chị Mai vừa đã qua sơ cứu vừa nói được tiếng Anh.",
+      "lohong": "Từ một trường hợp chỉ suy ra được mệnh đề tồn tại, không suy ra mệnh đề toàn thể.",
+      "dapan": "(D). (A), (C) tổng quát hóa quá mức; (B) không có cơ sở; (E) đảo ngược: thông tin không nói gì về ngày khác."
+     }
+    },
+    {
+     "id": "V11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Làm mạnh",
+     "stem": "Một tiệm bánh chuyển bánh ít bán ra quầy sát cửa và thấy doanh số loại bánh này tăng gấp rưỡi trong tháng. Chủ tiệm kết luận rằng vị trí mới đã làm bánh bán chạy hơn, chứ không phải do khách tự đổi khẩu vị.\n\nPhát hiện nào sau đây ủng hộ kết luận trên mạnh nhất?",
+     "choices": [
+      "Tổng doanh số của tiệm trong tháng đó tăng gấp rưỡi so với tháng trước đó.",
+      "Ở chi nhánh cùng khu không đổi chỗ bày, loại bánh này vẫn bán như cũ.",
+      "Khách mua loại bánh này ở quầy mới phần lớn đánh giá hương vị của nó cao.",
+      "Bánh bày ở quầy sát cửa được làm mới nhiều lần hơn so với khi ở quầy trong.",
+      "Loại bánh từng đặt ở quầy sát cửa trước đây cũng được nhiều khách biết đến."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Làm mạnh (nhân quả).",
+      "ketluan": "Vị trí mới làm doanh số tăng.",
+      "lohong": "Cần loại khả năng khẩu vị chung thay đổi hoặc nguyên nhân khác.",
+      "dapan": "(B) là nhóm so sánh: không đổi chỗ thì không tăng. (A) gợi ý cả tiệm cùng đông lên, làm yếu; (D) nêu nguyên nhân khác, làm yếu."
+     }
+    }
+   ]
+  },
+  {
+   "key": "DI",
+   "ten": "Data Insights",
+   "ten_en": "Data Insights",
+   "phut": 23,
+   "ghichu": "10 câu, 23 phút. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+   "data": {
+    "ln": {
+     "kind": "line",
+     "title": "Số đơn hàng mỗi tháng của một tiệm bánh",
+     "x": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+     ],
+     "series": [
+      {
+       "name": "Đặt trên mạng",
+       "values": [
+        200,
+        240,
+        300,
+        360,
+        420,
+        480
+       ]
+      },
+      {
+       "name": "Mua tại quầy",
+       "values": [
+        600,
+        580,
+        560,
+        540,
+        520,
+        480
+       ]
+      }
+     ],
+     "ymin": 0,
+     "ymax": 700,
+     "ynum": 7
+    },
+    "sc": {
+     "kind": "scatter",
+     "title": "Mười xe giao hàng trong một ngày",
+     "points": [
+      [
+       20,
+       10
+      ],
+      [
+       30,
+       30
+      ],
+      [
+       40,
+       30
+      ],
+      [
+       40,
+       50
+      ],
+      [
+       50,
+       40
+      ],
+      [
+       60,
+       40
+      ],
+      [
+       70,
+       70
+      ],
+      [
+       80,
+       60
+      ],
+      [
+       90,
+       70
+      ],
+      [
+       100,
+       60
+      ]
+     ],
+     "xmin": 0,
+     "xmax": 100,
+     "xnum": 10,
+     "ymin": 0,
+     "ymax": 80,
+     "ynum": 8,
+     "xlabel": "Quãng đường (km)",
+     "ylabel": "Số đơn đã giao"
+    },
+    "ta": {
+     "kind": "table",
+     "sort": true,
+     "title": "Mười gian hàng tại một hội chợ sách",
+     "head": [
+      "Gian",
+      "Khu",
+      "Lượt ghé",
+      "Số đơn",
+      "Doanh thu (triệu)",
+      "Phí thuê (triệu)"
+     ],
+     "rows": [
+      [
+       "G01",
+       "Trong nhà",
+       "500",
+       "100",
+       "18",
+       "6"
+      ],
+      [
+       "G02",
+       "Trong nhà",
+       "800",
+       "120",
+       "30",
+       "10"
+      ],
+      [
+       "G03",
+       "Trong nhà",
+       "400",
+       "100",
+       "14",
+       "5"
+      ],
+      [
+       "G04",
+       "Trong nhà",
+       "600",
+       "90",
+       "27",
+       "8"
+      ],
+      [
+       "G05",
+       "Trong nhà",
+       "700",
+       "210",
+       "35",
+       "12"
+      ],
+      [
+       "G06",
+       "Ngoài trời",
+       "900",
+       "135",
+       "24",
+       "6"
+      ],
+      [
+       "G07",
+       "Ngoài trời",
+       "450",
+       "90",
+       "15",
+       "3"
+      ],
+      [
+       "G08",
+       "Ngoài trời",
+       "1000",
+       "220",
+       "33",
+       "9"
+      ],
+      [
+       "G09",
+       "Ngoài trời",
+       "300",
+       "60",
+       "12",
+       "4"
+      ],
+      [
+       "G10",
+       "Ngoài trời",
+       "650",
+       "104",
+       "22",
+       "5"
+      ]
+     ],
+     "note": "Số liệu tính cho cả đợt hội chợ."
+    },
+    "ms": {
+     "kind": "tabs",
+     "tabs": [
+      {
+       "name": "Yêu cầu của chị Thu",
+       "paras": [
+        "Công ty cần in 3.000 cuốn cẩm nang và bắt buộc dùng giấy tái chế.",
+        "Hàng phải đến tay công ty trong tối đa 6 ngày làm việc, tính cả thời gian in thử."
+       ]
+      },
+      {
+       "name": "Báo giá các xưởng",
+       "head": [
+        "Xưởng",
+        "Giá mỗi cuốn (nghìn)",
+        "Phí thiết lập (nghìn)",
+        "Công suất (cuốn/ngày)",
+        "Phụ phí giấy tái chế (nghìn/cuốn)"
+       ],
+       "rows": [
+        [
+         "An",
+         "8",
+         "1.500",
+         "800",
+         "1"
+        ],
+        [
+         "Bình",
+         "9",
+         "0",
+         "600",
+         "0"
+        ],
+        [
+         "Cường",
+         "7",
+         "3.000",
+         "500",
+         "1,5"
+        ],
+        [
+         "Dũng",
+         "8,5",
+         "900",
+         "600",
+         "Không cung cấp"
+        ]
+       ],
+       "note": "Giá mỗi cuốn chưa gồm phụ phí giấy tái chế."
+      },
+      {
+       "name": "Ghi chú đặt in",
+       "paras": [
+        "Đơn từ 2.500 cuốn: xưởng An và Cường giảm 10% giá mỗi cuốn, không giảm phụ phí giấy và phí thiết lập.",
+        "Xưởng nào cũng cần 1 ngày làm việc để in thử trước khi in hàng loạt. Hàng được giao ngay trong ngày in xong."
+       ]
+      }
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "DI1",
+     "type": "ds",
+     "kho": 2,
+     "chude": "DS · Tỉ trọng hai loại hộp",
+     "stem": "Một kho chỉ chứa hộp loại A và hộp loại B. Số hộp loại A chiếm bao nhiêu phần trăm tổng số hộp?",
+     "s1": "Số hộp loại A bằng 2/3 số hộp loại B.",
+     "s2": "Số hộp loại B nhiều hơn số hộp loại A đúng 50%.",
+     "answer": "D",
+     "explain": "(1): A : B = 2 : 3 nên A chiếm 40%. (2): B = 1,5A, cũng ra 40%. Mỗi dữ kiện đều đủ. Chọn D."
+    },
+    {
+     "id": "DI2",
+     "type": "blanks",
+     "kho": 2,
+     "data": "ln",
+     "chude": "Đọc biểu đồ · Đường",
+     "stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Từ T1 đến T6, tỉ trọng đơn đặt trên mạng trong tổng số đơn tăng ___ điểm phần trăm.",
+       "options": [
+        "15",
+        "20",
+        "25",
+        "140"
+       ],
+       "answer": "25"
+      },
+      {
+       "label": "Nếu sau T6 mỗi đường tiếp tục đổi với mức trung bình hằng tháng của giai đoạn T1–T6, tháng đầu tiên đơn trên mạng ít nhất gấp đôi đơn tại quầy là ___.",
+       "options": [
+        "T9",
+        "T10",
+        "T11",
+        "T12"
+       ],
+       "answer": "T11"
+      }
+     ],
+     "explain": "T1: 200/800 = 25%; T6: 480/960 = 50%. Trung bình mỗi tháng trên mạng +56, tại quầy −24. 480 + 56k ≥ 2(480 − 24k) khi k ≥ 4,6, nên k = 5, tức T11."
+    },
+    {
+     "id": "DI3",
+     "type": "twopart",
+     "kho": 2,
+     "chude": "Two-part · Thuê xe với chi phí thấp nhất",
+     "stem": "Một công ty cần thuê xe chở 200 người trong một chuyến. Xe 45 chỗ giá 2,7 triệu đồng, xe 16 chỗ giá 1,2 triệu đồng; số chỗ nêu trên đều dành cho hành khách.\n\nChọn số xe mỗi loại để chở hết 200 người với tổng tiền thuê thấp nhất.",
+     "cols": [
+      "Xe 45 chỗ",
+      "Xe 16 chỗ"
+     ],
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+     ],
+     "answer": [
+      "4",
+      "2"
+     ],
+     "explain": "4 xe lớn và 2 xe nhỏ chở 212 người, giá 13,2 triệu. Các phương án khác: 5 xe lớn 13,5; 2 lớn + 7 nhỏ 13,8; 3 lớn + 5 nhỏ 14,1."
+    },
+    {
+     "id": "DI4",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Phương trình nghiệm nguyên",
+     "stem": "Lan mua hai loại vở, giá 7 nghìn đồng và 11 nghìn đồng một quyển, mỗi loại ít nhất một quyển. Lan đã mua bao nhiêu quyển loại 11 nghìn đồng?",
+     "s1": "Lan trả tổng cộng 150 nghìn đồng.",
+     "s2": "Lan mua tổng cộng 18 quyển vở.",
+     "answer": "C",
+     "explain": "(1): 7a + 11b = 150 có hai nghiệm (12; 6) và (1; 13), không đủ. (2): không biết cách chia, không đủ. Gộp: chỉ (12; 6). Chọn C."
+    },
+    {
+     "id": "DI5",
+     "type": "tf",
+     "kho": 3,
+     "data": "ta",
+     "chude": "Phân tích bảng",
+     "stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+     "statements": [
+      "Trung vị của tỉ số giữa số đơn và lượt ghé ở mười gian lớn hơn 18%.",
+      "Gian có doanh thu trung bình mỗi đơn cao nhất cũng là gian có hiệu doanh thu trừ phí thuê lớn nhất.",
+      "Có đúng bốn gian đạt doanh thu từ 3,5 lần phí thuê trở lên."
+     ],
+     "answer": [
+      "D",
+      "S",
+      "D"
+     ],
+     "explain": "(a) Trung vị là 20%. (b) Doanh thu mỗi đơn cao nhất là G04 (0,30 triệu), hiệu lớn nhất là G08 (24 triệu). (c) G06, G07, G08, G10."
+    },
+    {
+     "id": "DI6",
+     "type": "mc",
+     "kho": 3,
+     "data": "ms",
+     "chude": "Multi-source · Chi phí đặt in",
+     "stem": "Chọn xưởng đáp ứng mọi yêu cầu với chi phí thấp nhất thì công ty phải trả bao nhiêu?",
+     "choices": [
+      "23,1 triệu đồng",
+      "25,5 triệu đồng",
+      "26,1 triệu đồng",
+      "26,4 triệu đồng",
+      "27,0 triệu đồng"
+     ],
+     "answer": "C",
+     "explain": "Cường mất 6 + 1 = 7 ngày, Dũng không có giấy tái chế. An: 3.000 · (7,2 + 1) + 1.500 = 26.100 nghìn; Bình: 27.000 nghìn. Chọn 26,1 triệu."
+    },
+    {
+     "id": "DI7",
+     "type": "tf",
+     "kho": 3,
+     "data": "ms",
+     "chude": "Multi-source · Thay đổi điều kiện",
+     "stem": "Các nguồn có cho thấy mỗi nhận định sau là đúng không? Chọn **Có** hoặc **Không**.",
+     "labels": [
+      "Có",
+      "Không"
+     ],
+     "statements": [
+      "Nếu hạn nhận hàng nới thành 7 ngày làm việc, An vẫn là lựa chọn rẻ nhất đáp ứng yêu cầu.",
+      "Nếu chỉ đặt 2.400 cuốn, An vẫn là lựa chọn rẻ nhất đáp ứng yêu cầu.",
+      "Nếu không còn bắt buộc giấy tái chế, số tiền trả cho An giảm đúng 10%."
+     ],
+     "answer": [
+      "D",
+      "S",
+      "S"
+     ],
+     "explain": "(a) Cường thành hợp lệ nhưng tốn 26,4 > 26,1 triệu. (b) Không còn giảm giá: An 23,1; Bình 21,6 triệu. (c) Giảm 3 triệu trên 26,1 triệu, khoảng 11,5%."
+    },
+    {
+     "id": "DI8",
+     "type": "blanks",
+     "kho": 3,
+     "data": "sc",
+     "chude": "Đọc biểu đồ · Phân tán",
+     "stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Số xe giao được trung bình ít nhất một đơn trên mỗi km là ___.",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "answer": "3"
+      },
+      {
+       "label": "Tính gộp (tổng số đơn chia tổng số km), số đơn mỗi km của các xe chạy trên 50 km thấp hơn của các xe còn lại khoảng ___.",
+       "options": [
+        "11%",
+        "14%",
+        "16%",
+        "19%"
+       ],
+       "answer": "16%"
+      }
+     ],
+     "explain": "Ba xe (30;30), (40;50), (70;70). Xe trên 50 km: 300/400 = 0,75; còn lại: 160/180 ≈ 0,889; 0,75/0,889 ≈ 0,844, thấp hơn khoảng 16%."
+    },
+    {
+     "id": "DI9",
+     "type": "twopart",
+     "kho": 3,
+     "chude": "Two-part · Suy luận điều kiện",
+     "stem": "Tại một cuộc thi viết, mọi bài được trao giải đều đã qua vòng sơ khảo. Mọi bài qua sơ khảo đều được nộp đúng hạn hoặc được gia hạn. Bài Y được trao giải nhưng không nộp đúng hạn.\n\nChọn một phát biểu chắc chắn đúng và một phát biểu chắc chắn sai.",
+     "cols": [
+      "Chắc chắn đúng",
+      "Chắc chắn sai"
+     ],
+     "options": [
+      "Bài Y đã được ban tổ chức đồng ý cho gia hạn.",
+      "Bài Y đã không vượt qua được vòng sơ khảo.",
+      "Mọi bài được gia hạn đều đã qua vòng sơ khảo.",
+      "Mọi bài nộp đúng hạn đều đã được trao giải.",
+      "Có bài qua sơ khảo nhưng không được trao giải.",
+      "Bài không được trao giải đều đã nộp trễ hạn."
+     ],
+     "answer": [
+      "Bài Y đã được ban tổ chức đồng ý cho gia hạn.",
+      "Bài Y đã không vượt qua được vòng sơ khảo."
+     ],
+     "explain": "Y được giải nên đã qua sơ khảo; không đúng hạn nên phải được gia hạn. Bốn phát biểu còn lại chưa xác định được."
+    },
+    {
+     "id": "DI10",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Số dư khi chia cho 6",
+     "stem": "n là số nguyên dương. Số dư khi chia n cho 6 là bao nhiêu?",
+     "s1": "n chia cho 2 dư 1.",
+     "s2": "n² chia cho 3 dư 1.",
+     "answer": "E",
+     "explain": "(1): dư 1, 3 hoặc 5. (2): n không chia hết cho 3, dư 1, 2, 4 hoặc 5. Gộp vẫn còn 1 và 5. Chọn E."
+    }
+   ]
+  }
+ ]
+}
