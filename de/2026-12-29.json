@@ -1,0 +1,878 @@
+{
+ "id": "2026-12-29",
+ "so": 14,
+ "ngay": "29/12/2026",
+ "sections": [
+  {
+   "key": "Q",
+   "ten": "Toán",
+   "ten_en": "Quantitative",
+   "phut": 24,
+   "ghichu": "11 câu Problem Solving, 24 phút, không dùng máy tính. Chỉ số học và đại số.",
+   "items": [
+    {
+     "id": "Q1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Giá trung bình khi doanh số tăng",
+     "stem": "So với tháng trước, tháng này một cửa hàng bán được số sản phẩm nhiều hơn 25% nhưng tổng doanh thu chỉ tăng 5%. Giá bán trung bình của mỗi sản phẩm đã giảm bao nhiêu phần trăm?",
+     "choices": [
+      "16%",
+      "19%",
+      "20%",
+      "21%",
+      "25%"
+     ],
+     "answer": "A",
+     "explain": "Giá trung bình mới bằng 1,05 / 1,25 = 0,84 giá cũ, tức giảm 16%. Lấy 25% trừ 5% ra 20% là sai."
+    },
+    {
+     "id": "Q2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Điểm thi có câu sai bị trừ",
+     "stem": "Một bài thi có 30 câu: mỗi câu đúng được 4 điểm, mỗi câu sai bị trừ 1 điểm, câu bỏ trống được 0 điểm. Hà bỏ trống 4 câu và được 89 điểm. Hà trả lời đúng bao nhiêu câu?",
+     "choices": [
+      "19",
+      "20",
+      "21",
+      "22",
+      "23"
+     ],
+     "answer": "E",
+     "explain": "Hà trả lời 26 câu. Gọi c là số câu đúng: 4c − (26 − c) = 89 nên 5c = 115, c = 23."
+    },
+    {
+     "id": "Q3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Chu kỳ chớp đèn",
+     "stem": "Ba đèn chớp đều đặn theo chu kỳ lần lượt là 12 giây, 18 giây và 30 giây, và cùng chớp ở thời điểm 0. Trong 3.600 giây tiếp theo (tính cả giây thứ 3.600), có bao nhiêu thời điểm mà hai đèn đầu cùng chớp nhưng đèn thứ ba không chớp?",
+     "choices": [
+      "64",
+      "72",
+      "80",
+      "90",
+      "100"
+     ],
+     "answer": "C",
+     "explain": "Hai đèn đầu cùng chớp mỗi 36 giây: 100 lần. Cả ba cùng chớp mỗi 180 giây: 20 lần. Còn 80."
+    },
+    {
+     "id": "Q4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Chọn nhóm có cả nam và nữ",
+     "stem": "Từ 5 nam và 4 nữ cần chọn một nhóm 3 người, trong đó có ít nhất một nam và ít nhất một nữ. Có bao nhiêu cách chọn?",
+     "choices": [
+      "40",
+      "60",
+      "64",
+      "70",
+      "74"
+     ],
+     "answer": "D",
+     "explain": "Tổng C(9,3) = 84, bỏ nhóm toàn nam (10) và toàn nữ (4), còn 70."
+    },
+    {
+     "id": "Q5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Dãy truy hồi dạng phân thức",
+     "stem": "Dãy số được cho bởi a₁ = 2 và aₙ₊₁ = aₙ / (1 + aₙ) với mọi số nguyên dương n. Giá trị của a₁₀ là bao nhiêu?",
+     "choices": [
+      "2/21",
+      "1/10",
+      "2/19",
+      "1/9",
+      "2/17"
+     ],
+     "answer": "C",
+     "explain": "Lấy nghịch đảo: 1/aₙ₊₁ = 1/aₙ + 1. Vậy 1/a₁₀ = 1/2 + 9 = 19/2, a₁₀ = 2/19."
+    },
+    {
+     "id": "Q6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Số nhỏ nhất theo điều kiện lũy thừa",
+     "stem": "n là số nguyên dương sao cho n² chia hết cho 72 và n³ chia hết cho 500. Giá trị nhỏ nhất của n là bao nhiêu?",
+     "choices": [
+      "60",
+      "90",
+      "120",
+      "180",
+      "360"
+     ],
+     "answer": "A",
+     "explain": "72 = 2³·3² nên n chia hết cho 2²·3. 500 = 2²·5³ nên n chia hết cho 2·5. Vậy n nhỏ nhất là 2²·3·5 = 60."
+    },
+    {
+     "id": "Q7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Lương trung bình khi tuyển thêm",
+     "stem": "Một công ty chỉ có quản lý, lương mỗi người 30 triệu đồng, và nhân viên, lương mỗi người 15 triệu đồng. Lương trung bình toàn công ty là 18 triệu đồng. Sau khi tuyển thêm 10 nhân viên cùng mức lương trên, lương trung bình còn 17,5 triệu đồng. Công ty có bao nhiêu quản lý?",
+     "choices": [
+      "6",
+      "8",
+      "9",
+      "10",
+      "12"
+     ],
+     "answer": "D",
+     "explain": "Từ trung bình 18: số nhân viên gấp 4 số quản lý m. Sau đó (90m + 150) / (5m + 10) = 17,5 nên m = 10."
+    },
+    {
+     "id": "Q8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Làm chung theo từng cặp",
+     "stem": "An và Bình cùng làm thì xong một công việc trong 10 ngày, Bình và Chi mất 15 ngày, Chi và An mất 18 ngày. Cả ba cùng làm trong 3 ngày, sau đó Bình nghỉ và hai người còn lại làm tiếp đến khi xong. Từ lúc bắt đầu, công việc kéo dài bao nhiêu ngày?",
+     "choices": [
+      "12",
+      "15",
+      "16",
+      "18",
+      "21"
+     ],
+     "answer": "B",
+     "explain": "Cộng ba cặp: năng suất cả ba là 1/9. Sau 3 ngày còn 2/3 việc. An và Chi làm 1/18 mỗi ngày nên cần 12 ngày. Tổng 15 ngày."
+    },
+    {
+     "id": "Q9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Xác suất tích chia hết cho 4",
+     "stem": "Chọn ngẫu nhiên hai số khác nhau trong các số nguyên từ 1 đến 20. Xác suất để tích của hai số chia hết cho 4 là bao nhiêu?",
+     "choices": [
+      "1/4",
+      "7/19",
+      "1/2",
+      "23/38",
+      "29/38"
+     ],
+     "answer": "C",
+     "explain": "Tích không chia hết cho 4 khi cả hai lẻ: C(10,2) = 45, hoặc một lẻ và một số chia 4 dư 2: 10·5 = 50. Xác suất cần tìm là 1 − 95/190 = 1/2."
+    },
+    {
+     "id": "Q10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đếm số có ràng buộc chữ số",
+     "stem": "Có bao nhiêu số có bốn chữ số đôi một khác nhau mà chữ số hàng nghìn lớn hơn chữ số hàng đơn vị đúng 2 đơn vị?",
+     "choices": [
+      "224",
+      "336",
+      "392",
+      "432",
+      "448"
+     ],
+     "answer": "E",
+     "explain": "Cặp (hàng nghìn, hàng đơn vị) từ (2, 0) đến (9, 7): 8 cặp. Hai chữ số giữa chọn có thứ tự từ 8 chữ số còn lại: 56 cách. Tổng 448."
+    },
+    {
+     "id": "Q11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Tham số để hai nghiệm nguyên dương",
+     "stem": "Phương trình x² − kx + 2k = 0, với k là hằng số, có hai nghiệm (có thể trùng nhau) đều là số nguyên dương. Tổng tất cả các giá trị có thể của k là bao nhiêu?",
+     "choices": [
+      "16",
+      "17",
+      "18",
+      "25",
+      "26"
+     ],
+     "answer": "B",
+     "explain": "Gọi hai nghiệm r, s: rs = 2(r + s) nên (r − 2)(s − 2) = 4. Nghiệm dương: (3; 6) và (4; 4), cho k = 9 hoặc 8. Tổng 17."
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "ten": "Verbal",
+   "ten_en": "Verbal",
+   "phut": 22,
+   "ghichu": "11 câu, 22 phút: Lập luận (CR) và Đọc hiểu (RC).",
+   "passages": {
+    "p1": [
+     "(1) Vì sao bầu trời đêm lại tối? Câu hỏi nghe như của trẻ con, nhưng từng làm nhiều nhà thiên văn bối rối. Hãy giả sử vũ trụ rộng vô hạn, tồn tại từ vô tận, đứng yên và rải đều các ngôi sao. Khi đó, nhìn theo bất cứ hướng nào, đường ngắm của ta sớm muộn cũng chạm vào bề mặt một ngôi sao. Sao ở xa tuy mờ hơn, nhưng số sao trong mỗi lớp không gian lại tăng đúng theo tỉ lệ bù cho sự mờ đi ấy. Kết quả là cả bầu trời lẽ ra phải sáng chói như mặt Mặt Trời.",
+     "(2) Một lời giải từng được đưa ra là bụi và khí giữa các vì sao đã chặn bớt ánh sáng. Thoạt nghe điều này hợp lý, vì ta quả thật thấy những đám mây tối che khuất từng mảng Ngân Hà. Nhưng trong một vũ trụ tồn tại từ vô tận, lớp bụi ấy hấp thụ ánh sáng mãi thì phải nóng dần lên, cho đến khi tự phát ra năng lượng nhiều bằng lượng nhận vào. Tấm màn che khi đó sẽ sáng không kém gì những ngôi sao mà nó che.",
+     "(3) Lời giải được chấp nhận ngày nay bác bỏ chính các giả định ban đầu, trước hết là tuổi vô hạn. Vũ trụ mà ta biết có tuổi hữu hạn, nên ánh sáng từ những vùng quá xa chưa đủ thời gian để đến nơi. Đường ngắm của ta phần lớn kết thúc trước khi gặp được một ngôi sao. Vũ trụ giãn nở cũng góp phần: ánh sáng từ nguồn xa bị kéo dài bước sóng và mất bớt năng lượng. Tuy vậy, các tính toán cho thấy trong hai yếu tố, tuổi hữu hạn mới là yếu tố đóng vai trò lớn hơn nhiều, trái với cách trình bày của không ít sách phổ thông vốn chỉ nhắc đến sự giãn nở.",
+     "(4) Điều đáng chú ý là một quan sát mà ai cũng làm được bằng mắt thường lại mang thông tin về toàn thể vũ trụ. Bóng tối ban đêm tự nó không chứng minh rằng vũ trụ có khởi đầu, bởi một vũ trụ già vô hạn nhưng có sao phân bố theo kiểu đặc biệt, ngày càng thưa khi ra xa, cũng có thể tối. Song nó cho biết ít nhất một trong những giả định tưởng như hiển nhiên kia phải sai."
+    ]
+   },
+   "items": [
+    {
+     "id": "V1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Giả định",
+     "stem": "Một công ty chuyển phát thấy nhiều kiện hàng bị trả về vì người nhận vắng nhà. Công ty sẽ nhắn tin báo trước giờ giao một tiếng và cho rằng nhờ đó tỉ lệ hàng bị trả về sẽ giảm.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Các công ty chuyển phát khác trong vùng chưa nhắn tin báo trước cho khách.",
+      "Phần lớn kiện hàng của công ty được giao cho khách trong giờ hành chính.",
+      "Ít nhất một số người nhận sẽ kịp thu xếp để có người nhận khi được báo.",
+      "Chi phí nhắn tin thấp hơn chi phí mà công ty phải chịu để giao lại hàng.",
+      "Mọi người nhận đều đọc tin nhắn của công ty ngay khi tin vừa được gửi đến."
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Nhắn tin báo trước sẽ giảm hàng bị trả về.",
+      "lohong": "Biết trước giờ giao chỉ có ích nếu người nhận làm được gì đó với thông tin ấy.",
+      "dapan": "(C). Phủ định (C): không ai thu xếp được thì tin nhắn vô tác dụng. (E) quá mạnh, không cần tất cả đều đọc."
+     }
+    },
+    {
+     "id": "V2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Nghịch lý",
+     "stem": "Thành phố N mở thêm một làn cho ô tô trên cây cầu thường xuyên ùn tắc. Một năm sau, thời gian qua cầu vào giờ cao điểm vẫn dài như trước, dù dân số thành phố hầu như không đổi.\n\nĐiều nào sau đây giải thích rõ nhất hiện tượng trên?",
+     "choices": [
+      "Nhiều người trước đây đi đường vòng hoặc đi xe buýt nay lái ô tô qua cầu.",
+      "Chi phí xây làn mới cao hơn nhiều so với dự toán ban đầu của thành phố.",
+      "Vào giờ thấp điểm, ô tô nay qua cầu nhanh hơn so với trước khi mở làn.",
+      "Phần lớn người dân thành phố ủng hộ việc mở thêm làn xe trên cây cầu.",
+      "Một cây cầu khác của thành phố gần đây cũng thường ùn tắc vào giờ cao điểm."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Giải thích nghịch lý.",
+      "ketluan": "Thêm làn nhưng thời gian qua cầu không giảm, dân số không đổi.",
+      "lohong": "Cần một nguồn xe mới lấp đầy phần sức chứa tăng thêm.",
+      "dapan": "(A). Dân số không đổi nhưng lượng ô tô qua cầu vẫn tăng do người ta đổi đường, đổi phương tiện. (C) nói về giờ thấp điểm."
+     }
+    },
+    {
+     "id": "V3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Ý chính",
+     "stem": "Ý chính của bài là gì?",
+     "choices": [
+      "Chứng minh rằng bụi giữa các vì sao là nguyên nhân chính làm trời đêm tối.",
+      "So sánh đóng góp của sự giãn nở và tuổi vũ trụ vào độ sáng của các ngôi sao.",
+      "Khẳng định rằng bóng tối ban đêm đủ để chứng minh vũ trụ có một khởi đầu.",
+      "Cho thấy câu hỏi vì sao trời đêm tối buộc ta xét lại các giả định về vũ trụ.",
+      "Phê phán các sách phổ thông vì đã trình bày sai nhiều kiến thức thiên văn."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Ý chính.",
+      "ketluan": "Bóng tối ban đêm cho thấy ít nhất một giả định về vũ trụ phải sai.",
+      "lohong": "Các đáp án nhiễu chỉ nắm một đoạn hoặc nói quá.",
+      "dapan": "(D). Đoạn 1 nêu nghịch lý, đoạn 2 loại một lời giải, đoạn 3 và 4 chỉ ra giả định sai. (C) trái với đoạn 4."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Chi tiết",
+     "stem": "Theo bài, vì sao bụi giữa các vì sao không giải quyết được câu hỏi?",
+     "choices": [
+      "Bụi chỉ che được một số mảng của Ngân Hà chứ không thể che kín cả bầu trời.",
+      "Bụi hấp thụ ánh sáng lâu dài sẽ nóng lên và tự phát sáng mạnh tương ứng.",
+      "Bụi phân bố ngày càng thưa khi ra xa nên không chặn được sao ở rất xa.",
+      "Bụi làm ánh sáng bị kéo dài bước sóng nhưng không làm nó mất năng lượng.",
+      "Bụi chưa tồn tại đủ lâu để hấp thụ ánh sáng đến từ những vùng quá xa."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Chi tiết.",
+      "ketluan": "Trong vũ trụ già vô hạn, bụi sẽ phát ra nhiều năng lượng bằng lượng hấp thụ.",
+      "lohong": "(A) là điều có thật nhưng không phải lý do bài nêu.",
+      "dapan": "(B), theo đoạn 2."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Suy luận",
+     "stem": "Từ bài có thể suy ra điều nào sau đây?",
+     "choices": [
+      "Một vũ trụ không giãn nở thì bầu trời đêm của nó phải sáng như Mặt Trời.",
+      "Một vũ trụ có tuổi hữu hạn thì không thể chứa vô hạn các ngôi sao.",
+      "Lời giải bằng bụi sẽ đúng nếu bụi hấp thụ được nhiều ánh sáng hơn.",
+      "Các sao xa nhất trong vũ trụ đã ngừng phát sáng từ trước đây rất lâu.",
+      "Trời đêm vẫn có thể tối ngay cả khi vũ trụ không hề giãn nở."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Suy luận.",
+      "ketluan": "Tuổi hữu hạn là yếu tố lớn hơn nhiều; sự giãn nở chỉ góp phần.",
+      "lohong": "(A) coi sự giãn nở là điều kiện cần, trong khi bài nói ngược lại.",
+      "dapan": "(E). Đoạn 3 và 4: chỉ riêng tuổi hữu hạn hoặc sao thưa dần cũng có thể làm trời tối. (B) không có cơ sở."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Thái độ",
+     "stem": "Thái độ của tác giả đối với cách trình bày của nhiều sách phổ thông được nhắc ở đoạn 3 là gì?",
+     "choices": [
+      "Cho là thiếu cân đối, vì bỏ qua yếu tố quan trọng hơn trong hai yếu tố.",
+      "Cho là sai hoàn toàn, vì sự giãn nở không ảnh hưởng gì đến độ sáng trời.",
+      "Tán thành có dè dặt, vì sự giãn nở vẫn là nguyên nhân lớn nhất làm tối.",
+      "Thông cảm, vì tuổi của vũ trụ là điều đến nay chưa thể tính toán được.",
+      "Trung lập, vì hai cách giải thích có bằng chứng ủng hộ mạnh ngang nhau."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Thái độ, giọng điệu.",
+      "ketluan": "Sách chỉ nhắc sự giãn nở là bỏ sót yếu tố chính.",
+      "lohong": "(B) quá mạnh: tác giả vẫn nói sự giãn nở góp phần.",
+      "dapan": "(A)."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Giả định",
+     "stem": "Trong một trường, học sinh tự nguyện đăng ký lớp cờ vua có điểm toán cuối năm cao hơn hẳn các bạn còn lại, trong khi điểm toán đầu năm của hai nhóm ngang nhau. Hiệu trưởng kết luận rằng học cờ vua giúp cải thiện kết quả môn toán.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Môn cờ vua rèn được nhiều kỹ năng tư duy hơn mọi môn ngoại khóa khác.",
+      "Học sinh giỏi toán từ đầu năm thường không đăng ký vào lớp học cờ vua.",
+      "Đề thi toán cuối năm của trường không khó hơn đề thi toán hồi đầu năm học.",
+      "Hai nhóm không khác nhau về việc học thêm toán phát sinh trong năm học.",
+      "Mọi học sinh trong lớp cờ vua đều tiến bộ về môn toán vào cuối năm học."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Cờ vua giúp điểm toán tốt hơn.",
+      "lohong": "Điểm đầu năm ngang nhau chưa loại được yếu tố khác xuất hiện trong năm và đi kèm với việc đăng ký cờ vua.",
+      "dapan": "(D). Phủ định (D): nhóm cờ vua học thêm toán nhiều hơn trong năm thì kết luận sụp. (C) không cần vì hai nhóm thi cùng đề."
+     }
+    },
+    {
+     "id": "V8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Kết luận chính",
+     "stem": "Nhiều người khen quỹ V vì hồ sơ xin tài trợ được duyệt chỉ sau hai tuần. Duyệt nhanh quả là giúp người nộp đơn đỡ phải chờ. Nhưng một quỹ được lập ra để tài trợ dự án tốt, mà hai tuần không đủ để thẩm định một dự án. Vì vậy, chưa nên coi tốc độ ấy là ưu điểm của quỹ.\n\nCâu nào sau đây nêu đúng nhất kết luận chính của lập luận?",
+     "choices": [
+      "Duyệt hồ sơ nhanh giúp người xin tài trợ của quỹ V đỡ phải chờ đợi lâu.",
+      "Việc quỹ V duyệt nhanh chưa đáng được xem là một điểm mạnh của quỹ này.",
+      "Hai tuần là khoảng thời gian không đủ để thẩm định kỹ lưỡng một dự án.",
+      "Mục đích của một quỹ tài trợ là chọn ra và cấp vốn cho những dự án tốt.",
+      "Quỹ V nên kéo dài thời hạn xét duyệt hồ sơ xin tài trợ lên hơn hai tuần."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Kết luận chính.",
+      "ketluan": "Chưa nên coi duyệt nhanh là ưu điểm.",
+      "lohong": "Cần tách kết luận khỏi tiền đề, nhượng bộ và đề xuất không được nêu.",
+      "dapan": "(B). (C) và (D) là tiền đề; (A) là ý nhượng bộ; (E) đi xa hơn điều người viết nói."
+     }
+    },
+    {
+     "id": "V9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Hoàn thành lập luận",
+     "stem": "Một nhà hàng thấy những món được nhân viên phục vụ giới thiệu bán chạy hơn hẳn các món khác. Tuy vậy, chưa thể nói lời giới thiệu làm món bán chạy, vì ______.\n\nCụm nào hoàn thành lập luận trên hợp lý nhất?",
+     "choices": [
+      "khách được giới thiệu món thường ngồi lại ở nhà hàng lâu hơn khách khác",
+      "một số nhân viên giới thiệu món khéo hơn hẳn những người còn lại",
+      "nhân viên được dặn chỉ giới thiệu những món vốn đã được khách gọi nhiều",
+      "các món được giới thiệu đem lại cho nhà hàng mức lãi cao hơn món khác",
+      "nhiều khách vẫn gọi món khác dù đã nghe nhân viên giới thiệu từ trước"
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Hoàn thành lập luận (nhân quả).",
+      "ketluan": "Chưa thể nói lời giới thiệu làm món bán chạy.",
+      "lohong": "Quan hệ có thể ngược: món bán chạy nên mới được giới thiệu.",
+      "dapan": "(C). (E) không phủ nhận việc lời giới thiệu làm tăng số người gọi."
+     }
+    },
+    {
+     "id": "V10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Làm yếu (nhân quả)",
+     "stem": "Một khảo sát cho thấy các hộ lắp đồng hồ nước thông minh dùng ít nước hơn 15% so với các hộ còn lại trong cùng phường. Từ đó, công ty cấp nước kết luận rằng đồng hồ thông minh khiến người dân tiết kiệm nước.\n\nĐiều nào sau đây làm yếu kết luận trên nhiều nhất?",
+     "choices": [
+      "Một số hộ đã lắp đồng hồ hiếm khi mở ứng dụng để xem lượng nước dùng.",
+      "Đồng hồ thông minh có giá cao hơn đáng kể so với đồng hồ cơ thông thường.",
+      "Lượng nước dùng của cả phường năm nay hầu như không đổi so với năm ngoái.",
+      "Trước khi lắp, các hộ ấy vốn đã dùng ít nước hơn hàng xóm khoảng 15%.",
+      "Ở một phường khác, nhiều hộ muốn lắp đồng hồ mà chưa được đáp ứng."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Làm yếu quan hệ nhân quả.",
+      "ketluan": "Đồng hồ thông minh làm hộ dân tiết kiệm nước.",
+      "lohong": "Hộ chọn lắp có thể khác hộ còn lại từ trước.",
+      "dapan": "(D): chênh lệch đã có sẵn. (C) không đủ vì số hộ lắp có thể quá ít để đổi tổng của phường."
+     }
+    },
+    {
+     "id": "V11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Đánh giá kế hoạch",
+     "stem": "Một rạp hát thường còn nhiều ghế trống vào tối thứ Ba. Rạp định bán vé tối thứ Ba với nửa giá để tăng tổng doanh thu bán vé hằng tuần.\n\nThông tin nào cần biết nhất để đánh giá kế hoạch này?",
+     "choices": [
+      "Liệu người mua vé giá rẻ có phải chủ yếu là khách vốn sẽ đi tối khác không?",
+      "Liệu chi phí điện và nhân công của một đêm diễn có đổi khi đông khách không?",
+      "Liệu các rạp khác trong thành phố có giảm giá vé vào tối thứ Ba hay không?",
+      "Liệu khán giả xem tối thứ Ba có đánh giá vở diễn cao như tối khác không?",
+      "Liệu rạp có đủ ghế cho mọi người muốn mua vé nửa giá tối thứ Ba không?"
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Đánh giá kế hoạch.",
+      "ketluan": "Bán nửa giá tối thứ Ba sẽ tăng doanh thu vé cả tuần.",
+      "lohong": "Khách có thể chỉ chuyển từ suất nguyên giá sang suất nửa giá.",
+      "dapan": "(A). Nếu đúng vậy, doanh thu tuần giảm. (B) liên quan đến chi phí, không phải doanh thu."
+     }
+    }
+   ]
+  },
+  {
+   "key": "DI",
+   "ten": "Data Insights",
+   "ten_en": "Data Insights",
+   "phut": 23,
+   "ghichu": "10 câu, 23 phút. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+   "data": {
+    "b": {
+     "kind": "bars",
+     "title": "Số lượt mượn sách mỗi tháng tại một thư viện",
+     "bars": [
+      [
+       "T1",
+       120
+      ],
+      [
+       "T2",
+       150
+      ],
+      [
+       "T3",
+       180
+      ],
+      [
+       "T4",
+       135
+      ],
+      [
+       "T5",
+       162
+      ],
+      [
+       "T6",
+       243
+      ]
+     ],
+     "unit": ""
+    },
+    "ta": {
+     "kind": "table",
+     "sort": true,
+     "title": "Mười lớp ngoại khóa của một trung tâm",
+     "head": [
+      "Lớp",
+      "Ca",
+      "Ghi danh",
+      "Hoàn thành",
+      "Học phí/người (nghìn)",
+      "Chi phí mở lớp (triệu)"
+     ],
+     "rows": [
+      [
+       "L01",
+       "Sáng",
+       "40",
+       "32",
+       "600",
+       "15"
+      ],
+      [
+       "L02",
+       "Sáng",
+       "25",
+       "22",
+       "900",
+       "12"
+      ],
+      [
+       "L03",
+       "Sáng",
+       "50",
+       "35",
+       "500",
+       "18"
+      ],
+      [
+       "L04",
+       "Chiều",
+       "30",
+       "27",
+       "800",
+       "14"
+      ],
+      [
+       "L05",
+       "Chiều",
+       "45",
+       "36",
+       "700",
+       "20"
+      ],
+      [
+       "L06",
+       "Chiều",
+       "20",
+       "17",
+       "1.200",
+       "13"
+      ],
+      [
+       "L07",
+       "Tối",
+       "60",
+       "42",
+       "450",
+       "19"
+      ],
+      [
+       "L08",
+       "Tối",
+       "35",
+       "28",
+       "1.000",
+       "22"
+      ],
+      [
+       "L09",
+       "Tối",
+       "32",
+       "24",
+       "750",
+       "16"
+      ],
+      [
+       "L10",
+       "Tối",
+       "28",
+       "21",
+       "850",
+       "17"
+      ]
+     ],
+     "note": "Mọi người ghi danh đều đóng đủ học phí."
+    },
+    "ms": {
+     "kind": "tabs",
+     "tabs": [
+      {
+       "name": "Thư của anh Khoa",
+       "paras": [
+        "Nhóm mình có 24 người và cần một phần mềm họp trực tuyến cho đúng 12 tháng tới, bắt buộc ghi hình được cuộc họp. Đầu tháng thứ 7 sẽ có thêm 6 người vào nhóm và dùng đến hết kỳ.",
+        "Chỉ chọn một gói cho cả 12 tháng. Công ty đồng ý trả trước cả năm nếu như vậy rẻ hơn."
+       ]
+      },
+      {
+       "name": "Bảng giá",
+       "head": [
+        "Gói",
+        "Phí hằng tháng (nghìn)",
+        "Số người tối đa",
+        "Ghi hình"
+       ],
+       "rows": [
+        [
+         "Cơ bản",
+         "90 mỗi người",
+         "50",
+         "Thêm 600 nghìn/tháng cho cả nhóm"
+        ],
+        [
+         "Chuẩn",
+         "130 mỗi người",
+         "100",
+         "Có sẵn"
+        ],
+        [
+         "Nhóm",
+         "2.200 trọn gói",
+         "25",
+         "Có sẵn"
+        ],
+        [
+         "Đội",
+         "2.900 trọn gói",
+         "30",
+         "Có sẵn"
+        ]
+       ],
+       "note": "Giá áp dụng khi trả theo tháng."
+      },
+      {
+       "name": "Ghi chú thanh toán",
+       "paras": [
+        "Trả trước cả năm: gói Cơ bản giảm 15% và gói Chuẩn giảm 20% phí theo người. Phụ phí ghi hình và các gói trọn gói không được giảm.",
+        "Ưu đãi trả trước chỉ áp dụng cho những người có từ đầu kỳ. Người thêm giữa kỳ trả theo tháng với giá trong bảng."
+       ]
+      }
+     ]
+    },
+    "ln": {
+     "kind": "line",
+     "title": "Doanh thu và chi phí của một quán ăn (triệu đồng)",
+     "x": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+     ],
+     "series": [
+      {
+       "name": "Doanh thu",
+       "values": [
+        200,
+        220,
+        250,
+        240,
+        300,
+        330
+       ]
+      },
+      {
+       "name": "Chi phí",
+       "values": [
+        180,
+        190,
+        200,
+        210,
+        225,
+        240
+       ]
+      }
+     ],
+     "ymin": 0,
+     "ymax": 350,
+     "ynum": 7
+    }
+   },
+   "items": [
+    {
+     "id": "DI1",
+     "type": "ds",
+     "kho": 2,
+     "chude": "DS · Tỉ lệ trận thắng",
+     "stem": "Một đội bóng đã đấu một số trận. Đội đã thắng bao nhiêu phần trăm số trận đó?",
+     "s1": "Số trận thắng nhiều hơn số trận không thắng đúng 50%.",
+     "s2": "Nếu đội thắng thêm 5 trận liên tiếp thì tỉ lệ thắng tăng thêm đúng 5 điểm phần trăm.",
+     "answer": "A",
+     "explain": "(1): thắng : không thắng = 3 : 2 nên tỉ lệ thắng 60%. (2): thỏa với 21 thắng trong 35 trận (60%) và cả 12 thắng trong 15 trận (80%), không đủ. Chọn A."
+    },
+    {
+     "id": "DI2",
+     "type": "blanks",
+     "kho": 2,
+     "data": "b",
+     "chude": "Đọc biểu đồ · Cột",
+     "stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Trung bình số lượt mượn của sáu tháng lớn hơn trung vị ___ lượt.",
+       "options": [
+        "6",
+        "9",
+        "12",
+        "15"
+       ],
+       "answer": "9"
+      },
+      {
+       "label": "Tỉ lệ tăng của T6 so với T5 gấp ___ lần tỉ lệ tăng của T3 so với T2.",
+       "options": [
+        "1,5",
+        "2",
+        "2,5",
+        "3"
+       ],
+       "answer": "2,5"
+      }
+     ],
+     "explain": "Trung bình 990 / 6 = 165; trung vị (150 + 162) / 2 = 156; hiệu 9. T6 tăng 81 / 162 = 50%, T3 tăng 30 / 150 = 20%; 50 / 20 = 2,5."
+    },
+    {
+     "id": "DI3",
+     "type": "twopart",
+     "kho": 2,
+     "chude": "Two-part · Lương cứng và hoa hồng",
+     "stem": "Mỗi tháng, một nhân viên bán hàng nhận một khoản lương cứng cố định cộng hoa hồng theo một tỉ lệ cố định trên doanh số. Doanh số 80 triệu đồng thì tổng thu nhập là 10,2 triệu đồng; doanh số 140 triệu đồng thì tổng thu nhập là 12,6 triệu đồng.\n\nChọn lương cứng (triệu đồng) và tỉ lệ hoa hồng (%).",
+     "cols": [
+      "Lương cứng",
+      "Hoa hồng (%)"
+     ],
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10"
+     ],
+     "answer": [
+      "7",
+      "4"
+     ],
+     "explain": "Doanh số tăng 60 triệu thì thu nhập tăng 2,4 triệu nên hoa hồng 4%. Lương cứng = 10,2 − 3,2 = 7 triệu."
+    },
+    {
+     "id": "DI4",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Xác định số nguyên",
+     "stem": "n là số nguyên dương. Giá trị của n là bao nhiêu?",
+     "s1": "(n − 2)(n − 7) < 0",
+     "s2": "n có số ước dương là một số lẻ.",
+     "answer": "C",
+     "explain": "(1): n là 3, 4, 5 hoặc 6. (2): n là số chính phương, có vô số giá trị. Gộp: chỉ n = 4. Chọn C."
+    },
+    {
+     "id": "DI5",
+     "type": "tf",
+     "kho": 3,
+     "data": "ta",
+     "chude": "Phân tích bảng",
+     "stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+     "statements": [
+      "Trung vị của tỉ lệ hoàn thành (hoàn thành trên ghi danh) ở mười lớp lớn hơn 80%.",
+      "Có đúng ba lớp mà doanh thu trừ chi phí mở lớp đạt từ 40% doanh thu trở lên.",
+      "Lớp có doanh thu trừ chi phí lớn nhất cũng là lớp có doanh thu trên mỗi người hoàn thành cao nhất."
+     ],
+     "answer": [
+      "S",
+      "D",
+      "S"
+     ],
+     "explain": "(a) Trung vị đúng bằng 80%, không lớn hơn. (b) Đó là L02, L04, L06. (c) Hiệu lớn nhất là L08 (13 triệu), doanh thu trên mỗi người hoàn thành cao nhất là L06."
+    },
+    {
+     "id": "DI6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Multi-source · Chi phí phần mềm họp",
+     "stem": "Nếu chọn gói đáp ứng mọi yêu cầu với tổng chi phí 12 tháng thấp nhất, công ty phải trả bao nhiêu?",
+     "choices": [
+      "25,272 triệu đồng",
+      "26,400 triệu đồng",
+      "32,472 triệu đồng",
+      "34,632 triệu đồng",
+      "34,800 triệu đồng"
+     ],
+     "answer": "C",
+     "explain": "Nhóm không đủ chỗ cho 30 người. Cơ bản trả trước: 22,032 + 3,240 + 7,200 = 32,472 triệu; Chuẩn 34,632; Đội 34,800.",
+     "data": "ms"
+    },
+    {
+     "id": "DI7",
+     "type": "tf",
+     "kho": 3,
+     "data": "ms",
+     "chude": "Multi-source · Thay đổi điều kiện",
+     "stem": "Các nguồn có cho thấy mỗi nhận định sau là đúng không? Chọn **Có** hoặc **Không**.",
+     "labels": [
+      "Có",
+      "Không"
+     ],
+     "statements": [
+      "Nếu không có thêm 6 người, gói Nhóm là gói rẻ nhất đáp ứng mọi yêu cầu.",
+      "Nếu công ty chỉ được trả theo tháng, gói Cơ bản vẫn rẻ nhất đáp ứng yêu cầu.",
+      "Nếu bỏ yêu cầu ghi hình, gói Cơ bản rẻ hơn gói Chuẩn trên 9 triệu đồng."
+     ],
+     "answer": [
+      "D",
+      "S",
+      "D"
+     ],
+     "explain": "(a) Nhóm 26,4; Cơ bản 29,232; Chuẩn 29,952; Đội 34,8. (b) Trả theo tháng: Cơ bản 36,36, Đội 34,8. (c) 34,632 − 25,272 = 9,36 triệu."
+    },
+    {
+     "id": "DI8",
+     "type": "blanks",
+     "kho": 3,
+     "data": "ln",
+     "chude": "Đọc biểu đồ · Đường",
+     "stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống. Lợi nhuận bằng doanh thu trừ chi phí.",
+     "blanks": [
+      {
+       "label": "Lợi nhuận của tháng lãi cao nhất chiếm khoảng ___ tổng lợi nhuận sáu tháng.",
+       "options": [
+        "27%",
+        "31%",
+        "36%",
+        "41%"
+       ],
+       "answer": "31%"
+      },
+      {
+       "label": "Nếu sau T6 doanh thu mỗi tháng tăng 10% so với tháng trước còn chi phí mỗi tháng tăng 20 triệu đồng, tháng đầu tiên lợi nhuận vượt 150 triệu đồng là ___.",
+       "options": [
+        "T8",
+        "T9",
+        "T10",
+        "T11"
+       ],
+       "answer": "T10"
+      }
+     ],
+     "explain": "Lợi nhuận sáu tháng: 20, 30, 50, 30, 75, 90, tổng 295; 90 / 295 ≈ 31%. Các tháng sau: T7 103; T8 119,3; T9 139,23; T10 khoảng 163."
+    },
+    {
+     "id": "DI9",
+     "type": "twopart",
+     "kho": 3,
+     "chude": "Two-part · Làm mạnh, làm yếu",
+     "stem": "Ở một công ty, những nhân viên đang dùng bàn đứng ít kêu đau lưng hơn những người dùng bàn thường. Trưởng phòng nhân sự kết luận rằng bàn đứng làm giảm đau lưng.\n\nChọn một phát biểu làm mạnh và một phát biểu làm yếu kết luận này nhiều nhất.",
+     "cols": [
+      "Làm mạnh",
+      "Làm yếu"
+     ],
+     "options": [
+      "Bàn đứng mà công ty mua đắt gấp ba lần loại bàn thường đang dùng.",
+      "Trước khi đổi bàn, hai nhóm ấy kêu đau lưng nhiều ở mức như nhau.",
+      "Nhiều người đang dùng bàn thường đã đề nghị được cấp loại bàn đứng.",
+      "Công ty chỉ cấp bàn đứng cho người đã tập thể dục đều từ trước đó.",
+      "Một số công ty khác trong ngành cũng đã mua bàn đứng cho nhân viên.",
+      "Phần lớn người có bàn đứng chủ yếu đứng làm việc vào buổi sáng."
+     ],
+     "answer": [
+      "Trước khi đổi bàn, hai nhóm ấy kêu đau lưng nhiều ở mức như nhau.",
+      "Công ty chỉ cấp bàn đứng cho người đã tập thể dục đều từ trước đó."
+     ],
+     "explain": "Làm mạnh: hai nhóm xuất phát như nhau nên khác biệt xuất hiện sau khi đổi bàn. Làm yếu: việc tập thể dục là nguyên nhân khác có thể giải thích chênh lệch."
+    },
+    {
+     "id": "DI10",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Trung vị và trung bình",
+     "stem": "Cho năm số 3, 7, 8, 12 và x. Trung vị của năm số này có lớn hơn trung bình cộng của chúng không?",
+     "s1": "4 < x < 11",
+     "s2": "x > 10",
+     "answer": "B",
+     "explain": "Trung bình 6 + x/5. (1): x = 4,5 cho trung vị 7 > 6,9; x = 6 cho 7 < 7,2, không đủ. (2): x > 10 thì trung vị 8, trung bình lớn hơn 8, luôn là Không. Chọn B."
+    }
+   ]
+  }
+ ]
+}
