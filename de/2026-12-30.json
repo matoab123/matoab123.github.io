@@ -1,0 +1,914 @@
+{
+ "id": "2026-12-30",
+ "so": 15,
+ "ngay": "30/12/2026",
+ "sections": [
+  {
+   "key": "Q",
+   "ten": "Toán",
+   "ten_en": "Quantitative",
+   "phut": 24,
+   "ghichu": "11 câu Problem Solving, 24 phút, không dùng máy tính. Chỉ số học và đại số.",
+   "items": [
+    {
+     "id": "Q1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Đổi tỉ số bút trong kho",
+     "stem": "Trong một hộp, số bút xanh và số bút đỏ có tỉ số 5 : 3. Sau khi lấy ra 8 bút xanh và bỏ thêm vào 12 bút đỏ thì hai loại bằng nhau. Lúc đầu hộp có bao nhiêu chiếc bút?",
+     "choices": [
+      "48",
+      "64",
+      "80",
+      "96",
+      "112"
+     ],
+     "answer": "C",
+     "explain": "Gọi số bút là 5k và 3k: 5k − 8 = 3k + 12 nên k = 10, tổng 8k = 80."
+    },
+    {
+     "id": "Q2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Đọc sách trong hai ngày",
+     "stem": "Ngày đầu, Vy đọc 1/3 cuốn sách và thêm 10 trang. Ngày thứ hai, Vy đọc 1/4 số trang còn lại và thêm 5 trang. Sau hai ngày còn 130 trang chưa đọc. Cuốn sách có bao nhiêu trang?",
+     "choices": [
+      "240",
+      "255",
+      "270",
+      "285",
+      "300"
+     ],
+     "answer": "D",
+     "explain": "Gọi R là số trang còn lại sau ngày đầu: (3/4)R − 5 = 130 nên R = 180. Khi đó (2/3)N − 10 = 180, N = 285."
+    },
+    {
+     "id": "Q3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Phương trình lũy thừa",
+     "stem": "Nếu 2^x + 2^x + 2^x + 2^x = 8^(x − 2) thì x bằng bao nhiêu?",
+     "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "answer": "A",
+     "explain": "Vế trái là 2^(x+2), vế phải là 2^(3x−6). Suy ra x + 2 = 3x − 6, x = 4."
+    },
+    {
+     "id": "Q4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Hai sở thích đồ uống",
+     "stem": "Trong 60 người được hỏi, 35 người thích trà và 42 người thích cà phê. Số người không thích cả hai loại bằng một nửa số người thích cả hai loại. Có bao nhiêu người thích đúng một trong hai loại?",
+     "choices": [
+      "9",
+      "17",
+      "26",
+      "34",
+      "43"
+     ],
+     "answer": "A",
+     "explain": "Gọi b là số thích cả hai: 60 = 35 + 42 − b + b/2 nên b = 34. Đúng một loại: (35 − 34) + (42 − 34) = 9."
+    },
+    {
+     "id": "Q5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Hai người thay phiên nhau",
+     "stem": "Làm một mình, An xong một công việc trong 8 giờ, Bình xong trong 12 giờ. Hai người thay phiên nhau, mỗi lượt một người làm một giờ, lượt cuối có thể ngắn hơn một giờ. Nếu Bình làm trước thay vì An làm trước thì công việc xong muộn hơn bao nhiêu phút?",
+     "choices": [
+      "5",
+      "10",
+      "15",
+      "20",
+      "30"
+     ],
+     "answer": "B",
+     "explain": "Sau 8 giờ, hai thứ tự đều làm được 5/6. An trước: An 1 giờ, còn 1/24, Bình cần 30 phút: tổng 9 giờ 30. Bình trước: Bình 1 giờ, còn 1/12, An cần 40 phút: tổng 9 giờ 40."
+    },
+    {
+     "id": "Q6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đếm số theo hai số dư",
+     "stem": "Có bao nhiêu số nguyên từ 100 đến 999 chia 8 dư 5, chia 12 dư 9 và không chia hết cho 5?",
+     "choices": [
+      "27",
+      "28",
+      "29",
+      "30",
+      "31"
+     ],
+     "answer": "D",
+     "explain": "Hai điều kiện số dư tương đương n chia 24 dư 21: từ 117 đến 981 có 37 số. Trong đó 7 số chia hết cho 5 (cách nhau 120, từ 165 đến 885). Còn 30."
+    },
+    {
+     "id": "Q7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Xác suất có điều kiện khi chọn ba số",
+     "stem": "Chọn ngẫu nhiên 3 số khác nhau từ các số nguyên 1 đến 9. Biết rằng tích ba số là số chẵn, xác suất để tổng ba số là số lẻ bằng bao nhiêu?",
+     "choices": [
+      "5/14",
+      "15/37",
+      "10/21",
+      "1/2",
+      "20/37"
+     ],
+     "answer": "B",
+     "explain": "Số bộ có tích chẵn: 84 − 10 = 74. Trong đó tổng lẻ khi có đúng 1 số lẻ và 2 số chẵn: 5 × 6 = 30 (bộ ba số lẻ bị loại). Xác suất 30/74 = 15/37."
+    },
+    {
+     "id": "Q8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Số nguyên thỏa hai bất đẳng thức",
+     "stem": "Có bao nhiêu số nguyên x thỏa đồng thời |x − 3| + |x + 5| ≤ 12 và x² > 9?",
+     "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "13"
+     ],
+     "answer": "C",
+     "explain": "Bất đẳng thức đầu cho −7 ≤ x ≤ 5. Điều kiện x² > 9 loại các số từ −3 đến 3. Còn −7, −6, −5, −4, 4, 5."
+    },
+    {
+     "id": "Q9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Tuổi trung bình của một nhóm",
+     "stem": "Một nhóm có tuổi trung bình là 30. Sau khi hai thành viên cùng 20 tuổi rời nhóm và một người 38 tuổi gia nhập, tuổi trung bình là 32. Lúc đầu nhóm có bao nhiêu người?",
+     "choices": [
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+     ],
+     "answer": "D",
+     "explain": "30n − 40 + 38 = 32(n − 1) nên 2n = 30, n = 15."
+    },
+    {
+     "id": "Q10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Tham số để hai nghiệm nguyên âm",
+     "stem": "Có bao nhiêu giá trị của số k sao cho phương trình x² + kx + 36 = 0 có hai nghiệm nguyên âm khác nhau?",
+     "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "10"
+     ],
+     "answer": "C",
+     "explain": "Hai nghiệm là −a, −b với ab = 36, a ≠ b: (1; 36), (2; 18), (3; 12), (4; 9). Mỗi cặp cho một k = a + b. Cặp (6; 6) bị loại."
+    },
+    {
+     "id": "Q11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Số chia hết cho 3 từ các chữ số",
+     "stem": "Dùng các chữ số 0, 1, 2, 3, 4, 5 để lập số có bốn chữ số khác nhau và chia hết cho 3. Lập được bao nhiêu số như vậy?",
+     "choices": [
+      "60",
+      "72",
+      "84",
+      "90",
+      "96"
+     ],
+     "answer": "E",
+     "explain": "Bỏ 2 chữ số có tổng chia hết cho 3: {0,3}, {1,2}, {1,5}, {2,4}, {4,5}. Bộ {1,2,4,5} cho 24 số; bốn bộ còn lại có chữ số 0, mỗi bộ 18 số. Tổng 96."
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "ten": "Verbal",
+   "ten_en": "Verbal",
+   "phut": 22,
+   "ghichu": "11 câu, 22 phút: Lập luận (CR) và Đọc hiểu (RC).",
+   "items": [
+    {
+     "id": "V1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Giả định",
+     "stem": "Một siêu thị sẽ lắp thêm quầy tự thanh toán và cho rằng nhờ đó khách phải xếp hàng ngắn hơn vào giờ cao điểm.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Quầy tự thanh toán tốn ít chi phí vận hành hơn quầy có nhân viên thu ngân đứng.",
+      "Một phần khách đang phải xếp hàng sẵn lòng và đủ khả năng tự quét hàng mua.",
+      "Khách hàng nào cũng quét hàng nhanh hơn nhiều so với thu ngân đã qua đào tạo.",
+      "Các siêu thị khác trong cùng khu vực đó chưa lắp quầy tự thanh toán cho khách.",
+      "Số mặt hàng trung bình trong mỗi giỏ sẽ giảm đi sau khi quầy mới được lắp."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Thêm quầy tự thanh toán sẽ rút ngắn hàng chờ.",
+      "lohong": "Quầy mới chỉ có tác dụng nếu có khách chịu và biết dùng.",
+      "dapan": "(B). Phủ định (B): không ai dùng quầy thì hàng chờ không đổi. (C) quá mạnh."
+     }
+    },
+    {
+     "id": "V2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Làm mạnh",
+     "stem": "Ở một vùng cà phê, vườn trồng xen cây che bóng bị bọ hại ít hơn vườn trồng thuần. Một kỹ sư cho rằng đó là do cây che bóng thu hút chim đến ăn bọ.\n\nĐiều nào sau đây ủng hộ giải thích của kỹ sư mạnh nhất?",
+     "choices": [
+      "Vườn có cây che bóng thường cho hạt cà phê chín chậm hơn so với vườn trồng thuần.",
+      "Nhiều chủ vườn trồng thuần đang muốn trồng xen thêm cây che bóng vào vụ tới đây.",
+      "Cây che bóng được trồng xen còn đem lại cho chủ vườn thêm một nguồn thu đáng kể.",
+      "Chim sinh sống trong vùng ăn cả một số loài côn trùng không gây hại cho cà phê.",
+      "Khi phủ lưới ngăn chim, vườn có cây che bóng bị bọ hại nhiều như vườn trồng thuần."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Làm mạnh quan hệ nhân quả.",
+      "ketluan": "Cây che bóng giảm bọ nhờ thu hút chim.",
+      "lohong": "Có thể bóng râm hay yếu tố khác làm giảm bọ, không phải chim.",
+      "dapan": "(E): bỏ chim đi thì lợi thế biến mất, đúng như giải thích. (D) không nói gì về bọ hại cà phê."
+     }
+    },
+    {
+     "id": "V3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Ý chính",
+     "stem": "Ý chính của bài là gì?",
+     "choices": [
+      "Phê phán giới sử gia vì đã viết niên biểu thay cho việc giải thích các nguyên nhân.",
+      "Chứng minh rằng so sánh nhiều nơi cho ta biết chắc điều đã có thể xảy ra.",
+      "Cho rằng giả định “nếu như” gắn liền với giải thích nhân quả và nên nói rõ.",
+      "Khẳng định rằng mọi câu hỏi “nếu như” đều làm cho lịch sử chặt chẽ hơn.",
+      "Hướng dẫn cách hình dung lại diễn biến của những trận đánh lớn thời trước."
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Ý chính.",
+      "ketluan": "Giải thích nhân quả đã hàm chứa giả định; nói rõ ra thì kiểm tra được.",
+      "lohong": "Đáp án nhiễu nói quá hoặc chỉ lấy một chi tiết.",
+      "dapan": "(C). (D) trái với đoạn 3, (B) trái với câu gần cuối bài."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Chi tiết",
+     "stem": "Theo bài, một giả định có ích thường có đặc điểm nào?",
+     "choices": [
+      "Chỉ đổi một chi tiết mà người đương thời hoàn toàn có thể đã làm khác đi.",
+      "Đổi một sự kiện đủ lớn để thấy được hậu quả kéo dài qua nhiều thế kỷ.",
+      "Theo dõi hết các ngã rẽ nảy ra từ điểm thay đổi cho đến tận ngày nay.",
+      "Dùng những phương tiện mà đời sau mới có để xét quyết định của đời trước.",
+      "Được nhiều sử gia cùng tán thành trước khi đem ra đối chiếu với thực tế."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Chi tiết.",
+      "ketluan": "Đoạn 3 nêu ba tiêu chuẩn: đổi ít, khả thi với người đương thời, không đi quá xa.",
+      "lohong": "Đáp án nhiễu đảo ngược một tiêu chuẩn hoặc thêm điều bài không nói.",
+      "dapan": "(A), theo đoạn 3."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Cấu trúc logic",
+     "stem": "Trong lập luận của bài, đoạn 2 giữ vai trò gì?",
+     "choices": [
+      "Nêu một ví dụ để ủng hộ sự dè dặt mà các sử gia ở đoạn 1 đã bày tỏ.",
+      "Đặt ra các tiêu chuẩn để phân biệt giả định đáng tin với giả định vô ích.",
+      "Thừa nhận giới hạn của phép so sánh trước khi quay sang bảo vệ giá trị của nó.",
+      "Cho thấy lập trường ở đoạn 1 tự vướng vào chính điều mà nó muốn loại bỏ.",
+      "Đưa ra bằng chứng lịch sử cho thấy mất mùa luôn dẫn đến các cuộc nổi dậy."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Cấu trúc logic.",
+      "ketluan": "Ai giải thích nguyên nhân cũng đã dùng giả định phản thực.",
+      "lohong": "Ví dụ mất mùa chỉ để minh họa cấu trúc của câu nhân quả, không phải bằng chứng lịch sử.",
+      "dapan": "(D): đoạn 1 muốn giữ “lý do” mà bỏ “nếu như”, đoạn 2 cho thấy không tách được. (B) là việc của đoạn 3."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Áp dụng",
+     "stem": "Giả định nào sau đây đáp ứng tốt nhất các tiêu chuẩn mà tác giả nêu?",
+     "choices": [
+      "Nếu thương nhân thời ấy có điện báo, giá lúa cả vùng đã chẳng biến động mạnh.",
+      "Nếu hội đồng hoãn tăng thuế như từng bàn, chợ đã yên trong tuần lễ ấy.",
+      "Nếu thành ấy nằm sát bờ biển, kinh tế của nó đã khác hẳn suốt ba thế kỷ.",
+      "Nếu vị vua ấy chưa từng ra đời, cả châu lục ngày nay đã mang bộ mặt khác.",
+      "Nếu dân thành ấy nghĩ như người thời nay, họ đã lập công đoàn từ rất sớm."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Áp dụng.",
+      "ketluan": "Đổi ít, khả thi với người đương thời, hệ quả gần.",
+      "lohong": "(A) và (E) dùng điều đời sau; (C), (D) đi quá xa điểm thay đổi.",
+      "dapan": "(B): việc hoãn thuế đã từng được bàn và hệ quả chỉ xét trong một tuần."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Giả định",
+     "stem": "Số vụ tai nạn được báo cáo ở xưởng A năm nay chỉ bằng một nửa năm ngoái, trong khi tổng số giờ làm không đổi. Quản đốc kết luận rằng xưởng đã an toàn hơn.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Xưởng A đã chi cho thiết bị bảo hộ nhiều hơn hẳn so với các xưởng còn lại.",
+      "Không xưởng nào khác của công ty giảm được số vụ tai nạn nhiều đến như vậy.",
+      "Những vụ tai nạn xảy ra trong năm nay đều nhẹ hơn các vụ của năm ngoái.",
+      "Mọi công nhân ở xưởng A đều tuân thủ đầy đủ quy định an toàn trong năm nay.",
+      "Tỉ lệ vụ tai nạn được công nhân báo lại không giảm đáng kể so với trước."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Xưởng đã an toàn hơn.",
+      "lohong": "Số vụ được báo cáo có thể giảm vì người ta ít báo hơn, không phải vì ít tai nạn hơn.",
+      "dapan": "(E). Phủ định (E): công nhân ngại báo hơn hẳn thì con số giảm không nói lên gì. (D) quá mạnh."
+     }
+    },
+    {
+     "id": "V8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Boldface",
+     "stem": "**Từ khi thành phố thu phí túi ni lông ở siêu thị, số túi siêu thị phát ra giảm 70%.** Có người vì thế cho rằng rác túi nhựa đã giảm tương ứng. Nhưng doanh số túi đựng rác bằng nhựa tăng mạnh cùng kỳ, do nhiều hộ trước đây tận dụng túi siêu thị để đựng rác. Vậy **mức giảm thực tế của rác túi nhựa hẳn thấp hơn nhiều so với con số trên gợi ra.**\n\nHai phần được đánh dấu giữ vai trò gì?",
+     "choices": [
+      "Phần đầu là kết luận mà người viết bảo vệ; phần sau là bằng chứng cho kết luận ấy.",
+      "Phần đầu là số liệu mà người viết cho là sai; phần sau là kết luận chính của họ.",
+      "Phần đầu là dữ kiện được người viết chấp nhận; phần sau là kết luận chính của họ.",
+      "Phần đầu là ý kiến mà người viết phản đối; phần sau là dữ kiện chống lại nó.",
+      "Phần đầu là dữ kiện đỡ cho kết luận chính; phần sau là một kết luận trung gian."
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Vai trò câu được đánh dấu.",
+      "ketluan": "Rác túi nhựa giảm ít hơn nhiều so với 70%.",
+      "lohong": "Người viết không bác số liệu 70% mà bác cách diễn giải nó.",
+      "dapan": "(C). (B) sai vì số liệu không bị nghi ngờ; (E) sai vì phần sau là đích cuối."
+     }
+    },
+    {
+     "id": "V9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Lỗi lập luận",
+     "stem": "Một tạp chí phỏng vấn chủ của 50 quán ăn đã trụ được trên mười năm và thấy đa số không hề lập kế hoạch kinh doanh. Tạp chí kết luận rằng lập kế hoạch không giúp quán ăn tồn tại lâu.\n\nLập luận trên mắc lỗi nào?",
+     "choices": [
+      "Chỉ xét những quán còn trụ lại mà bỏ qua những quán đã phải đóng cửa.",
+      "Coi một điều kiện cần để quán tồn tại lâu như điều kiện đủ để tồn tại.",
+      "Dựa vào ý kiến của những người nói về lĩnh vực mà họ không am hiểu.",
+      "Cho rằng điều đúng với cả một nhóm quán thì cũng đúng với từng quán.",
+      "Dùng chính kết luận cần chứng minh làm tiền đề để suy ra kết luận đó."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Lỗi lập luận (thiên lệch sống sót).",
+      "ketluan": "Lập kế hoạch không giúp quán tồn tại.",
+      "lohong": "Không biết tỉ lệ lập kế hoạch ở các quán đã đóng cửa để so sánh.",
+      "dapan": "(A). Nếu quán đóng cửa còn ít lập kế hoạch hơn nhiều thì kết luận sai."
+     }
+    },
+    {
+     "id": "V10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Phương pháp lập luận",
+     "stem": "Lan: Thành phố nên cấm xe tải vào trung tâm ban ngày, vì làm vậy đường sẽ bớt tắc.\nMinh: Theo lý lẽ đó thì nên cấm luôn ô tô con, vì cấm chúng đường còn thoáng hơn nữa, mà điều ấy chẳng ai chấp nhận.\n\nMinh phản bác Lan bằng cách nào?",
+     "choices": [
+      "Đưa ra số liệu cho thấy xe tải không góp phần làm đường trung tâm bị ùn tắc.",
+      "Chỉ ra rằng Lan đã nhầm hậu quả của việc tắc đường thành nguyên nhân của nó.",
+      "Đề xuất một biện pháp khác đạt cùng mục tiêu mà lại tốn ít chi phí hơn hẳn.",
+      "Cho thấy lý lẽ của Lan, nếu được chấp nhận, sẽ dẫn tới điều khó chấp nhận.",
+      "Đặt nghi vấn về động cơ của Lan khi đề xuất lệnh cấm đối với các xe tải."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Phương pháp lập luận.",
+      "ketluan": "Lý do “bớt tắc” chưa đủ để biện minh cho lệnh cấm.",
+      "lohong": "Minh không tranh cãi việc đường có bớt tắc hay không.",
+      "dapan": "(D): đẩy lý lẽ đến một hệ quả không ai muốn. (C) sai vì Minh không đề xuất cấm ô tô con như giải pháp."
+     }
+    },
+    {
+     "id": "V11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Đánh giá lập luận",
+     "stem": "Ở một phòng khám, người đặt lịch qua ứng dụng bỏ hẹn ít hơn hẳn người đặt qua điện thoại. Phòng khám định ngừng nhận đặt lịch qua điện thoại để giảm tỉ lệ bỏ hẹn.\n\nCâu hỏi nào hữu ích nhất để đánh giá kế hoạch này?",
+     "choices": [
+      "Chi phí duy trì ứng dụng có cao hơn tiền lương trả cho người trực điện thoại?",
+      "Người đặt qua ứng dụng có hài lòng với bác sĩ hơn những người còn lại không?",
+      "Các phòng khám khác trong vùng có còn nhận đặt lịch hẹn qua điện thoại không?",
+      "Số cuộc gọi đặt lịch hằng ngày có tập trung chủ yếu vào đầu giờ sáng không?",
+      "Những người quen gọi điện có bỏ hẹn ít đi khi phải chuyển sang ứng dụng?"
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Đánh giá lập luận.",
+      "ketluan": "Bỏ đặt qua điện thoại sẽ giảm bỏ hẹn.",
+      "lohong": "Chênh lệch có thể do đặc điểm của người chọn ứng dụng, không do ứng dụng.",
+      "dapan": "(E). Nếu người quen gọi điện vẫn bỏ hẹn như cũ thì kế hoạch không có tác dụng."
+     }
+    }
+   ],
+   "passages": {
+    "p1": [
+     "(1) Không ít sử gia tỏ ra khó chịu trước những câu hỏi kiểu “nếu như”: nếu một trận bão không đánh tan hạm đội, hay nếu một bức thư đến sớm hơn một ngày, thì mọi chuyện ra sao. Họ cho rằng quá khứ chỉ diễn ra một lần, không ai cho nó chạy lại để xem điều gì sẽ khác, nên mọi câu trả lời chỉ là trí tưởng tượng khoác áo học thuật. Theo họ, nghiên cứu lịch sử nên dừng ở điều đã xảy ra và lý do khiến nó xảy ra.",
+     "(2) Cái khó là hai phần trong đề nghị ấy không chịu đứng riêng. Khi viết rằng một vụ mất mùa đã gây ra cuộc nổi dậy, sử gia không chỉ ghi nhận hai sự việc nối tiếp nhau. Họ còn ngầm khẳng định rằng nếu mùa màng bình thường thì cuộc nổi dậy đã không nổ ra, hoặc ít nhất đã nổ ra muộn hơn hay yếu hơn. Bỏ khẳng định ấy đi, câu văn chỉ còn là một dòng niên biểu. Như vậy, ai đưa ra lời giải thích nhân quả đều đã bước vào địa hạt giả định, dù có nói ra hay không.",
+     "(3) Điều đó không có nghĩa mọi câu chuyện “nếu như” đều đáng giá ngang nhau. Một giả định có ích thường chỉ thay đổi một chi tiết, chi tiết ấy nằm trong tầm những gì người đương thời có thể làm, và lập luận không đi quá xa điểm thay đổi. Chuyện một vị tướng ra lệnh rút quân sớm hơn vài giờ là điều hình dung được, nhất là khi ghi chép cho thấy ông đã cân nhắc việc đó. Còn chuyện chính vị tướng ấy nắm trong tay vũ khí của thế kỷ sau thì chẳng soi sáng được gì. Càng rời xa điểm thay đổi, số ngã rẽ càng nhân lên, và kết luận càng mỏng.",
+     "(4) Theo nghĩa đó, việc nói rõ giả định không làm lịch sử kém chặt chẽ đi mà trái lại. Một khẳng định nhân quả được phát biểu thành lời thì người khác có thể kiểm tra: tìm những nơi cũng mất mùa mà không nổi dậy, hoặc xem các cuộc nổi dậy khác có cần đến đói kém hay không. Những so sánh như thế không cho ta biết chắc điều gì đã có thể xảy ra. Chúng cho biết lời giải thích của ta đang đặt cược vào điều gì, và ván cược ấy liều lĩnh đến đâu."
+    ]
+   }
+  },
+  {
+   "key": "DI",
+   "ten": "Data Insights",
+   "ten_en": "Data Insights",
+   "phut": 23,
+   "ghichu": "10 câu, 23 phút. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+   "items": [
+    {
+     "id": "DI1",
+     "type": "ds",
+     "kho": 2,
+     "chude": "DS · Bảng chéo hai tiêu chí",
+     "stem": "Một lớp có 40 học sinh, mỗi em là nam hoặc nữ. Lớp có bao nhiêu học sinh nữ đeo kính?",
+     "s1": "Lớp có 25 học sinh nữ.",
+     "s2": "Lớp có 18 học sinh đeo kính và 9 học sinh nam không đeo kính.",
+     "answer": "C",
+     "explain": "(1) không nói gì về kính. (2) chưa biết số nam. Gộp: nam 15, nam đeo kính 6, nữ đeo kính 12. Chọn C."
+    },
+    {
+     "id": "DI2",
+     "type": "blanks",
+     "kho": 2,
+     "data": "sc",
+     "chude": "Đọc biểu đồ · Phân tán",
+     "stem": "Mỗi điểm là một cửa hàng. Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Có ___ cửa hàng đạt doanh thu lớn hơn 8 lần chi phí quảng cáo.",
+       "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "answer": "4"
+      },
+      {
+       "label": "Trong các cửa hàng chi từ 30 triệu đồng trở lên cho quảng cáo, trung vị doanh thu là ___ triệu đồng.",
+       "options": [
+        "300",
+        "315",
+        "330",
+        "360"
+       ],
+       "answer": "330"
+      }
+     ],
+     "explain": "Bốn điểm (10; 110), (20; 190), (30; 270), (45; 390) có doanh thu trên 8 lần chi phí. Tám cửa hàng chi từ 30 triệu: 210, 260, 270, 300, 360, 390, 420, 450; trung vị (300 + 360) / 2 = 330."
+    },
+    {
+     "id": "DI3",
+     "type": "twopart",
+     "kho": 2,
+     "chude": "Two-part · Đóng thùng",
+     "stem": "Một cửa hàng cần giao đúng 97 chai nước, chỉ dùng thùng lớn chứa 12 chai và thùng nhỏ chứa 5 chai, thùng nào cũng đầy.\n\nChọn số thùng lớn và số thùng nhỏ sao cho tổng số thùng là ít nhất.",
+     "cols": [
+      "Thùng lớn",
+      "Thùng nhỏ"
+     ],
+     "options": [
+      "1",
+      "5",
+      "6",
+      "7",
+      "8",
+      "17"
+     ],
+     "answer": [
+      "6",
+      "5"
+     ],
+     "explain": "12a + 5b = 97 có hai nghiệm nguyên không âm: (1; 17) và (6; 5). Ít thùng nhất là 6 lớn, 5 nhỏ."
+    },
+    {
+     "id": "DI4",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Tổng hai số nguyên dương",
+     "stem": "x và y là các số nguyên dương. Giá trị của x + y là bao nhiêu?",
+     "s1": "xy = 24",
+     "s2": "x² − y² = 20",
+     "answer": "B",
+     "explain": "(1): tổng có thể là 25, 14, 11 hoặc 10. (2): (x − y)(x + y) = 20, hai thừa số cùng tính chẵn lẻ nên chỉ có 2 × 10, tổng bằng 10. Chọn B."
+    },
+    {
+     "id": "DI5",
+     "type": "tf",
+     "kho": 3,
+     "data": "ta",
+     "chude": "Phân tích bảng",
+     "stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+     "statements": [
+      "Trung vị của số đơn hàng tính trên mỗi nhân viên ở mười chi nhánh lớn hơn 42.",
+      "Chi nhánh có tỉ lệ đơn trả lại thấp nhất cũng có doanh thu trung bình mỗi đơn cao nhất.",
+      "Tỉ lệ đơn trả lại tính gộp của khu vực Nam cao hơn tỉ lệ tính gộp của khu vực Bắc."
+     ],
+     "answer": [
+      "D",
+      "S",
+      "D"
+     ],
+     "explain": "(a) Trung vị là 43. (b) Tỉ lệ trả thấp nhất là C05, doanh thu mỗi đơn cao nhất là C06. (c) Nam 78/1.272 ≈ 6,1%; Bắc 109/1.950 ≈ 5,6%."
+    },
+    {
+     "id": "DI6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Multi-source · Chi phí thuê kho",
+     "stem": "Nếu chọn kho đáp ứng mọi yêu cầu với tổng chi phí 6 tháng thấp nhất, công ty phải trả bao nhiêu?",
+     "choices": [
+      "63,00 triệu đồng",
+      "70,50 triệu đồng",
+      "74,85 triệu đồng",
+      "76,38 triệu đồng",
+      "81,00 triệu đồng"
+     ],
+     "answer": "D",
+     "explain": "An không đủ chỗ cho 90 pallet, Dũng không kiểm soát nhiệt độ. Bình: 60 × 6 × 153 + 30 × 3 × 170 + 6.000 = 76.380 nghìn. Cường: 450 × 180 = 81.000 nghìn.",
+     "data": "ms"
+    },
+    {
+     "id": "DI7",
+     "type": "tf",
+     "kho": 3,
+     "data": "ms",
+     "chude": "Multi-source · Thay đổi điều kiện",
+     "stem": "Các nguồn có cho thấy mỗi nhận định sau là đúng không? Chọn **Có** hoặc **Không**.",
+     "labels": [
+      "Có",
+      "Không"
+     ],
+     "statements": [
+      "Nếu lượng hàng giữ ở 60 pallet suốt kỳ, kho Bình rẻ nhất trong các kho đạt yêu cầu.",
+      "Nếu không cần kiểm soát nhiệt độ, kho Dũng là lựa chọn có tổng chi phí thấp nhất.",
+      "Nếu kho Bình bỏ ưu đãi cam kết, kho Cường sẽ rẻ hơn kho Bình với nhu cầu ban đầu."
+     ],
+     "answer": [
+      "D",
+      "S",
+      "D"
+     ],
+     "explain": "(a) Bình 61.080; Cường 64.800; An 72.000. (b) Cường chỉ 63.000, Dũng 70.500. (c) Bình 82.500, Cường 81.000."
+    },
+    {
+     "id": "DI8",
+     "type": "blanks",
+     "kho": 3,
+     "data": "ln",
+     "chude": "Đọc biểu đồ · Đường",
+     "stem": "Đầu tháng T1 dịch vụ có 2.000 thuê bao. Số thuê bao cuối tháng bằng số đầu tháng cộng đăng ký mới trừ hủy. Chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Tỉ lệ số thuê bao hủy trong tháng so với số thuê bao đầu tháng cao nhất là ở tháng ___.",
+       "options": [
+        "T2",
+        "T4",
+        "T5",
+        "T6"
+       ],
+       "answer": "T5"
+      },
+      {
+       "label": "So với đầu T1, số thuê bao cuối T6 nhiều hơn ___.",
+       "options": [
+        "58%",
+        "68%",
+        "78%",
+        "168%"
+       ],
+       "answer": "68%"
+      }
+     ],
+     "explain": "Số đầu tháng: 2.000, 2.200, 2.400, 2.660, 2.840, 3.080; cuối T6 là 3.360. Tỉ lệ hủy: 10%; 11,4%; 10%; 11,3%; 12,7%; 12,0%. Tăng 1.360 / 2.000 = 68%."
+    },
+    {
+     "id": "DI9",
+     "type": "twopart",
+     "kho": 3,
+     "chude": "Two-part · Làm mạnh, làm yếu",
+     "stem": "Sau khi một thư viện bỏ phí phạt trả sách trễ, số người mượn sách mỗi tháng tăng rõ rệt. Giám đốc kết luận rằng việc bỏ phí phạt đã tạo ra mức tăng này.\n\nChọn một phát biểu làm mạnh và một phát biểu làm yếu kết luận này nhiều nhất.",
+     "cols": [
+      "Làm mạnh",
+      "Làm yếu"
+     ],
+     "options": [
+      "Khoản phí phạt thu được trước đây chỉ chiếm một phần rất nhỏ trong ngân sách.",
+      "Phần lớn người mới quay lại đã ngừng mượn trước đó vì còn nợ tiền phí phạt.",
+      "Sau khi bỏ phí phạt, thời gian mỗi người giữ sách dài hơn trước một chút.",
+      "Cùng tháng bỏ phí phạt, thư viện mở thêm hai chi nhánh ở khu đông dân cư.",
+      "Nhiều thư viện ở nước ngoài cũng đã bỏ phí phạt trả trễ từ vài năm trước.",
+      "Đa số người dân được hỏi cho biết họ ủng hộ việc bỏ phí phạt trả sách trễ."
+     ],
+     "answer": [
+      "Phần lớn người mới quay lại đã ngừng mượn trước đó vì còn nợ tiền phí phạt.",
+      "Cùng tháng bỏ phí phạt, thư viện mở thêm hai chi nhánh ở khu đông dân cư."
+     ],
+     "explain": "Làm mạnh: người quay lại đúng là nhóm từng bị phí phạt cản trở. Làm yếu: hai chi nhánh mới là nguyên nhân khác cho mức tăng."
+    },
+    {
+     "id": "DI10",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Chia hết cho 12",
+     "stem": "n là số nguyên dương. n có chia hết cho 12 không?",
+     "s1": "n² chia hết cho 48.",
+     "s2": "n³ chia hết cho 96.",
+     "answer": "D",
+     "explain": "(1): 48 = 16 × 3 nên n chia hết cho 4 và 3. (2): 96 = 32 × 3 nên n chia hết cho 4 (vì 2^5 cần mũ của 2 trong n ít nhất là 2) và 3. Mỗi dữ kiện đều đủ. Chọn D."
+    }
+   ],
+   "data": {
+    "sc": {
+     "kind": "scatter",
+     "title": "Chi phí quảng cáo và doanh thu của 12 cửa hàng trong một tháng",
+     "points": [
+      [
+       10,
+       110
+      ],
+      [
+       15,
+       100
+      ],
+      [
+       20,
+       190
+      ],
+      [
+       25,
+       180
+      ],
+      [
+       30,
+       270
+      ],
+      [
+       30,
+       210
+      ],
+      [
+       35,
+       260
+      ],
+      [
+       40,
+       300
+      ],
+      [
+       45,
+       390
+      ],
+      [
+       50,
+       360
+      ],
+      [
+       55,
+       420
+      ],
+      [
+       60,
+       450
+      ]
+     ],
+     "xmin": 0,
+     "xmax": 70,
+     "xnum": 7,
+     "ymin": 0,
+     "ymax": 500,
+     "ynum": 10,
+     "xlabel": "Chi phí quảng cáo (triệu đồng)",
+     "ylabel": "Doanh thu (triệu đồng)"
+    },
+    "ta": {
+     "kind": "table",
+     "sort": true,
+     "title": "Kết quả một tháng của mười chi nhánh",
+     "head": [
+      "Chi nhánh",
+      "Khu vực",
+      "Nhân viên",
+      "Đơn hàng",
+      "Đơn trả lại",
+      "Doanh thu (triệu)"
+     ],
+     "rows": [
+      [
+       "C01",
+       "Bắc",
+       "12",
+       "480",
+       "24",
+       "960"
+      ],
+      [
+       "C02",
+       "Bắc",
+       "8",
+       "360",
+       "27",
+       "648"
+      ],
+      [
+       "C03",
+       "Trung",
+       "10",
+       "450",
+       "18",
+       "855"
+      ],
+      [
+       "C04",
+       "Nam",
+       "15",
+       "600",
+       "48",
+       "1.260"
+      ],
+      [
+       "C05",
+       "Nam",
+       "9",
+       "414",
+       "12",
+       "828"
+      ],
+      [
+       "C06",
+       "Trung",
+       "11",
+       "440",
+       "22",
+       "1.056"
+      ],
+      [
+       "C07",
+       "Bắc",
+       "14",
+       "700",
+       "28",
+       "1.330"
+      ],
+      [
+       "C08",
+       "Nam",
+       "6",
+       "258",
+       "18",
+       "516"
+      ],
+      [
+       "C09",
+       "Trung",
+       "7",
+       "301",
+       "21",
+       "572"
+      ],
+      [
+       "C10",
+       "Bắc",
+       "10",
+       "410",
+       "30",
+       "779"
+      ]
+     ],
+     "note": "Doanh thu đã tính trên toàn bộ đơn hàng của tháng."
+    },
+    "ms": {
+     "kind": "tabs",
+     "tabs": [
+      {
+       "name": "Thư của chị Hạnh",
+       "paras": [
+        "Công ty cần thuê kho trong đúng 6 tháng tới. Ba tháng đầu có 60 pallet hàng; ba tháng sau tăng lên 90 pallet. Hàng bắt buộc phải được kiểm soát nhiệt độ.",
+        "Chỉ thuê một kho cho cả 6 tháng. Công ty sẵn sàng ký cam kết thuê đủ kỳ nếu được giảm giá."
+       ]
+      },
+      {
+       "name": "Bảng giá",
+       "head": [
+        "Kho",
+        "Phí mỗi pallet/tháng (nghìn)",
+        "Sức chứa tối đa (pallet)",
+        "Phí thiết lập một lần (nghìn)",
+        "Kiểm soát nhiệt độ"
+       ],
+       "rows": [
+        [
+         "An",
+         "200",
+         "80",
+         "0",
+         "Có sẵn"
+        ],
+        [
+         "Bình",
+         "170",
+         "120",
+         "6.000",
+         "Có sẵn"
+        ],
+        [
+         "Cường",
+         "140",
+         "100",
+         "0",
+         "Thêm 40 nghìn mỗi pallet/tháng"
+        ],
+        [
+         "Dũng",
+         "150",
+         "150",
+         "3.000",
+         "Không có"
+        ]
+       ],
+       "note": "Giá niêm yết, chưa tính ưu đãi."
+      },
+      {
+       "name": "Ghi chú ưu đãi",
+       "paras": [
+        "Kho Bình giảm 10% phí pallet khi khách cam kết thuê đủ 6 tháng. Mức giảm chỉ áp dụng cho số pallet có từ đầu kỳ; pallet gửi thêm giữa kỳ tính giá niêm yết.",
+        "Ưu đãi không áp dụng cho phí thiết lập. Các kho khác không có ưu đãi."
+       ]
+      }
+     ]
+    },
+    "ln": {
+     "kind": "line",
+     "title": "Số thuê bao đăng ký mới và hủy mỗi tháng của một dịch vụ",
+     "x": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+     ],
+     "series": [
+      {
+       "name": "Đăng ký mới",
+       "values": [
+        400,
+        450,
+        500,
+        480,
+        600,
+        650
+       ]
+      },
+      {
+       "name": "Hủy",
+       "values": [
+        200,
+        250,
+        240,
+        300,
+        360,
+        370
+       ]
+      }
+     ],
+     "ymin": 0,
+     "ymax": 700,
+     "ynum": 7
+    }
+   }
+  }
+ ]
+}
