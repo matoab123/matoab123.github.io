@@ -1,0 +1,906 @@
+{
+ "id": "2026-12-31",
+ "so": 16,
+ "ngay": "31/12/2026",
+ "sections": [
+  {
+   "key": "Q",
+   "ten": "Toán",
+   "ten_en": "Quantitative",
+   "phut": 24,
+   "ghichu": "11 câu Problem Solving, 24 phút, không dùng máy tính. Chỉ số học và đại số.",
+   "items": [
+    {
+     "id": "Q1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "So sánh ba đại lượng theo phần trăm",
+     "stem": "Số a lớn hơn số b 25%, còn số c nhỏ hơn số a 40%. Biết b là số dương, số b lớn hơn số c bao nhiêu phần trăm?",
+     "choices": [
+      "15%",
+      "20%",
+      "25%",
+      "30%",
+      "33⅓%"
+     ],
+     "answer": "E",
+     "explain": "Lấy b = 100 thì a = 125 và c = 75. b hơn c là 25 / 75 = 33⅓%."
+    },
+    {
+     "id": "Q2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Hai loại tiền giấy",
+     "stem": "Một phong bì có 40 tờ tiền gồm loại 5 nghìn đồng và loại 2 nghìn đồng, tổng cộng 143 nghìn đồng. Số tờ 5 nghìn nhiều hơn số tờ 2 nghìn bao nhiêu tờ?",
+     "choices": [
+      "2",
+      "4",
+      "5",
+      "19",
+      "21"
+     ],
+     "answer": "A",
+     "explain": "5x + 2(40 − x) = 143 nên x = 21. Loại 2 nghìn có 19 tờ, chênh lệch 2."
+    },
+    {
+     "id": "Q3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Hiệu hai lũy thừa",
+     "stem": "Nếu 3^(n+2) − 3^n = 648 thì n bằng bao nhiêu?",
+     "choices": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "8"
+     ],
+     "answer": "B",
+     "explain": "Vế trái bằng 3^n × (9 − 1) = 8 × 3^n, nên 3^n = 81 và n = 4."
+    },
+    {
+     "id": "Q4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Các số lẻ liên tiếp",
+     "stem": "Tổng của bảy số nguyên lẻ liên tiếp là 189. Số lớn nhất trong bảy số đó là bao nhiêu?",
+     "choices": [
+      "27",
+      "29",
+      "31",
+      "33",
+      "35"
+     ],
+     "answer": "D",
+     "explain": "Số ở giữa là 189 / 7 = 27. Số lớn nhất là 27 + 3 × 2 = 33."
+    },
+    {
+     "id": "Q5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Máy hỏng giữa chừng và máy bổ sung",
+     "stem": "10 máy cùng loại dự kiến làm xong một đơn hàng trong 12 giờ. Sau 4 giờ, 2 máy bị hỏng và không sửa được. Các máy còn lại chạy thêm 3 giờ thì xưởng bổ sung một số máy mới, mỗi máy mới nhanh gấp 1,5 lần máy cũ. Cần bổ sung ít nhất bao nhiêu máy mới để đơn hàng xong không muộn hơn dự kiến?",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "C",
+     "explain": "Tổng việc 120 giờ-máy, đã làm 40 + 24 = 64, còn 56 trong 5 giờ, tức 11,2 mỗi giờ. Cần thêm 3,2; chia 1,5 được hơn 2 nên cần 3 máy."
+    },
+    {
+     "id": "Q6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đếm số để tích hai số liên tiếp chia hết cho 15",
+     "stem": "Có bao nhiêu số nguyên dương n không vượt quá 200 sao cho n(n + 1) chia hết cho 15?",
+     "choices": [
+      "52",
+      "53",
+      "54",
+      "56",
+      "67"
+     ],
+     "answer": "B",
+     "explain": "Trong mỗi 15 số liên tiếp, n có số dư 0, 5, 9 hoặc 14. Từ 1 đến 195 có 13 × 4 = 52 số; từ 196 đến 200 thêm đúng số 200. Tổng 53."
+    },
+    {
+     "id": "Q7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Xác suất tích hai số chia hết cho 6",
+     "stem": "Chọn ngẫu nhiên hai số khác nhau từ các số nguyên 1 đến 12. Xác suất để tích của hai số đó chia hết cho 6 là bao nhiêu?",
+     "choices": [
+      "5/22",
+      "1/3",
+      "9/22",
+      "29/66",
+      "37/66"
+     ],
+     "answer": "D",
+     "explain": "Có 66 cặp. Tích không chia hết cho 6 khi cả hai số lẻ (15 cặp) hoặc không số nào chia hết cho 3 (28 cặp), trừ phần trùng (6 cặp): 37. Còn 29/66."
+    },
+    {
+     "id": "Q8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Giảm giá đợt hai để đạt mức lãi chung",
+     "stem": "Một cửa hàng bán 60% lô hàng với mức lãi 40% so với giá vốn, rồi bán hết phần còn lại với giá thấp hơn. Tính cả lô, cửa hàng lãi 12% so với giá vốn. Giá bán đợt sau thấp hơn giá bán đợt đầu bao nhiêu phần trăm?",
+     "choices": [
+      "15%",
+      "30%",
+      "35%",
+      "40%",
+      "50%"
+     ],
+     "answer": "E",
+     "explain": "Đặt giá vốn là 1: 0,6 × 1,4 + 0,4p = 1,12 nên p = 0,7. So với 1,4 thì thấp hơn 50%."
+    },
+    {
+     "id": "Q9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Phương trình bậc hai chứa trị tuyệt đối",
+     "stem": "Tổng tất cả các nghiệm thực của phương trình x² − 6x − 5|x − 3| + 3 = 0 bằng bao nhiêu?",
+     "choices": [
+      "6",
+      "9",
+      "12",
+      "15",
+      "18"
+     ],
+     "answer": "A",
+     "explain": "Đặt t = |x − 3| ≥ 0, khi đó x² − 6x = t² − 9 và t² − 5t − 6 = 0, nên t = 6. Nghiệm là 9 và −3, tổng bằng 6."
+    },
+    {
+     "id": "Q10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đếm số ba chữ số theo tổng chữ số",
+     "stem": "Có bao nhiêu số nguyên có ba chữ số mà tổng các chữ số bằng 11?",
+     "choices": [
+      "55",
+      "61",
+      "64",
+      "66",
+      "72"
+     ],
+     "answer": "B",
+     "explain": "Đặt a = chữ số hàng trăm trừ 1, ta có a + b + c = 10 với a ≤ 8, b ≤ 9, c ≤ 9. Có C(12,2) = 66 bộ, trừ 3 bộ có a ≥ 9, 1 bộ b = 10, 1 bộ c = 10: còn 61."
+    },
+    {
+     "id": "Q11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đổi tốc độ, đến sớm hoặc muộn",
+     "stem": "Một xe đi một quãng đường với tốc độ không đổi. Nếu chạy nhanh hơn 10 km/h thì xe đến sớm hơn 1 giờ, còn nếu chạy chậm hơn 10 km/h thì xe đến muộn hơn 1 giờ 30 phút. Quãng đường dài bao nhiêu km?",
+     "choices": [
+      "240",
+      "280",
+      "300",
+      "320",
+      "360"
+     ],
+     "answer": "C",
+     "explain": "(v + 10)(t − 1) = vt và (v − 10)(t + 1,5) = vt cho t = 6, v = 50. Quãng đường 300 km."
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "ten": "Verbal",
+   "ten_en": "Verbal",
+   "phut": 22,
+   "ghichu": "11 câu, 22 phút: Lập luận (CR) và Đọc hiểu (RC).",
+   "items": [
+    {
+     "id": "V1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Giả định",
+     "stem": "Một rạp chiếu phim định nhắn tin nhắc giờ chiếu cho khách đã mua vé trước, vì tin rằng nhờ đó số ghế đã bán mà bị bỏ trống sẽ giảm.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Chi phí gửi tin nhắn thấp hơn số tiền rạp mất đi do những chiếc ghế đã bán bị bỏ trống.",
+      "Trong số khách mua vé rồi không đến, có một phần là do họ thật sự quên giờ chiếu.",
+      "Gần như mọi khách mua vé rồi không đến đều là do họ đã không nhớ đúng giờ chiếu.",
+      "Những khách mua vé ngay tại quầy ít khi bỏ ghế trống hơn những khách mua trước.",
+      "Các rạp chiếu phim khác trong thành phố chưa hề nhắn tin nhắc giờ cho khách hàng."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Nhắn tin nhắc giờ sẽ giảm số ghế bỏ trống.",
+      "lohong": "Lời nhắc chỉ có tác dụng nếu có người vắng mặt vì quên.",
+      "dapan": "(B). Phủ định (B): không ai vắng vì quên thì tin nhắn vô ích. (C) quá mạnh."
+     }
+    },
+    {
+     "id": "V2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Làm yếu",
+     "stem": "Ở công ty K, những nhân viên ngồi cạnh cửa sổ có điểm đánh giá công việc cao hơn những người ngồi xa cửa sổ. Trưởng phòng kết luận rằng ánh sáng tự nhiên giúp nhân viên làm việc tốt hơn.\n\nĐiều nào sau đây làm yếu kết luận trên nhiều nhất?",
+     "choices": [
+      "Nhiều người ngồi xa cửa sổ cho biết họ cũng muốn được chuyển đến chỗ sáng hơn.",
+      "Điểm đánh giá trung bình của cả công ty năm nay thấp hơn đôi chút so với năm trước.",
+      "Người ngồi cạnh cửa sổ cho biết họ hài lòng về chỗ làm hơn những người còn lại.",
+      "Chỗ cạnh cửa sổ thường được dành làm phần thưởng cho người có điểm đánh giá cao.",
+      "Ở một công ty khác cùng ngành, rất ít nhân viên được bố trí ngồi gần cửa sổ lớn."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Làm yếu quan hệ nhân quả.",
+      "ketluan": "Ánh sáng tự nhiên làm tăng hiệu quả công việc.",
+      "lohong": "Chiều nhân quả có thể ngược: làm tốt nên mới được ngồi cạnh cửa sổ.",
+      "dapan": "(D) cho thấy nhân quả đảo chiều. (C) chỉ nói về sự hài lòng, không phải hiệu quả."
+     }
+    },
+    {
+     "id": "V3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Ý chính",
+     "stem": "Ý chính của bài là gì?",
+     "choices": [
+      "Giải thích vì sao bạn bè thường đông bạn hơn và nêu cách dùng có điều kiện của nó.",
+      "Chứng minh rằng theo dõi bạn bè nên thay hẳn việc lấy mẫu ngẫu nhiên trong dịch tễ.",
+      "Bác bỏ quan niệm phổ biến rằng phần lớn mọi người kém quảng giao hơn bạn của mình.",
+      "So sánh cách tin đồn và virus lan truyền qua những loại quan hệ bạn bè khác nhau.",
+      "Cho rằng muốn dự báo dịch bệnh thì trước hết phải vẽ được toàn bộ mạng quan hệ."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Ý chính.",
+      "ketluan": "Một hệ quả của cách đếm có thể giúp cảnh báo sớm, trong những điều kiện nhất định.",
+      "lohong": "Đáp án nhiễu nói quá hoặc chỉ lấy một chi tiết.",
+      "dapan": "(A). (B) trái đoạn 4, (E) trái câu cuối đoạn 2, (C) và (D) chỉ là ý phụ."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Chi tiết",
+     "stem": "Theo bài, vì sao đường cong ca bệnh của nhóm được nêu tên đi trước đường cong của cả trường?",
+     "choices": [
+      "Họ được theo dõi sát sao hơn nên các ca bệnh được ghi nhận sớm hơn người khác.",
+      "Họ vốn có sức đề kháng kém hơn mức trung bình của sinh viên trong toàn trường.",
+      "Họ được chọn từ những sinh viên đã có triệu chứng ngay khi đợt cúm mới bắt đầu.",
+      "Họ đều là bạn của nhau nên bệnh lây quanh quẩn trong nhóm trước khi lan ra ngoài.",
+      "Họ trung bình tiếp xúc với nhiều người hơn nên thường bị lây bệnh từ sớm hơn."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Chi tiết.",
+      "ketluan": "Đoạn 2: nhóm được nêu tên có nhiều mối tiếp xúc hơn.",
+      "lohong": "Đáp án nhiễu thêm cơ chế mà bài không nói.",
+      "dapan": "(E), theo đoạn 2."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Suy luận",
+     "stem": "Từ bài có thể suy ra điều nào sau đây?",
+     "choices": [
+      "Nơi số bạn rất chênh lệch, tỉ lệ bệnh ở nhóm được nêu tên bằng tỉ lệ toàn trường.",
+      "Người nào được chọn ngẫu nhiên cũng có ít bạn hơn người mà chính họ nêu tên ra.",
+      "Nơi ai cũng có số bạn như nhau, việc nhờ nêu tên khó giúp cảnh báo dịch sớm hơn.",
+      "Nếu đã vẽ được toàn bộ mạng quan hệ thì việc nhờ nêu tên sẽ báo động sớm hơn nữa.",
+      "Thứ gì lan truyền được qua điện thoại thì không thể theo dõi bằng cách nêu tên bạn."
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Suy luận.",
+      "ketluan": "Lợi thế phụ thuộc vào chênh lệch số quan hệ.",
+      "lohong": "(B) biến kết quả trung bình thành đúng cho mọi người; (E) nói quá về điện thoại.",
+      "dapan": "(C), theo đoạn 3. (A) trái đoạn 4."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Áp dụng",
+     "stem": "Cách làm ở đoạn 2 phù hợp nhất với nhiệm vụ nào sau đây?",
+     "choices": [
+      "Ước tính tỉ lệ đã mắc một bệnh lây qua tiếp xúc ở khu nội trú có số bạn rất chênh lệch.",
+      "Báo động sớm một bệnh lây qua tiếp xúc ở một khu nội trú có số bạn rất chênh lệch.",
+      "Báo động sớm một bệnh lây qua nguồn nước ở một thị trấn có số bạn rất chênh lệch.",
+      "Báo động sớm một bệnh lây qua tiếp xúc ở một trại mà ai cũng chỉ gặp đúng tổ mình.",
+      "Báo động sớm một bệnh lây qua tiếp xúc giữa những người chỉ quen nhau trên mạng."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Áp dụng.",
+      "ketluan": "Cần đủ: mục tiêu phát hiện sớm, số quan hệ chênh lệch, quan hệ đúng loại lây truyền.",
+      "lohong": "Mỗi đáp án nhiễu thiếu đúng một điều kiện.",
+      "dapan": "(B). (A) là đo đạc, (C) và (E) sai đường lây, (D) thiếu chênh lệch."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Giả định",
+     "stem": "Một hãng bảo hiểm thấy chủ xe có lắp camera hành trình nộp hồ sơ bồi thường ít hơn chủ xe không lắp. Hãng định giảm phí cho người chịu lắp camera, vì tin rằng camera khiến người ta lái cẩn thận hơn nên tiền bồi thường sẽ giảm.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Mức giảm phí đủ lớn để mọi chủ xe chưa có camera đều quyết định lắp thêm một chiếc.",
+      "Hình ảnh từ camera giúp hãng phân định lỗi trong tai nạn nhanh và chính xác hơn trước.",
+      "Chủ xe đã lắp camera không lái xe nhiều hơn hẳn so với những chủ xe chưa hề lắp.",
+      "Chênh lệch ấy không chỉ đơn thuần do những người vốn lái cẩn thận thường tự lắp camera hơn.",
+      "Trước khi lắp camera, những chủ xe ấy nộp hồ sơ nhiều hơn mức trung bình của hãng."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Khuyến khích lắp camera sẽ giảm tiền bồi thường.",
+      "lohong": "Chênh lệch có thể do người cẩn thận tự chọn lắp camera.",
+      "dapan": "(D). Phủ định (D): camera không thay đổi cách lái, người lắp thêm nhờ giảm phí vẫn lái như cũ. (C) đảo chiều: họ lái nhiều hơn mà vẫn ít hồ sơ thì lập luận còn mạnh hơn."
+     }
+    },
+    {
+     "id": "V8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Nghịch lý",
+     "stem": "Một thành phố cho thuê xe đạp, cước tính theo thời gian và nửa giờ đầu miễn phí. Sau khi mở thêm nhiều trạm, số lượt thuê mỗi ngày tăng mạnh, nhưng tiền cước thu được lại giảm dù giá không đổi.\n\nĐiều nào sau đây giải thích tốt nhất nghịch lý trên?",
+     "choices": [
+      "Nhiều người mới đến thuê xe trước đây vẫn đi lại hằng ngày bằng xe buýt thành phố.",
+      "Chi phí bảo dưỡng tăng lên đáng kể vì số trạm và số xe đạp đều nhiều hơn trước đó.",
+      "Số xe đạp được đưa thêm vào sử dụng tăng chậm hơn số trạm mới mở trong thành phố.",
+      "Các trạm mới chủ yếu nằm ở ngoại ô, nơi các điểm đến cách nhau xa hơn trung tâm.",
+      "Nhờ có trạm ở gần hơn, đa số chuyến đi nay kết thúc trước khi hết giờ miễn phí."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Giải thích nghịch lý.",
+      "ketluan": "Cần giải thích vì sao lượt thuê tăng mà tiền cước giảm.",
+      "lohong": "Tiền cước phụ thuộc thời gian mỗi chuyến, không chỉ số lượt.",
+      "dapan": "(E). (D) làm chuyến đi dài hơn nên đi ngược chiều; (B) nói về chi phí, không phải tiền cước."
+     }
+    },
+    {
+     "id": "V9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Suy luận",
+     "stem": "Năm nay tổng doanh thu của một chuỗi cà phê tăng 10% so với năm ngoái, còn số cửa hàng tăng 25%. Mọi cửa hàng cũ đều vẫn hoạt động, tổng doanh thu của riêng chúng không đổi, và chuỗi chỉ có thêm cửa hàng mới.\n\nĐiều nào sau đây chắc chắn đúng về năm nay?",
+     "choices": [
+      "Trung bình một cửa hàng mới thu được ít hơn trung bình một cửa hàng đã có từ trước.",
+      "Mỗi cửa hàng mới đều thu được ít hơn bất kỳ cửa hàng nào đã mở từ trước năm nay.",
+      "Lợi nhuận tính trên mỗi cửa hàng của cả chuỗi đã thấp hơn đáng kể so với năm ngoái.",
+      "Một phần khách của các cửa hàng mới là khách đã bỏ các cửa hàng cũ để chuyển sang.",
+      "Nếu không mở thêm cửa hàng nào, tổng doanh thu của chuỗi đã giảm so với năm ngoái."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Suy luận chắc chắn đúng.",
+      "ketluan": "Cửa hàng mới bằng 25% số cửa hàng cũ nhưng chỉ mang về 10% doanh thu cũ.",
+      "lohong": "(B) chuyển từ trung bình sang từng cửa hàng; các đáp án khác cần thêm dữ kiện.",
+      "dapan": "(A): trung bình cửa hàng mới chỉ bằng 40% trung bình cửa hàng cũ."
+     }
+    },
+    {
+     "id": "V10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Đánh giá kế hoạch",
+     "stem": "Một bệnh viện định cho người tái khám bệnh mạn tính được khám qua video, do chính các bác sĩ đang khám trực tiếp đảm nhận, để rút ngắn thời gian chờ bác sĩ của những người vẫn phải đến viện.\n\nCâu hỏi nào hữu ích nhất để đánh giá kế hoạch này?",
+     "choices": [
+      "Người tái khám qua video có hài lòng bằng khi được gặp bác sĩ trực tiếp hay không?",
+      "Chi phí mua phần mềm khám qua video có được quỹ bảo hiểm y tế chi trả toàn bộ hay không?",
+      "Một lượt khám qua video có tốn của bác sĩ ít thời gian hơn lượt trực tiếp hay không?",
+      "Phần lớn người tái khám hiện có sống cách bệnh viện hơn mười cây số hay không?",
+      "Các bệnh viện khác trong tỉnh đã cho người bệnh tái khám qua video từ lâu hay chưa?"
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Đánh giá kế hoạch.",
+      "ketluan": "Khám qua video sẽ giảm thời gian chờ bác sĩ của người đến viện.",
+      "lohong": "Cùng một nhóm bác sĩ làm cả hai việc, nên thời gian chỉ được giải phóng nếu lượt video ngắn hơn.",
+      "dapan": "(C). Nếu lượt video tốn thời gian như cũ thì hàng chờ không ngắn đi."
+     }
+    },
+    {
+     "id": "V11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Hoàn thành lập luận",
+     "stem": "Một báo cáo cho thấy doanh nghiệp nhỏ được quỹ H cho vay có tỉ lệ còn hoạt động sau ba năm cao hơn hẳn doanh nghiệp không vay. Tuy vậy, điều này chưa chứng tỏ khoản vay giúp doanh nghiệp tồn tại, vì quỹ H ______.\n\nCụm nào hoàn thành lập luận hợp lý nhất?",
+     "choices": [
+      "thu lãi suất thấp hơn đáng kể so với mức mà phần lớn ngân hàng thương mại đang áp dụng",
+      "không theo dõi xem doanh nghiệp đã dùng số tiền vay vào những hạng mục cụ thể nào",
+      "đã cho vay nhiều doanh nghiệp thuộc những ngành có tỉ lệ phải đóng cửa cao nhất",
+      "mới chỉ hoạt động ở một số tỉnh chứ chưa mở rộng ra phạm vi trên toàn quốc",
+      "chỉ giải ngân cho những hồ sơ mà người thẩm định chấm là có nhiều triển vọng nhất"
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Hoàn thành lập luận.",
+      "ketluan": "Chênh lệch chưa chứng tỏ khoản vay có tác dụng.",
+      "lohong": "Cần một lý do khác khiến nhóm được vay vốn dễ sống sót hơn.",
+      "dapan": "(E): thiên lệch chọn lọc. (C) lại làm cho tác dụng của khoản vay đáng tin hơn."
+     }
+    }
+   ],
+   "passages": {
+    "p1": [
+     "(1) Hãy hỏi một người xem họ có bao nhiêu bạn, rồi hỏi từng người bạn ấy cùng câu đó. Phần lớn người ta sẽ thấy bạn của mình, tính trung bình, có nhiều bạn hơn mình. Điều này thường được gọi là “nghịch lý tình bạn”, nhưng nó chẳng có gì mâu thuẫn, cũng không cho thấy con người ta kém quảng giao hơn họ tưởng. Nó đến từ cách đếm. Một người có năm mươi bạn xuất hiện trong năm mươi danh sách bạn bè, còn người chỉ có hai bạn xuất hiện trong hai danh sách. Khi đi từ một người sang bạn của họ, ta có nhiều lối dẫn đến người đông bạn hơn.",
+     "(2) Nhận xét ấy từng được xem như một chuyện lạ của số học, cho đến khi một số nhà nghiên cứu nghĩ đến việc dùng nó. Muốn phát hiện sớm một đợt cúm trong trường đại học, cách thông thường là theo dõi một mẫu sinh viên chọn ngẫu nhiên. Cách khác là chọn ngẫu nhiên một nhóm, đề nghị mỗi người nêu tên một người bạn, rồi theo dõi chính những người được nêu tên. Nhóm thứ hai này trung bình có nhiều mối tiếp xúc hơn, nên dễ mắc bệnh sớm hơn; đường cong ca bệnh của họ vì thế đi trước đường cong của cả trường, cho nhà chức trách thêm thời gian chuẩn bị. Điều đáng chú ý là không ai cần vẽ ra toàn bộ mạng lưới quan hệ, một việc tốn kém và nhiều khi bất khả thi.",
+     "(3) Tuy vậy, lợi thế này không tự nhiên mà có. Nó dựa trên sự chênh lệch về số quan hệ: nếu ai cũng có số bạn gần bằng nhau, người được nêu tên chẳng khác gì người được chọn ngẫu nhiên. Nó còn đòi hỏi quan hệ được nêu tên phải đúng là loại quan hệ mà thứ ta theo dõi lan truyền qua. Một người bạn thân ở xa, chỉ trò chuyện qua điện thoại, có thể rất quan trọng đối với đường đi của một tin đồn nhưng vô can đối với đường đi của virus.",
+     "(4) Cũng cần phân biệt phát hiện sớm với đo đạc đúng. Chính vì nhóm được nêu tên không đại diện cho toàn trường, tỉ lệ mắc bệnh trong nhóm ấy không thể được đem làm tỉ lệ mắc bệnh của trường. Họ giống con chim hoàng yến trong hầm mỏ hơn là một cuộc tổng điều tra: giá trị của họ nằm ở chỗ báo động trước, còn muốn biết quy mô của đợt dịch, ta vẫn phải hỏi một mẫu ngẫu nhiên."
+    ]
+   }
+  },
+  {
+   "key": "DI",
+   "ten": "Data Insights",
+   "ten_en": "Data Insights",
+   "phut": 23,
+   "ghichu": "10 câu, 23 phút. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+   "items": [
+    {
+     "id": "DI1",
+     "type": "ds",
+     "kho": 2,
+     "chude": "DS · Xác suất lấy bi",
+     "stem": "Một hộp chỉ có bi đỏ và bi xanh. Lấy ngẫu nhiên một viên, xác suất được bi đỏ là bao nhiêu?",
+     "s1": "Số bi xanh nhiều hơn số bi đỏ 6 viên.",
+     "s2": "Nếu bỏ ra 6 viên bi xanh thì xác suất lấy được bi đỏ là 1/2.",
+     "answer": "E",
+     "explain": "(1) không cho biết tổng số bi. (2) nói rằng sau khi bỏ 6 bi xanh thì hai màu bằng nhau, tức đúng thông tin của (1). Gộp lại vẫn thiếu. Chọn E."
+    },
+    {
+     "id": "DI2",
+     "type": "blanks",
+     "kho": 2,
+     "data": "br",
+     "chude": "Đọc biểu đồ · Cột",
+     "stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Ba dòng có doanh số cao nhất chiếm ___ tổng doanh số của sáu dòng.",
+       "options": [
+        "60%",
+        "65%",
+        "70%",
+        "75%"
+       ],
+       "answer": "70%"
+      },
+      {
+       "label": "Để bằng doanh số dòng N, doanh số dòng R phải tăng thêm ___.",
+       "options": [
+        "56%",
+        "125%",
+        "200%",
+        "225%"
+       ],
+       "answer": "125%"
+      }
+     ],
+     "explain": "Tổng 1.600; ba dòng đầu 1.120, bằng 70%. R = 160, N = 360, phải tăng 200 / 160 = 125%."
+    },
+    {
+     "id": "DI3",
+     "type": "twopart",
+     "kho": 2,
+     "chude": "Two-part · Ca ngày và ca đêm",
+     "stem": "Một nhân viên được trả 240 nghìn đồng cho mỗi ca ngày và 320 nghìn đồng cho mỗi ca đêm. Tháng này người đó làm 22 ca và nhận đúng 5.920 nghìn đồng.\n\nChọn số ca ngày và số ca đêm.",
+     "cols": [
+      "Ca ngày",
+      "Ca đêm"
+     ],
+     "options": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
+     ],
+     "answer": [
+      "14",
+      "8"
+     ],
+     "explain": "Nếu cả 22 ca là ca ngày thì được 5.280. Phần dư 640 chia cho chênh lệch 80 được 8 ca đêm, còn 14 ca ngày."
+    },
+    {
+     "id": "DI4",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · So sánh hai số thực",
+     "stem": "x và y là hai số thực. x có lớn hơn y không?",
+     "s1": "x³ > x²y",
+     "s2": "x|x| > y|y|",
+     "answer": "D",
+     "explain": "(1): x²(x − y) > 0 nên x ≠ 0 và x > y. (2): hàm t|t| luôn tăng theo t nên x > y. Mỗi dữ kiện đều đủ. Chọn D."
+    },
+    {
+     "id": "DI5",
+     "type": "tf",
+     "kho": 3,
+     "data": "ta",
+     "chude": "Phân tích bảng",
+     "stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+     "statements": [
+      "Trung vị số khách trên mỗi chuyến của mười tuyến lớn hơn 39.",
+      "Tuyến có tỉ lệ đúng giờ cao nhất cũng có số khách trên mỗi km thấp nhất.",
+      "Số khách trên mỗi chuyến tính gộp của nhóm Trục cao hơn của nhóm Nhánh trên 60%."
+     ],
+     "answer": [
+      "D",
+      "S",
+      "S"
+     ],
+     "explain": "(a) Trung vị là 39,5. (b) Đúng giờ cao nhất là N07, ít khách trên mỗi km nhất là N09. (c) Trục 54,2 so với Nhánh 34,2, cao hơn khoảng 59%,"
+    },
+    {
+     "id": "DI6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Multi-source · Chi phí đặt suất ăn",
+     "stem": "Nếu chọn nhà cung cấp đáp ứng mọi yêu cầu với tổng chi phí thấp nhất, anh Phúc phải trả bao nhiêu?",
+     "choices": [
+      "11,80 triệu đồng",
+      "12,60 triệu đồng",
+      "13,55 triệu đồng",
+      "13,60 triệu đồng",
+      "13,81 triệu đồng"
+     ],
+     "answer": "D",
+     "explain": "Mai không đủ 120 suất, Sen không có món chay. Trúc: 200 × 62 + 40 × 10 + 800 = 13.600. Lan chỉ được giảm ngày hai: 5.200 + 7.410 + 200 + 1.000 = 13.810.",
+     "data": "ms"
+    },
+    {
+     "id": "DI7",
+     "type": "tf",
+     "kho": 3,
+     "data": "ms",
+     "chude": "Multi-source · Thay đổi điều kiện",
+     "stem": "Các nguồn có cho thấy mỗi nhận định sau là đúng không? Chọn **Có** hoặc **Không**.",
+     "labels": [
+      "Có",
+      "Không"
+     ],
+     "statements": [
+      "Nếu nhà Lan giảm 5% cho cả hai ngày, đó là nhà rẻ nhất trong các nhà đạt yêu cầu.",
+      "Nếu tỉ lệ người ăn chay là 40%, nhà Lan sẽ có tổng chi phí thấp hơn nhà Trúc.",
+      "Nếu mỗi ngày được chọn một nhà riêng, tổng chi phí thấp nhất sẽ dưới 13,60 triệu."
+     ],
+     "answer": [
+      "D",
+      "S",
+      "D"
+     ],
+     "explain": "(a) Lan 13.550 so với Trúc 13.600. (b) Lan 14.010, Trúc 14.000. (c) Ngày đầu chọn Mai 5.100, ngày hai chọn Lan 8.030, tổng 13.130."
+    },
+    {
+     "id": "DI8",
+     "type": "blanks",
+     "kho": 3,
+     "data": "sc",
+     "chude": "Đọc biểu đồ · Phân tán",
+     "stem": "Mỗi điểm là một đơn hàng. Thời gian hứa giao là 8 phút cộng thêm 3 phút cho mỗi km; đơn giao lâu hơn thời gian hứa được bồi hoàn. Chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Số đơn được bồi hoàn là ___.",
+       "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "answer": "5"
+      },
+      {
+       "label": "Số đơn có tốc độ giao trung bình trên 20 km/h là ___.",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "answer": "3"
+      }
+     ],
+     "explain": "Bồi hoàn khi thời gian > 3d + 8: các đơn 2, 4, 6 (28 phút), 8 và 10 km, tổng 5. Trên 20 km/h nghĩa là thời gian < 3d: (6; 16), (9; 24), (12; 34), tổng 3."
+    },
+    {
+     "id": "DI9",
+     "type": "twopart",
+     "kho": 3,
+     "chude": "Two-part · Giả định và làm yếu",
+     "stem": "Một chuỗi nhà sách thấy các cửa hàng có góc đọc miễn phí bán được nhiều sách hơn các cửa hàng còn lại. Ban giám đốc định lắp góc đọc cho mọi cửa hàng vì tin rằng như vậy sẽ tăng doanh số.\n\nChọn một giả định mà lập luận dựa vào và một phát hiện làm yếu lập luận nhiều nhất.",
+     "cols": [
+      "Giả định",
+      "Làm yếu"
+     ],
+     "options": [
+      "Góc đọc không phải chỉ được đặt ở những cửa hàng vốn đã bán chạy từ trước đó.",
+      "Ở vài cửa hàng vừa thêm góc đọc, nhiều khách đọc hết sách tại chỗ rồi không mua.",
+      "Mỗi khách đã ngồi ở góc đọc đều mua ít nhất một cuốn sách trước khi ra về.",
+      "Chi phí lắp góc đọc được bù lại chỉ sau vài tháng nhờ tiền bán sách tăng thêm.",
+      "Các cửa hàng có góc đọc thường mở cửa muộn hơn vào những ngày nghỉ cuối tuần.",
+      "Nhiều khách cho biết họ thích ghé những nhà sách có chỗ ngồi đọc rộng rãi."
+     ],
+     "answer": [
+      "Góc đọc không phải chỉ được đặt ở những cửa hàng vốn đã bán chạy từ trước đó.",
+      "Ở vài cửa hàng vừa thêm góc đọc, nhiều khách đọc hết sách tại chỗ rồi không mua."
+     ],
+     "explain": "Giả định: chiều nhân quả không chỉ là cửa hàng bán chạy mới được lắp góc đọc. Làm yếu: chính góc đọc khiến khách đọc thay vì mua. Phát biểu về việc mọi khách đều mua là quá mạnh, không cần thiết."
+    },
+    {
+     "id": "DI10",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Điểm trung bình của hai nhóm",
+     "stem": "Điểm trung bình của cả lớp, gồm học sinh nam và nữ, có lớn hơn 7 không?",
+     "s1": "Điểm trung bình của nam là 6,5 và của nữ là 7,8.",
+     "s2": "Số học sinh nữ nhiều hơn số học sinh nam.",
+     "answer": "C",
+     "explain": "(1): điểm cả lớp lớn hơn 7 khi tỉ lệ nữ trên 0,5/1,3, chưa biết tỉ lệ. (2) không có điểm. Gộp: tỉ lệ nữ trên một nửa nên điểm cả lớp trên 7,15. Chọn C."
+    }
+   ],
+   "data": {
+    "br": {
+     "kind": "bars",
+     "title": "Doanh số quý của sáu dòng sản phẩm",
+     "bars": [
+      [
+       "M",
+       440
+      ],
+      [
+       "N",
+       360
+      ],
+      [
+       "P",
+       320
+      ],
+      [
+       "Q",
+       240
+      ],
+      [
+       "R",
+       160
+      ],
+      [
+       "S",
+       80
+      ]
+     ],
+     "unit": "triệu đồng"
+    },
+    "ta": {
+     "kind": "table",
+     "sort": true,
+     "title": "Hoạt động một ngày của mười tuyến xe buýt",
+     "head": [
+      "Tuyến",
+      "Loại",
+      "Dài (km)",
+      "Số chuyến",
+      "Số khách",
+      "Đúng giờ (%)"
+     ],
+     "rows": [
+      [
+       "T01",
+       "Trục",
+       "20",
+       "90",
+       "4.950",
+       "82"
+      ],
+      [
+       "T02",
+       "Trục",
+       "16",
+       "100",
+       "5.200",
+       "78"
+      ],
+      [
+       "T03",
+       "Trục",
+       "25",
+       "70",
+       "3.640",
+       "86"
+      ],
+      [
+       "T04",
+       "Trục",
+       "18",
+       "80",
+       "4.640",
+       "75"
+      ],
+      [
+       "N05",
+       "Nhánh",
+       "10",
+       "60",
+       "1.860",
+       "91"
+      ],
+      [
+       "N06",
+       "Nhánh",
+       "8",
+       "50",
+       "1.700",
+       "88"
+      ],
+      [
+       "N07",
+       "Nhánh",
+       "12",
+       "40",
+       "1.640",
+       "94"
+      ],
+      [
+       "N08",
+       "Nhánh",
+       "9",
+       "55",
+       "2.090",
+       "84"
+      ],
+      [
+       "N09",
+       "Nhánh",
+       "15",
+       "45",
+       "1.620",
+       "89"
+      ],
+      [
+       "N10",
+       "Nhánh",
+       "7",
+       "70",
+       "2.030",
+       "93"
+      ]
+     ],
+     "note": "Số chuyến và số khách tính cho cả ngày."
+    },
+    "ms": {
+     "kind": "tabs",
+     "tabs": [
+      {
+       "name": "Thư của anh Phúc",
+       "paras": [
+        "Hội thảo kéo dài hai ngày: ngày đầu 80 người, ngày hai 120 người, mỗi người một suất trưa mỗi ngày. Mỗi ngày có 20% số người ăn chay và phải có suất chay cho họ.",
+        "Chỉ đặt một nhà cung cấp cho cả hai ngày, và nhà đó phải giao đủ số suất của từng ngày."
+       ]
+      },
+      {
+       "name": "Bảng giá",
+       "head": [
+        "Nhà cung cấp",
+        "Giá mỗi suất (nghìn)",
+        "Phụ thu mỗi suất chay (nghìn)",
+        "Tối đa mỗi ngày (suất)",
+        "Phí giao mỗi ngày (nghìn)"
+       ],
+       "rows": [
+        [
+         "Mai",
+         "60",
+         "0",
+         "100",
+         "300"
+        ],
+        [
+         "Lan",
+         "65",
+         "5",
+         "200",
+         "500"
+        ],
+        [
+         "Trúc",
+         "62",
+         "10",
+         "150",
+         "400"
+        ],
+        [
+         "Sen",
+         "55",
+         "Không có món chay",
+         "200",
+         "400"
+        ]
+       ],
+       "note": "Giá niêm yết, chưa tính ưu đãi."
+      },
+      {
+       "name": "Ghi chú ưu đãi",
+       "paras": [
+        "Nhà Lan giảm 5% giá suất cho riêng những ngày đặt từ 100 suất trở lên.",
+        "Mức giảm không áp dụng cho phụ thu suất chay và phí giao. Các nhà khác không có ưu đãi."
+       ]
+      }
+     ]
+    },
+    "sc": {
+     "kind": "scatter",
+     "title": "Quãng đường và thời gian giao của 12 đơn hàng",
+     "points": [
+      [
+       1,
+       9
+      ],
+      [
+       2,
+       16
+      ],
+      [
+       3,
+       15
+      ],
+      [
+       4,
+       22
+      ],
+      [
+       5,
+       21
+      ],
+      [
+       6,
+       28
+      ],
+      [
+       6,
+       16
+      ],
+      [
+       7,
+       25
+      ],
+      [
+       8,
+       36
+      ],
+      [
+       9,
+       24
+      ],
+      [
+       10,
+       40
+      ],
+      [
+       12,
+       34
+      ]
+     ],
+     "xmin": 0,
+     "xmax": 14,
+     "xnum": 7,
+     "ymin": 0,
+     "ymax": 45,
+     "ynum": 9,
+     "xlabel": "Quãng đường (km)",
+     "ylabel": "Thời gian giao (phút)"
+    }
+   }
+  }
+ ]
+}
