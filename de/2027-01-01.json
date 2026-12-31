@@ -1,0 +1,883 @@
+{
+ "id": "2027-01-01",
+ "so": 17,
+ "ngay": "01/01/2027",
+ "sections": [
+  {
+   "key": "Q",
+   "ten": "Toán",
+   "ten_en": "Quantitative",
+   "phut": 24,
+   "ghichu": "11 câu Problem Solving, 24 phút, không dùng máy tính. Chỉ số học và đại số.",
+   "items": [
+    {
+     "id": "Q1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Chia tiền theo phần còn lại",
+     "stem": "Ba người chia một khoản tiền thưởng. An nhận 1/3 khoản tiền và thêm 40 nghìn đồng. Bình nhận một nửa số tiền còn lại sau phần của An. Chi nhận toàn bộ số cuối cùng, là 100 nghìn đồng. Khoản tiền thưởng ban đầu là bao nhiêu nghìn đồng?",
+     "choices": [
+      "300",
+      "330",
+      "360",
+      "390",
+      "420"
+     ],
+     "answer": "C",
+     "explain": "Bình và Chi bằng nhau nên số còn lại sau An là 200. Vậy 2T/3 − 40 = 200, T = 360."
+    },
+    {
+     "id": "Q2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Biến đổi lũy thừa",
+     "stem": "Nếu 2^x = 5 thì 4^(x+1) − 2^(x−1) bằng bao nhiêu?",
+     "choices": [
+      "97,5",
+      "98",
+      "99",
+      "105",
+      "110"
+     ],
+     "answer": "A",
+     "explain": "4^(x+1) = 4 × (2^x)² = 100. 2^(x−1) = 5/2. Hiệu là 97,5."
+    },
+    {
+     "id": "Q3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Chuỗi tỉ số hai bước",
+     "stem": "Ba số dương x, y, z thỏa x/y = 3/4 và y/z = 2/5. Giá trị của (x + y)/(y + z) là bao nhiêu?",
+     "choices": [
+      "3/10",
+      "7/20",
+      "2/5",
+      "1/2",
+      "7/10"
+     ],
+     "answer": "D",
+     "explain": "Chọn y = 4 thì x = 3, z = 10. Tỉ số là 7/14 = 1/2."
+    },
+    {
+     "id": "Q4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Số dư của biểu thức bậc hai",
+     "stem": "Số nguyên dương n chia cho 12 dư 7. Số n² + n chia cho 12 dư bao nhiêu?",
+     "choices": [
+      "0",
+      "2",
+      "4",
+      "6",
+      "8"
+     ],
+     "answer": "E",
+     "explain": "Thay n = 7: 49 + 7 = 56, chia 12 dư 8."
+    },
+    {
+     "id": "Q5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Giảm giá vé, tăng lượng khách",
+     "stem": "Một bảo tàng giảm giá vé x% thì số lượt khách tăng 2x%. Sau thay đổi, doanh thu bán vé tăng đúng 12%. Giá trị nhỏ nhất có thể của x là bao nhiêu?",
+     "choices": [
+      "12",
+      "20",
+      "24",
+      "30",
+      "40"
+     ],
+     "answer": "B",
+     "explain": "Đặt p = x/100: (1 − p)(1 + 2p) = 1,12, tức 2p² − p + 0,12 = 0. Nghiệm p = 0,2 hoặc 0,3. Giá trị nhỏ nhất là x = 20."
+    },
+    {
+     "id": "Q6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đếm số theo hai điều kiện chia hết",
+     "stem": "Có bao nhiêu số nguyên dương n không quá 100 sao cho n² − 1 chia hết cho 8 và n không chia hết cho 3?",
+     "choices": [
+      "33",
+      "34",
+      "38",
+      "50",
+      "67"
+     ],
+     "answer": "A",
+     "explain": "n² − 1 chia hết cho 8 đúng khi n lẻ: 50 số. Trong đó số lẻ chia hết cho 3 là 3, 9, …, 99: 17 số. Còn 33."
+    },
+    {
+     "id": "Q7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Xác suất tổng lẻ và tích chẵn",
+     "stem": "Chọn ngẫu nhiên đồng thời ba số khác nhau từ các số nguyên từ 1 đến 9. Xác suất để ba số được chọn có tổng là số lẻ và tích là số chẵn bằng bao nhiêu?",
+     "choices": [
+      "5/42",
+      "1/6",
+      "5/21",
+      "2/7",
+      "5/14"
+     ],
+     "answer": "E",
+     "explain": "Tổng lẻ và có ít nhất một số chẵn: đúng một số lẻ và hai số chẵn, 5 × C(4,2) = 30 cách. Xác suất 30/84 = 5/14."
+    },
+    {
+     "id": "Q8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Ba tập hợp: đúng một, đúng hai, cả ba",
+     "stem": "80 nhân viên đều học ít nhất một trong ba lớp Anh, Nhật, Hàn. Lớp Anh có 50 người, lớp Nhật 40 người, lớp Hàn 25 người. Số người học đúng hai lớp nhiều hơn số người học cả ba lớp là 8. Có bao nhiêu người học đúng một lớp?",
+     "choices": [
+      "48",
+      "52",
+      "54",
+      "57",
+      "63"
+     ],
+     "answer": "C",
+     "explain": "Gọi d là số học đúng hai, t là số học cả ba: d + 2t = 115 − 80 = 35 và d = t + 8 nên t = 9, d = 17. Đúng một: 80 − 17 − 9 = 54."
+    },
+    {
+     "id": "Q9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Bất phương trình tích bậc bốn",
+     "stem": "Có bao nhiêu số nguyên x thỏa (x² − 25)(x² − 8x + 7) < 0?",
+     "choices": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": "D",
+     "explain": "Các nghiệm là −5, 1, 5, 7. Tích âm khi −5 < x < 1 (5 số nguyên) hoặc 5 < x < 7 (1 số). Tổng 6."
+    },
+    {
+     "id": "Q10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Số chính phương và bội số",
+     "stem": "Số nguyên dương k nhỏ nhất để 360k vừa là số chính phương, vừa chia hết cho 84 là số nào?",
+     "choices": [
+      "70",
+      "490",
+      "630",
+      "980",
+      "4410"
+     ],
+     "answer": "B",
+     "explain": "360 = 2³·3²·5. Chia hết cho 84 cần thêm thừa số 7, và chính phương cần số mũ chẵn: k = 2·5·7² = 490."
+    },
+    {
+     "id": "Q11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Chia đều chi phí khi số người đổi",
+     "stem": "Một nhóm chia đều tiền thuê một du thuyền. Nếu nhóm thêm 3 người, mỗi người đóng ít đi 40 nghìn đồng. Nếu nhóm bớt 2 người, mỗi người đóng nhiều thêm 40 nghìn đồng. Tiền thuê du thuyền là bao nhiêu nghìn đồng?",
+     "choices": [
+      "1.800",
+      "2.160",
+      "2.400",
+      "2.700",
+      "3.000"
+     ],
+     "answer": "C",
+     "explain": "Với n người và tổng T: 3T = 40n(n + 3) và 2T = 40n(n − 2). Suy ra 3(n − 2) = 2(n + 3), n = 12, T = 2.400."
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "ten": "Verbal",
+   "ten_en": "Verbal",
+   "phut": 22,
+   "ghichu": "11 câu, 22 phút: Lập luận (CR) và Đọc hiểu (RC).",
+   "passages": {
+    "p1": [
+     "(1) Một hãng ít tên tuổi bán máy giặt bảo hành năm năm, trong khi hãng lâu đời bên cạnh chỉ bảo hành hai năm. Người mua nên đọc điều đó thế nào? Một cách giải thích quen thuộc trong kinh tế học là thời hạn bảo hành phát đi tín hiệu về chất lượng. Người bán biết sản phẩm của mình bền hay không, còn người mua thì không. Lời tự khen chẳng tốn gì nên ai cũng nói được, kể cả người bán hàng kém, và vì thế nó gần như không giúp người mua phân biệt ai với ai. Lời hứa sửa miễn phí thì khác: với máy hay hỏng, giữ lời hứa ấy rất đắt; với máy bền, nó rẻ. Vì vậy chỉ người làm ra máy bền mới thấy đáng hứa dài, và người mua có lý do để tin.",
+     "(2) Lập luận này gọn gàng nhưng đứng trên những điều kiện không phải lúc nào cũng có. Thứ nhất, lời hứa phải được thực hiện. Một doanh nghiệp định đóng cửa sau hai năm có thể hứa mười năm mà không mất gì; chính vì chẳng phải trả giá, lời hứa của họ không còn phân biệt được máy tốt với máy xấu. Thứ hai, người mua phải đòi được quyền lợi. Nếu thủ tục rườm rà đến mức đa số bỏ cuộc, hoặc điều khoản loại trừ chính những bộ phận hay hỏng nhất, con số năm in trên hộp nói rất ít về độ bền. Trong những trường hợp ấy, một thời hạn dài chỉ là một dòng quảng cáo nữa, rẻ chẳng kém gì lời tự khen.",
+     "(3) Còn một khó khăn từ phía người mua. Bảo hành càng rộng, người dùng càng ít lý do giữ gìn: họ nhồi máy quá tải hay bỏ qua việc vệ sinh vì biết đã có người sửa. Khi đó, ngay cả nhà sản xuất có máy bền cũng có thể ngại hứa dài, nhất là với những mặt hàng mà hỏng hóc phụ thuộc nhiều vào cách dùng. Việc một hãng chỉ bảo hành ngắn vì thế chưa đủ để kết luận rằng hàng của họ kém.",
+     "(4) Những điều trên không làm lý thuyết tín hiệu mất giá trị. Chúng cho biết phải hỏi gì trước khi tin vào tín hiệu: người hứa có mất gì khi nuốt lời hay không, người được hứa có dễ đòi hay không, và hỏng hóc nằm trong tay ai. Đặc biệt, một hãng đã có uy tín lâu năm có thể chẳng cần hứa dài, vì tên tuổi của họ đã làm thay việc đó."
+    ]
+   },
+   "items": [
+    {
+     "id": "V1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Giả định",
+     "stem": "Một trường mầm non thấy nhiều phụ huynh đón con muộn. Trường định thu phí cho mỗi lần đón sau 17 giờ và tin rằng số lần đón muộn nhờ đó sẽ giảm.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Khoản phí thu được sẽ đủ để trả thêm tiền lương cho giáo viên phải ở lại trông trẻ.",
+      "Ít nhất một số phụ huynh đón muộn có thể đến sớm hơn nếu họ có lý do để cố gắng.",
+      "Mọi phụ huynh hiện đang đón con muộn đều có thể sắp xếp để đến trước đúng 17 giờ.",
+      "Các trường mầm non khác trong cùng khu vực hiện chưa thu phí đối với việc đón muộn.",
+      "Phụ huynh đón con đúng giờ sẽ hài lòng hơn khi trường bắt đầu áp dụng khoản phí mới."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Thu phí sẽ làm giảm số lần đón muộn.",
+      "lohong": "Phí chỉ đổi được hành vi nếu có người muộn vì chưa đủ lý do để đến đúng giờ.",
+      "dapan": "(B). Phủ định (B) thì phí vô tác dụng. (C) quá mạnh, (A) và (E) lạc kết luận."
+     }
+    },
+    {
+     "id": "V2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Làm mạnh",
+     "stem": "Một nông trại nuôi gà nhận thấy những chuồng được bật nhạc nhẹ có tỉ lệ gà chết thấp hơn các chuồng khác. Chủ trại cho rằng âm nhạc làm gà bớt căng thẳng và nhờ đó ít chết hơn.\n\nĐiều nào sau đây làm mạnh lập luận trên nhiều nhất?",
+     "choices": [
+      "Những chuồng được bật nhạc cũng là những chuồng mới xây và có hệ thống thông gió tốt hơn.",
+      "Công nhân cho biết họ cảm thấy dễ chịu hơn khi làm việc trong những chuồng có bật nhạc nhẹ.",
+      "Nhiều trại gà ở địa phương khác cũng đã bắt đầu bật nhạc trong chuồng từ vài năm gần đây.",
+      "Khi chuyển loa sang các chuồng trước đó không có nhạc, tỉ lệ gà chết ở những chuồng ấy giảm.",
+      "Giá loa và tiền điện để phát nhạc suốt ngày là rất nhỏ so với giá trị của số gà cứu được."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Làm mạnh quan hệ nhân quả.",
+      "ketluan": "Âm nhạc làm giảm tỉ lệ gà chết.",
+      "lohong": "Chuồng có nhạc có thể khác chuồng kia ở điều khác.",
+      "dapan": "(D): đổi chỗ loa thì kết quả đi theo loa. (A) làm yếu vì đưa ra nguyên nhân khác."
+     }
+    },
+    {
+     "id": "V3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Ý chính",
+     "stem": "Ý chính của bài là gì?",
+     "choices": [
+      "Cho rằng hãng ít tên tuổi thường làm ra máy bền hơn những hãng đã có uy tín lâu năm.",
+      "Bác bỏ quan niệm coi bảo hành là tín hiệu vì người bán luôn có thể dễ dàng nuốt lời đã hứa.",
+      "Trình bày cách bảo hành báo hiệu chất lượng và các điều kiện để tín hiệu ấy đáng tin.",
+      "Khuyên nhà sản xuất rút ngắn bảo hành để người dùng giữ gìn sản phẩm cẩn thận hơn.",
+      "So sánh chi phí sửa chữa giữa máy bền và máy hay hỏng trong suốt thời hạn bảo hành."
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Ý chính.",
+      "ketluan": "Bảo hành có thể là tín hiệu chất lượng, nhưng chỉ khi một số điều kiện được đáp ứng.",
+      "lohong": "Đáp án nhiễu biến giới hạn thành bác bỏ hoặc lấy một chi tiết.",
+      "dapan": "(C). (B) trái đoạn 4; (A) và (D) bài không khẳng định."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Chi tiết",
+     "stem": "Theo đoạn (1), vì sao lời hứa bảo hành dài đáng tin hơn lời tự khen về chất lượng?",
+     "choices": [
+      "Giữ lời hứa ấy tốn kém hơn nhiều đối với người bán sản phẩm hay bị hỏng.",
+      "Lời hứa ấy được pháp luật giám sát chặt hơn so với các lời quảng cáo khác.",
+      "Người mua có thể tự kiểm tra độ bền của máy trong suốt thời hạn bảo hành.",
+      "Chỉ những hãng lâu đời mới đủ vốn để đưa ra lời hứa sửa chữa trong nhiều năm.",
+      "Người bán không biết trước sản phẩm có bền không nên buộc phải thận trọng."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Chi tiết.",
+      "ketluan": "Đoạn 1: chi phí giữ lời khác nhau giữa máy bền và máy hay hỏng.",
+      "lohong": "Đáp án nhiễu thêm cơ chế không có trong bài.",
+      "dapan": "(A). (E) trái bài: người bán biết rõ sản phẩm của mình."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Suy luận",
+     "stem": "Từ bài văn, có thể suy ra điều nào sau đây?",
+     "choices": [
+      "Một hãng sắp rời thị trường thường rút ngắn thời hạn bảo hành cho lô hàng cuối.",
+      "Nếu người dùng không thể làm hỏng máy, mọi hãng máy bền sẽ hứa bảo hành dài.",
+      "Trong hai máy cùng loại, máy được bảo hành lâu hơn chắc chắn có độ bền cao hơn.",
+      "Một hãng uy tín lâu năm mà hứa bảo hành dài là đang che giấu chất lượng đi xuống.",
+      "Cùng một thời hạn bảo hành có thể mang lượng thông tin khác nhau tùy người hứa."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Suy luận.",
+      "ketluan": "Giá trị tín hiệu phụ thuộc người hứa có mất gì khi nuốt lời.",
+      "lohong": "Đáp án nhiễu dùng từ tuyệt đối hoặc đảo chiều.",
+      "dapan": "(E), từ đoạn 2 và 4. (B) quá mạnh: hãng uy tín có thể không cần hứa dài."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Cấu trúc logic",
+     "stem": "Đoạn (3) đóng góp vào lập luận của bài chủ yếu bằng cách nào?",
+     "choices": [
+      "Đưa ra bằng chứng thực tế cho thấy điều kiện nêu ở đoạn (2) thường bị vi phạm.",
+      "Nêu thêm một lý do khiến việc thiếu tín hiệu không đồng nghĩa với chất lượng kém.",
+      "Bác bỏ lý thuyết ở đoạn (1) bằng cách chứng minh người mua mới là bên nắm tin.",
+      "Đề xuất cách viết điều khoản để người dùng không còn lý do cẩu thả với sản phẩm.",
+      "Cho thấy bảo hành ngắn có lợi cho người mua hơn vì buộc họ giữ gìn máy cẩn thận."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Cấu trúc logic.",
+      "ketluan": "Hành vi người dùng khiến hãng máy bền cũng có thể ngại hứa dài.",
+      "lohong": "Dễ nhầm thành bác bỏ toàn bộ lý thuyết.",
+      "dapan": "(B), theo câu cuối đoạn 3."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Giả định",
+     "stem": "Ở hãng phần mềm R, số lỗi do khách hàng báo về trong quý này ít hơn hẳn quý trước, dù số tính năng mới phát hành vẫn như cũ. Trưởng nhóm kết luận rằng quy trình kiểm thử mới đã giúp phần mềm ít lỗi hơn.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Quy trình kiểm thử mới không tốn nhiều thời gian hơn quy trình mà nhóm đã dùng trước.",
+      "Ngoài quy trình kiểm thử mới, không còn cách nào khác có thể làm giảm số lỗi của phần mềm.",
+      "Các tính năng phát hành quý này được khách hàng đánh giá là hữu ích hơn quý trước đó.",
+      "Việc khách báo ít lỗi hơn không chủ yếu do số người dùng phần mềm hoặc báo lỗi đã giảm.",
+      "Mọi lỗi mà quy trình mới phát hiện được đều đã được sửa xong trước ngày phát hành."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Kiểm thử mới làm phần mềm ít lỗi hơn.",
+      "lohong": "Lấy số lỗi được báo làm thước đo số lỗi thật.",
+      "dapan": "(D). Nếu người dùng giảm mạnh thì ít báo cáo không chứng tỏ ít lỗi. (B) và (E) quá mạnh."
+     }
+    },
+    {
+     "id": "V8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Boldface",
+     "stem": "Ủy viên: Người phản đối nói rằng **thu phí đỗ xe ở phố cổ sẽ làm các cửa hàng mất khách**. Nhưng ở phố cổ, phần lớn chỗ đỗ bị người đi làm chiếm suốt ngày. Nếu thu phí theo giờ, họ sẽ gửi xe nơi khác, chỗ đỗ quay vòng nhanh hơn. Do đó, **việc thu phí nhiều khả năng sẽ đưa thêm khách đến các cửa hàng**.\n\nHai phần in đậm giữ vai trò gì trong lập luận trên?",
+     "choices": [
+      "Phần đầu là ý kiến mà ủy viên phản bác; phần sau là kết luận chính của ủy viên.",
+      "Phần đầu là bằng chứng mà ủy viên dựa vào; phần sau là kết luận chính của ủy viên.",
+      "Phần đầu là ý kiến mà ủy viên phản bác; phần sau là bằng chứng cho kết luận ấy.",
+      "Phần đầu là kết luận trung gian của ủy viên; phần sau là kết luận chính của họ.",
+      "Phần đầu là một sự kiện ủy viên thừa nhận; phần sau là dự đoán mà họ bác bỏ."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Boldface.",
+      "ketluan": "Thu phí nhiều khả năng đưa thêm khách đến.",
+      "lohong": "Cần phân biệt ý bị phản bác, tiền đề và kết luận.",
+      "dapan": "(A). Phần đầu là quan điểm đối lập, phần sau đứng sau “Do đó” và được các câu giữa đỡ."
+     }
+    },
+    {
+     "id": "V9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Lỗi lập luận",
+     "stem": "Một công ty khảo sát những nhân viên đã làm việc trên năm năm và thấy đa số hài lòng với chính sách thăng tiến. Giám đốc nhân sự kết luận rằng chính sách này không phải là lý do khiến nhiều người mới nghỉ việc.\n\nLập luận trên mắc lỗi nào sau đây?",
+     "choices": [
+      "Coi việc hai hiện tượng cùng xuất hiện là đủ để khẳng định rằng cái này gây ra cái kia.",
+      "Cho rằng một điều đúng với cả tập thể thì cũng đúng với từng thành viên trong đó.",
+      "Dựa vào ý kiến của những người có thể đã ở lại chính vì họ hài lòng với chính sách.",
+      "Dùng một từ then chốt theo hai nghĩa khác nhau ở tiền đề và ở phần kết luận.",
+      "Bác bỏ một cách giải thích chỉ vì chưa có ai đưa ra được bằng chứng ủng hộ nó."
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Lỗi lập luận.",
+      "ketluan": "Chính sách thăng tiến không khiến người mới nghỉ.",
+      "lohong": "Mẫu khảo sát chỉ gồm người trụ lại.",
+      "dapan": "(C): sai lệch người sống sót. Người không hài lòng có thể đã nghỉ."
+     }
+    },
+    {
+     "id": "V10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Đánh giá lập luận",
+     "stem": "Một siêu thị chuyển quầy rau quả từ cuối cửa hàng ra ngay lối vào, và trong tháng sau doanh số rau quả tăng 18%. Quản lý kết luận rằng vị trí mới đã làm khách mua nhiều rau quả hơn.\n\nCâu trả lời cho câu hỏi nào sau đây giúp đánh giá lập luận này nhất?",
+     "choices": [
+      "Khách hàng có cảm thấy việc đi từ lối vào đến quầy thanh toán nay mất nhiều thời gian hơn không?",
+      "Chi phí chuyển quầy và lắp lại hệ thống làm lạnh có thấp hơn phần doanh thu tăng thêm không?",
+      "Những mặt hàng được đưa vào chỗ cũ của quầy rau quả có bán được nhiều hơn trước hay không?",
+      "Các siêu thị khác trong chuỗi có đang đặt quầy rau quả của họ ở gần lối ra vào hay không?",
+      "Doanh số rau quả ở những siêu thị không đổi vị trí quầy có tăng tương tự trong tháng đó không?"
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Đánh giá lập luận.",
+      "ketluan": "Vị trí mới làm tăng doanh số rau quả.",
+      "lohong": "Mức tăng có thể do mùa vụ hoặc xu hướng chung.",
+      "dapan": "(E): nếu nơi khác cũng tăng 18% thì vị trí không giải thích được gì."
+     }
+    },
+    {
+     "id": "V11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Phương pháp lập luận",
+     "stem": "Khánh: Thư viện nên mở cửa đến nửa đêm, vì khảo sát cho thấy đa số sinh viên ủng hộ việc đó.\nVy: Đa số sinh viên cũng ủng hộ việc mở phòng tập suốt đêm, nhưng tháng thử nghiệm vừa rồi gần như không ai đến sau 22 giờ.\n\nVy đáp lại Khánh bằng cách nào?",
+     "choices": [
+      "Chỉ ra rằng cuộc khảo sát mà Khánh dẫn đã hỏi một nhóm sinh viên không đại diện.",
+      "Nêu một trường hợp tương tự cho thấy sự ủng hộ chưa chắc đi kèm việc sử dụng.",
+      "Nêu một mục tiêu khác mà thư viện nên ưu tiên hơn việc kéo dài giờ mở cửa.",
+      "Chứng minh rằng mở cửa đến nửa đêm sẽ tốn kém hơn lợi ích mà nó có thể đem lại.",
+      "Cho rằng Khánh đã lẫn lộn nguyên nhân với kết quả khi giải thích số liệu khảo sát."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Phương pháp lập luận.",
+      "ketluan": "Vy nghi ngờ bước từ “ủng hộ” sang “nên mở”.",
+      "lohong": "Vy dùng loại suy chứ không tấn công mẫu khảo sát.",
+      "dapan": "(B). Ví dụ phòng tập cho thấy ý kiến ủng hộ không bảo đảm có người dùng."
+     }
+    }
+   ]
+  },
+  {
+   "key": "DI",
+   "ten": "Data Insights",
+   "ten_en": "Data Insights",
+   "phut": 23,
+   "ghichu": "10 câu, 23 phút. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+   "data": {
+    "ln": {
+     "kind": "line",
+     "title": "Số ly đồ uống bán mỗi tháng của một quán",
+     "x": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+     ],
+     "series": [
+      {
+       "name": "Cà phê",
+       "values": [
+        400,
+        440,
+        480,
+        450,
+        520,
+        600
+       ]
+      },
+      {
+       "name": "Trà",
+       "values": [
+        200,
+        260,
+        300,
+        360,
+        400,
+        450
+       ]
+      }
+     ],
+     "ymin": 0,
+     "ymax": 700,
+     "ynum": 7
+    },
+    "br": {
+     "kind": "bars",
+     "title": "Số đơn hàng theo ngày trong một tuần",
+     "bars": [
+      [
+       "Thứ Hai",
+       120
+      ],
+      [
+       "Thứ Ba",
+       150
+      ],
+      [
+       "Thứ Tư",
+       180
+      ],
+      [
+       "Thứ Năm",
+       210
+      ],
+      [
+       "Thứ Sáu",
+       270
+      ],
+      [
+       "Thứ Bảy",
+       330
+      ]
+     ],
+     "unit": "đơn"
+    },
+    "ta": {
+     "kind": "table",
+     "sort": true,
+     "title": "Mười khóa học trực tuyến trong một đợt",
+     "head": [
+      "Khóa",
+      "Lĩnh vực",
+      "Học phí (nghìn)",
+      "Ghi danh",
+      "Hoàn thành",
+      "Điểm đánh giá"
+     ],
+     "rows": [
+      [
+       "K01",
+       "Dữ liệu",
+       "900",
+       "200",
+       "90",
+       "4,6"
+      ],
+      [
+       "K02",
+       "Dữ liệu",
+       "1.200",
+       "150",
+       "84",
+       "4,7"
+      ],
+      [
+       "K03",
+       "Dữ liệu",
+       "600",
+       "320",
+       "112",
+       "4,1"
+      ],
+      [
+       "K04",
+       "Dữ liệu",
+       "1.500",
+       "100",
+       "62",
+       "4,8"
+      ],
+      [
+       "K05",
+       "Thiết kế",
+       "500",
+       "240",
+       "96",
+       "4,2"
+      ],
+      [
+       "K06",
+       "Thiết kế",
+       "800",
+       "180",
+       "99",
+       "4,5"
+      ],
+      [
+       "K07",
+       "Thiết kế",
+       "1.000",
+       "120",
+       "54",
+       "4,0"
+      ],
+      [
+       "K08",
+       "Ngôn ngữ",
+       "400",
+       "400",
+       "120",
+       "3,9"
+      ],
+      [
+       "K09",
+       "Ngôn ngữ",
+       "700",
+       "250",
+       "110",
+       "4,4"
+      ],
+      [
+       "K10",
+       "Ngôn ngữ",
+       "1.100",
+       "160",
+       "80",
+       "4,3"
+      ]
+     ],
+     "note": "Doanh thu của một khóa bằng học phí nhân số ghi danh."
+    },
+    "ms": {
+     "kind": "tabs",
+     "tabs": [
+      {
+       "name": "Thư của chị Ngọc",
+       "paras": [
+        "Công ty cần dịch một hợp đồng 12.000 từ (tài liệu pháp lý) và một cẩm nang 20.000 từ (tài liệu thường).",
+        "Chỉ thuê một đơn vị cho cả hai. Đơn vị dịch lần lượt từng tài liệu và phải xong toàn bộ trong 8 ngày làm việc."
+       ]
+      },
+      {
+       "name": "Bảng giá",
+       "head": [
+        "Đơn vị",
+        "Giá mỗi 1.000 từ (nghìn)",
+        "Phụ phí pháp lý",
+        "Công suất (từ/ngày)",
+        "Phí mỗi đơn (nghìn)"
+       ],
+       "rows": [
+        [
+         "An",
+         "500",
+         "40%",
+         "3.500",
+         "0"
+        ],
+        [
+         "Bình",
+         "600",
+         "25%",
+         "5.000",
+         "500"
+        ],
+        [
+         "Cường",
+         "650",
+         "20%",
+         "6.000",
+         "0"
+        ],
+        [
+         "Dung",
+         "550",
+         "Không nhận",
+         "4.000",
+         "0"
+        ]
+       ],
+       "note": "Phụ phí pháp lý tính trên giá dịch của tài liệu pháp lý."
+      },
+      {
+       "name": "Ghi chú ưu đãi",
+       "paras": [
+        "Đơn vị Cường giảm 8% tiền dịch tài liệu thường khi đơn hàng có tổng cộng trên 25.000 từ.",
+        "Ưu đãi không áp dụng cho tài liệu pháp lý. Các đơn vị khác không có ưu đãi."
+       ]
+      }
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "DI1",
+     "type": "ds",
+     "kho": 2,
+     "chude": "DS · Giá hai loại vé",
+     "stem": "Tại một khu vui chơi, giá một vé người lớn là bao nhiêu?",
+     "s1": "Mua 2 vé người lớn và 4 vé trẻ em hết 320 nghìn đồng; mua 3 vé người lớn và 6 vé trẻ em hết 480 nghìn đồng.",
+     "s2": "Mua 3 vé người lớn và 3 vé trẻ em hết 360 nghìn đồng, và giá vé người lớn gấp đôi giá vé trẻ em.",
+     "answer": "B",
+     "explain": "(1) hai phương trình thực chất là một. (2) cho 3(2t + t) = 360 nên t = 40, vé người lớn 80. Chọn B."
+    },
+    {
+     "id": "DI2",
+     "type": "blanks",
+     "kho": 2,
+     "data": "ln",
+     "chude": "Đọc biểu đồ · Đường",
+     "stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Trà chiếm tỉ trọng cao nhất trong tổng số ly của hai loại vào tháng ___.",
+       "options": [
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+       ],
+       "answer": "T4"
+      },
+      {
+       "label": "Từ T1 đến T6, tỉ lệ tăng phần trăm của trà gấp ___ lần tỉ lệ tăng của cà phê.",
+       "options": [
+        "1,25",
+        "2",
+        "2,25",
+        "2,5"
+       ],
+       "answer": "2,5"
+      }
+     ],
+     "explain": "Tỉ trọng trà ở T3 đến T6: 38,5%; 44,4%; 43,5%; 42,9%. Trà tăng 125%, cà phê tăng 50%, gấp 2,5 lần."
+    },
+    {
+     "id": "DI3",
+     "type": "twopart",
+     "kho": 2,
+     "chude": "Two-part · Hai loại hộp bánh",
+     "stem": "Một tiệm làm hộp bánh nhỏ cần 2 quả trứng và 100 g bột, hộp bánh lớn cần 5 quả trứng và 150 g bột. Hôm nay tiệm dùng đúng 64 quả trứng và 2,4 kg bột.\n\nChọn số hộp nhỏ và số hộp lớn đã làm.",
+     "cols": [
+      "Hộp nhỏ",
+      "Hộp lớn"
+     ],
+     "options": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
+     ],
+     "answer": [
+      "12",
+      "8"
+     ],
+     "explain": "2n + 5l = 64 và 100n + 150l = 2400, tức 2n + 3l = 48. Trừ hai vế: l = 8, n = 12."
+    },
+    {
+     "id": "DI4",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · So sánh với số 1",
+     "stem": "x là một số thực khác 0. x có lớn hơn 1 không?",
+     "s1": "x > 1/x",
+     "s2": "x + 1/x > 0",
+     "answer": "C",
+     "explain": "(1): −1 < x < 0 hoặc x > 1, không đủ. (2): x > 0, không đủ. Gộp: x > 1. Chọn C."
+    },
+    {
+     "id": "DI5",
+     "type": "tf",
+     "kho": 3,
+     "data": "ta",
+     "chude": "Phân tích bảng",
+     "stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+     "statements": [
+      "Khóa có tỉ lệ hoàn thành cao nhất cũng là khóa có điểm đánh giá cao nhất.",
+      "Tỉ lệ hoàn thành tính gộp của nhóm Thiết kế cao hơn của nhóm Dữ liệu.",
+      "Khóa có doanh thu lớn nhất trong mười khóa có điểm đánh giá từ 4,5 trở lên."
+     ],
+     "answer": [
+      "D",
+      "D",
+      "S"
+     ],
+     "explain": "(a) K04 đứng đầu cả hai: 62% và 4,8. (b) Thiết kế 249/540 ≈ 46,1%, Dữ liệu 348/770 ≈ 45,2%. (c) Doanh thu lớn nhất là K03 (192 triệu), điểm chỉ 4,1."
+    },
+    {
+     "id": "DI6",
+     "type": "mc",
+     "kho": 3,
+     "data": "ms",
+     "chude": "Multi-source · Chi phí dịch thuật",
+     "stem": "Nếu chọn đơn vị đáp ứng mọi yêu cầu với chi phí thấp nhất, công ty phải trả bao nhiêu?",
+     "choices": [
+      "18,40 triệu đồng",
+      "20,57 triệu đồng",
+      "21,32 triệu đồng",
+      "21,50 triệu đồng",
+      "22,36 triệu đồng"
+     ],
+     "answer": "C",
+     "explain": "An không kịp 8 ngày, Dung không nhận pháp lý. Bình: 9,0 + 12,0 + 0,5 = 21,50. Cường: 9,36 + 13,0 × 0,92 = 21,32."
+    },
+    {
+     "id": "DI7",
+     "type": "tf",
+     "kho": 3,
+     "data": "ms",
+     "chude": "Multi-source · Thay đổi điều kiện",
+     "stem": "Các nguồn có cho thấy mỗi nhận định sau là đúng không? Chọn **Có** hoặc **Không**.",
+     "labels": [
+      "Có",
+      "Không"
+     ],
+     "statements": [
+      "Nếu cẩm nang chỉ còn 13.000 từ, đơn vị Cường vẫn có chi phí thấp hơn đơn vị Bình.",
+      "Nếu thời hạn được nới thành 10 ngày, đơn vị An là lựa chọn rẻ nhất đạt yêu cầu.",
+      "Nếu được giao hai tài liệu cho hai đơn vị khác nhau, có cách tốn dưới 20 triệu đồng."
+     ],
+     "answer": [
+      "S",
+      "D",
+      "D"
+     ],
+     "explain": "(a) Tổng đúng 25.000 từ nên không được giảm: Cường 17,81 so với Bình 17,30. (b) An xong trong khoảng 9,1 ngày, giá 18,40. (c) Ví dụ Cường dịch hợp đồng (9,36) và An dịch cẩm nang (10,0): 19,36."
+    },
+    {
+     "id": "DI8",
+     "type": "blanks",
+     "kho": 3,
+     "data": "br",
+     "chude": "Đọc biểu đồ · Cột",
+     "stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Nếu đơn từ Thứ Năm đến Thứ Bảy giảm 10% còn ba ngày đầu tăng 20%, tổng số đơn cả tuần sẽ ___.",
+       "options": [
+        "giảm khoảng 0,7%",
+        "tăng khoảng 0,7%",
+        "tăng khoảng 5%",
+        "tăng đúng 10%"
+       ],
+       "answer": "tăng khoảng 0,7%"
+      },
+      {
+       "label": "Để không ngày nào vượt 220 đơn mà tổng cả tuần giữ nguyên, phải chuyển sang ngày khác ít nhất ___ đơn.",
+       "options": [
+        "110",
+        "150",
+        "160",
+        "210"
+       ],
+       "answer": "160"
+      }
+     ],
+     "explain": "Ba ngày đầu 450 tăng 90; ba ngày sau 810 giảm 81; ròng +9 trên 1.260. Phần vượt: Thứ Sáu 50, Thứ Bảy 110, tổng 160; các ngày khác còn đủ chỗ."
+    },
+    {
+     "id": "DI9",
+     "type": "twopart",
+     "kho": 3,
+     "chude": "Two-part · Làm mạnh, làm yếu",
+     "stem": "Một thành phố thay đèn đường cũ bằng đèn LED trên một số phố. Năm sau đó, số vụ va chạm ban đêm ở các phố này giảm rõ rệt. Sở giao thông kết luận rằng đèn mới đã làm đường an toàn hơn.\n\nChọn một phát hiện làm mạnh và một phát hiện làm yếu kết luận trên nhiều nhất.",
+     "cols": [
+      "Làm mạnh",
+      "Làm yếu"
+     ],
+     "options": [
+      "Số vụ va chạm trên các phố còn dùng đèn cũ không giảm trong cùng khoảng thời gian.",
+      "Các phố được thay đèn cũng vừa được lắp thêm gờ giảm tốc ngay trước khi đổi đèn.",
+      "Người dân trên các phố được thay đèn cho biết họ thích ánh sáng trắng của đèn mới.",
+      "Đèn LED tiêu thụ ít điện hơn đèn cũ nên thành phố tiết kiệm được một khoản đáng kể.",
+      "Một số phố chưa được thay đèn hiện có lượng xe qua lại thấp hơn các phố đã thay.",
+      "Nhà cung cấp đèn cam kết sẽ thay miễn phí mọi bóng bị hỏng trong năm năm đầu tiên."
+     ],
+     "answer": [
+      "Số vụ va chạm trên các phố còn dùng đèn cũ không giảm trong cùng khoảng thời gian.",
+      "Các phố được thay đèn cũng vừa được lắp thêm gờ giảm tốc ngay trước khi đổi đèn."
+     ],
+     "explain": "Làm mạnh: phố không thay đèn không giảm, loại được xu hướng chung. Làm yếu: gờ giảm tốc là nguyên nhân khác. Các ý về sở thích, điện năng, bảo hành lạc đề; lưu lượng xe ở phố chưa thay không nói về thay đổi theo thời gian."
+    },
+    {
+     "id": "DI10",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Trung vị bằng trung bình",
+     "stem": "Cho năm số 2, 5, 9, 11 và x. Giá trị của x là bao nhiêu?",
+     "s1": "x là số nguyên dương, và trung vị của năm số bằng trung bình cộng của chúng.",
+     "s2": "x lớn hơn trung bình cộng của bốn số còn lại.",
+     "answer": "A",
+     "explain": "Trung bình là (27 + x)/5. Trung vị bằng trung bình khi x = −2, 6,75 hoặc 18; chỉ 18 nguyên dương nên (1) đủ. (2) chỉ cho x > 6,75. Chọn A."
+    }
+   ]
+  }
+ ]
+}
