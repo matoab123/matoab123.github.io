@@ -1,0 +1,914 @@
+{
+ "id": "2027-01-02",
+ "so": 18,
+ "ngay": "02/01/2027",
+ "sections": [
+  {
+   "key": "Q",
+   "ten": "Toán",
+   "ten_en": "Quantitative",
+   "phut": 24,
+   "ghichu": "11 câu Problem Solving, 24 phút, không dùng máy tính. Chỉ số học và đại số.",
+   "items": [
+    {
+     "id": "Q1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Dung tích còn lại sau khi rót",
+     "stem": "Một bình đang chứa nước đến 3/5 dung tích. Sau khi rót ra 12 lít, lượng nước còn lại bằng 1/3 dung tích bình. Dung tích của bình là bao nhiêu lít?",
+     "choices": [
+      "36",
+      "40",
+      "45",
+      "48",
+      "60"
+     ],
+     "answer": "C",
+     "explain": "12 lít ứng với 3/5 − 1/3 = 4/15 dung tích. Dung tích là 12 × 15/4 = 45."
+    },
+    {
+     "id": "Q2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Hiệu hai bình phương",
+     "stem": "Hai số a và b thỏa a + b = 7 và a² − b² = 21. Tích ab bằng bao nhiêu?",
+     "choices": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+     ],
+     "answer": "A",
+     "explain": "a − b = 21/7 = 3 nên a = 5, b = 2, ab = 10."
+    },
+    {
+     "id": "Q3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Trung bình của phần bị loại",
+     "stem": "Trung bình cộng của sáu số là 15. Khi bỏ đi hai số, trung bình cộng của bốn số còn lại là 13. Trung bình cộng của hai số bị bỏ là bao nhiêu?",
+     "choices": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+     ],
+     "answer": "D",
+     "explain": "Tổng hai số bị bỏ là 90 − 52 = 38, trung bình 19."
+    },
+    {
+     "id": "Q4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "Rút gọn lũy thừa",
+     "stem": "Giá trị của (3^12 − 3^10) / (3^9 + 3^9) là bao nhiêu?",
+     "choices": [
+      "3/2",
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "answer": "E",
+     "explain": "Tử bằng 8 × 3^10, mẫu bằng 2 × 3^9. Thương là 4 × 3 = 12."
+    },
+    {
+     "id": "Q5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Bội của 4 hoặc 6 nhưng không cả hai",
+     "stem": "Trong các số nguyên từ 1 đến 200, có bao nhiêu số chia hết cho 4 hoặc chia hết cho 6, nhưng không đồng thời chia hết cho cả 4 và 6?",
+     "choices": [
+      "34",
+      "50",
+      "51",
+      "67",
+      "83"
+     ],
+     "answer": "C",
+     "explain": "Bội của 4: 50; bội của 6: 33; bội của 12: 16. Kết quả 50 + 33 − 2 × 16 = 51."
+    },
+    {
+     "id": "Q6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Lãi lỗ theo từng phần lô hàng",
+     "stem": "Một cửa hàng bán một nửa lô hàng với mức lãi 40% so với giá vốn, bán 3/5 số hàng còn lại với mức lãi 10%, và bán nốt phần cuối với mức lỗ x%. Tính chung cả lô, cửa hàng lãi 20%. Giá trị của x là bao nhiêu?",
+     "choices": [
+      "15",
+      "20",
+      "25",
+      "30",
+      "35"
+     ],
+     "answer": "A",
+     "explain": "Ba phần chiếm 0,5; 0,3; 0,2. 0,5×40 + 0,3×10 − 0,2x = 20 nên x = 15."
+    },
+    {
+     "id": "Q7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Xác suất hiệu chia hết cho 5",
+     "stem": "Chọn ngẫu nhiên đồng thời hai số khác nhau từ các số nguyên từ 1 đến 20. Xác suất để hiệu của hai số chia hết cho 5 là bao nhiêu?",
+     "choices": [
+      "1/10",
+      "3/19",
+      "1/5",
+      "4/19",
+      "1/4"
+     ],
+     "answer": "B",
+     "explain": "Hai số phải cùng số dư khi chia cho 5. Mỗi lớp dư có 4 số: 5 × C(4,2) = 30 trên C(20,2) = 190, bằng 3/19."
+    },
+    {
+     "id": "Q8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đếm ước là bội nhưng không chính phương",
+     "stem": "Cho N = 2^4 × 3^3 × 5^2. Có bao nhiêu ước nguyên dương của N vừa chia hết cho 12, vừa không phải là số chính phương?",
+     "choices": [
+      "12",
+      "18",
+      "20",
+      "21",
+      "23"
+     ],
+     "answer": "E",
+     "explain": "Bội của 12: số mũ của 2 từ 2 đến 4, của 3 từ 1 đến 3, của 5 từ 0 đến 2: 27 ước. Trong đó chính phương: 2 × 1 × 2 = 4. Còn 23."
+    },
+    {
+     "id": "Q9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đội thợ thay đổi quân số",
+     "stem": "Một đội thợ cùng năng suất dự định hoàn thành một công trình trong 20 ngày. Sau 5 ngày, đội được thêm 6 thợ. Làm tiếp 6 ngày thì có 8 thợ chuyển đi. Những người còn lại làm thêm đúng 8 ngày thì xong công trình. Lúc đầu đội có bao nhiêu thợ?",
+     "choices": [
+      "14",
+      "16",
+      "18",
+      "20",
+      "24"
+     ],
+     "answer": "D",
+     "explain": "Gọi n là số thợ: 20n = 5n + 6(n + 6) + 8(n − 2) = 19n + 20, nên n = 20."
+    },
+    {
+     "id": "Q10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Đếm số có ràng buộc chữ số",
+     "stem": "Có bao nhiêu số nguyên có bốn chữ số đôi một khác nhau, chia hết cho 5, và có chữ số hàng nghìn lớn hơn chữ số hàng trăm?",
+     "choices": [
+      "504",
+      "532",
+      "560",
+      "728",
+      "952"
+     ],
+     "answer": "A",
+     "explain": "Tận cùng 0: 9 × 8 × 7 / 2 = 252. Tận cùng 5: C(9,2) = 36 cặp (nghìn, trăm), hàng chục còn 7 cách: 252. Tổng 504."
+    },
+    {
+     "id": "Q11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "Khoảng biến thiên lớn nhất",
+     "stem": "Năm số nguyên dương đôi một khác nhau có trung bình cộng là 20 và trung vị là 18. Hiệu giữa số lớn nhất và số nhỏ nhất có giá trị lớn nhất là bao nhiêu?",
+     "choices": [
+      "57",
+      "59",
+      "60",
+      "61",
+      "79"
+     ],
+     "answer": "B",
+     "explain": "Để số lớn nhất tối đa, ba số kia nhỏ nhất: 1, 2, 19. Số lớn nhất 100 − 40 = 60, hiệu 59. Tăng số nhỏ nhất chỉ làm hiệu giảm."
+    }
+   ]
+  },
+  {
+   "key": "V",
+   "ten": "Verbal",
+   "ten_en": "Verbal",
+   "phut": 22,
+   "ghichu": "11 câu, 22 phút: Lập luận (CR) và Đọc hiểu (RC).",
+   "passages": {
+    "p1": [
+     "(1) Trên đảo Flores ở Indonesia từng có một loài họ hàng của voi nhỏ hơn hẳn các dạng trên đất liền, sống bên cạnh những con chuột to khác thường. Các nhà sinh học gọi xu hướng này là “quy tắc đảo”: khi ra đảo, thú lớn có khuynh hướng nhỏ đi, còn thú nhỏ có khuynh hướng to lên. Lời giải thích quen thuộc dựa vào hai thứ mà đảo thường thiếu, đó là nguồn thức ăn dồi dào và kẻ săn mồi. Trên đất liền, con voi to được lợi vì ít kẻ dám tấn công. Trên đảo không có hổ, lợi thế ấy mất đi, trong khi cái giá của thân hình lớn là phải ăn nhiều thì vẫn còn nguyên, nhất là vào mùa đói. Chuột thì ngược lại: thân nhỏ vốn giúp chúng lẩn trốn, nhưng khi mối đe dọa giảm, những cá thể to hơn, giành được nhiều thức ăn hơn, lại chiếm ưu thế.",
+     "(2) Câu chuyện hấp dẫn vì nó dùng một cơ chế để giải thích cả hai chiều. Thế nhưng khi gom số liệu từ nhiều hòn đảo, các nhà nghiên cứu thấy bức tranh lộn xộn hơn. Ở một số nhóm, chẳng hạn một số loài gặm nhấm, xu hướng to lên khá rõ; ở những nhóm khác, nhiều quần thể trên đảo gần như không đổi, thậm chí đi ngược quy tắc. Có người còn ngờ rằng quy luật này bị thổi phồng do cách chọn ví dụ: một con voi tí hon dễ được công bố và được nhớ lâu hơn một loài dơi đảo chẳng khác gì họ hàng của nó.",
+     "(3) Mối ngờ ấy đáng được xem xét, song chưa đủ để xóa bỏ quy tắc. Những phân tích cố gắng tính cả các trường hợp “không có gì xảy ra” vẫn thường tìm thấy xu hướng, dù yếu hơn, và rõ hơn trên các đảo nhỏ, xa đất liền. Điều đó hợp với cơ chế đã nêu: đảo càng nhỏ và biệt lập thì càng ít kẻ săn mồi, đồng thời càng ít cá thể từ đất liền tràn sang làm loãng những khác biệt mới hình thành.",
+     "(4) Có lẽ nên hiểu quy tắc đảo không phải như một định luật báo trước số phận của mọi loài, mà như một lực đẩy. Lực ấy có thể bị khí hậu, đối thủ cạnh tranh, hay đơn giản là thời gian cư trú chưa đủ dài lấn át. Câu hỏi hữu ích vì thế không còn là quy tắc đúng hay sai, mà là trong điều kiện nào lực đẩy ấy thắng."
+    ]
+   },
+   "items": [
+    {
+     "id": "V1",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Giả định",
+     "stem": "Một quán ăn thấy khách phải chờ món rất lâu vào giờ trưa. Quản lý định rút thực đơn trưa từ 40 món xuống 15 món và tin rằng nhờ vậy thời gian chờ sẽ ngắn lại.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Khách đến quán vào buổi trưa đều thích một thực đơn ngắn hơn là một thực đơn dài.",
+      "Những món bị bỏ khỏi thực đơn trưa là những món đang đem lại ít tiền lãi nhất cho quán ăn.",
+      "Không có biện pháp nào khác giúp quán rút ngắn thời gian chờ món vào giờ buổi trưa.",
+      "Việc chờ lâu hiện nay một phần là do bếp phải chuẩn bị quá nhiều loại món khác nhau.",
+      "Số khách đến quán vào giờ trưa sẽ tăng lên sau khi thực đơn trưa được rút ngắn lại."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Rút gọn thực đơn sẽ rút ngắn thời gian chờ.",
+      "lohong": "Chỉ đúng nếu số món nhiều góp phần gây chậm.",
+      "dapan": "(D). Nếu chậm hoàn toàn do khâu khác thì bớt món vô ích. Lựa chọn “không có biện pháp nào khác” quá mạnh."
+     }
+    },
+    {
+     "id": "V2",
+     "type": "mc",
+     "kho": 2,
+     "chude": "CR · Nghịch lý",
+     "stem": "Một bệnh viện mua thêm máy chụp cộng hưởng từ, nâng số máy lên gấp rưỡi. Một năm sau, thời gian bệnh nhân chờ được chụp trung bình vẫn không giảm.\n\nĐiều nào sau đây giải thích rõ nhất hiện tượng trên?",
+     "choices": [
+      "Biết bệnh viện đã nhiều máy hơn, bác sĩ chỉ định chụp cho nhiều bệnh nhân hơn hẳn.",
+      "Các máy mới mua cho hình ảnh rõ nét hơn đáng kể so với những chiếc máy đã dùng từ trước.",
+      "Bệnh viện đã tuyển đủ kỹ thuật viên để vận hành tất cả các máy trong suốt cả ngày.",
+      "Phần lớn bệnh nhân cho biết họ hài lòng hơn với phòng chờ mới được sửa sang lại.",
+      "Một bệnh viện khác trong vùng cũng vừa mua thêm một máy chụp cộng hưởng từ mới."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Giải thích nghịch lý.",
+      "ketluan": "Máy tăng mà thời gian chờ không đổi.",
+      "lohong": "Cần yếu tố làm nhu cầu hoặc tắc nghẽn tăng tương ứng.",
+      "dapan": "(A): cầu tăng cùng cung. Đủ kỹ thuật viên hay bệnh viện khác mua máy đều làm nghịch lý rõ thêm."
+     }
+    },
+    {
+     "id": "V3",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Ý chính",
+     "stem": "Ý chính của bài là gì?",
+     "choices": [
+      "Quy tắc đảo chủ yếu là ảo giác do giới nghiên cứu chỉ công bố những ví dụ gây ấn tượng.",
+      "Quy tắc đảo là một xu hướng có thật, nhưng chỉ thắng thế trong những điều kiện nhất định.",
+      "Thiếu kẻ săn mồi là nguyên nhân duy nhất khiến thú trên đảo thay đổi kích thước cơ thể.",
+      "Thú lớn và thú nhỏ trên đảo biến đổi theo hai cơ chế hoàn toàn không liên quan đến nhau.",
+      "Các loài gặm nhấm là bằng chứng mạnh nhất cho thấy quy tắc đảo đúng với mọi loài thú."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Ý chính.",
+      "ketluan": "Quy tắc đảo nên hiểu như một lực đẩy, thắng hay không tùy điều kiện.",
+      "lohong": "Đáp án nhiễu biến nghi ngờ ở đoạn 2 thành kết luận, hoặc nói quá.",
+      "dapan": "(B), theo đoạn 3 và 4."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V4",
+     "type": "mc",
+     "kho": 2,
+     "chude": "RC · Chi tiết",
+     "stem": "Theo đoạn (1), vì sao trên đảo, voi có thể được lợi khi nhỏ đi?",
+     "choices": [
+      "Thân hình nhỏ giúp chúng dễ lẩn trốn những kẻ săn mồi mới xuất hiện trên hòn đảo.",
+      "Chuột to trên đảo giành mất phần lớn thức ăn mà loài voi vẫn cần để sinh tồn.",
+      "Mùa đói trên đảo kéo dài hơn hẳn trên đất liền nên mọi loài thú đều phải nhỏ đi.",
+      "Những con voi nhỏ dễ di chuyển từ đảo về đất liền hơn khi nguồn thức ăn cạn kiệt.",
+      "Thân hình lớn không còn che chở được bao nhiêu mà vẫn đòi hỏi rất nhiều thức ăn."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Chi tiết.",
+      "ketluan": "Lợi thế của thân lớn mất, chi phí còn nguyên.",
+      "lohong": "Đáp án nhiễu mượn ý về chuột hoặc thêm thông tin.",
+      "dapan": "(E). Lẩn trốn là lợi thế của chuột trên đất liền."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V5",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Suy luận",
+     "stem": "Từ bài văn, có thể suy ra điều nào sau đây?",
+     "choices": [
+      "Loài nào đã sống đủ lâu trên một đảo nhỏ cũng sẽ đổi kích thước theo quy tắc.",
+      "Dơi trên đảo không đổi kích thước vì chúng chưa bao giờ bị loài nào săn bắt.",
+      "Đảo lớn nằm sát đất liền khó cho thấy quy tắc này rõ bằng đảo nhỏ ở xa.",
+      "Đảo có nhiều thú săn mồi sẽ khiến chuột ở đó to hơn chuột sống trên đất liền.",
+      "Phân tích tính cả trường hợp không đổi cho thấy xu hướng mạnh hơn người ta nghĩ."
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Suy luận.",
+      "ketluan": "Xu hướng rõ hơn trên đảo nhỏ, xa.",
+      "lohong": "Đáp án nhiễu tuyệt đối hóa hoặc đảo chiều.",
+      "dapan": "(C), từ đoạn 3. “Yếu hơn” bác lựa chọn nói xu hướng mạnh hơn; đoạn 4 bác lựa chọn “loài nào cũng”."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V6",
+     "type": "mc",
+     "kho": 3,
+     "chude": "RC · Áp dụng",
+     "stem": "Phát hiện nào sau đây phù hợp nhất với cách hiểu quy tắc đảo ở đoạn (4)?",
+     "choices": [
+      "Mọi loài thú lớn trên hàng trăm hòn đảo đều nhỏ đi với cùng một tốc độ như nhau.",
+      "Một loài chuột đảo giữ nguyên cỡ dù được theo dõi ở đủ mọi điều kiện khác nhau.",
+      "Một loài cáo to lên trên đảo nhiều thú săn nhưng nhỏ đi trên đảo không có thú săn.",
+      "Một loài nai nhỏ đi trên đảo vắng thú săn, trừ nơi khí hậu lạnh ưu đãi thân lớn.",
+      "Các loài chim trên đất liền đổi kích thước nhiều hơn hẳn họ hàng của chúng ở đảo."
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Áp dụng.",
+      "ketluan": "Quy tắc là lực đẩy có thể bị yếu tố khác lấn át.",
+      "lohong": "Đáp án nhiễu coi quy tắc là định luật hoặc phủ nhận nó.",
+      "dapan": "(D): có xu hướng, và có ngoại lệ do khí hậu."
+     },
+     "passage": "p1"
+    },
+    {
+     "id": "V7",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Giả định",
+     "stem": "Trên một sàn bán hàng, những người bán tự chụp ảnh thật của sản phẩm bị trả hàng ít hơn những người dùng ảnh mẫu. Ban quản lý kết luận rằng nếu bắt buộc mọi người bán dùng ảnh thật, tỉ lệ trả hàng trên sàn sẽ giảm.\n\nLập luận trên dựa vào giả định nào sau đây?",
+     "choices": [
+      "Mọi trường hợp khách trả hàng đều bắt nguồn từ việc sản phẩm không giống ảnh đăng.",
+      "Người bán dùng ảnh mẫu sẽ sẵn lòng tự chụp ảnh thật ngay cả khi sàn không yêu cầu.",
+      "Ảnh thật do người bán tự chụp luôn đẹp và rõ nét hơn ảnh mẫu của nhà sản xuất.",
+      "Số đơn đặt hàng trên sàn sẽ không giảm sau khi quy định về ảnh thật được áp dụng.",
+      "Chênh lệch trên không chủ yếu do những người chụp ảnh thật vốn bán hàng tốt hơn."
+     ],
+     "answer": "E",
+     "explain": {
+      "dang": "Giả định.",
+      "ketluan": "Bắt buộc ảnh thật sẽ giảm trả hàng.",
+      "lohong": "Người tự chụp ảnh có thể vốn cẩn thận, hàng tốt hơn.",
+      "dapan": "(E). Nếu chênh lệch do chất lượng người bán thì ép đổi ảnh không có tác dụng. “Mọi trường hợp” quá mạnh."
+     }
+    },
+    {
+     "id": "V8",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Làm yếu",
+     "stem": "Một công ty xe buýt sơn sửa lại một số trạm chờ. Trong năm sau đó, lượng khách lên xe ở các trạm này tăng 12%, cao hơn các trạm còn lại. Công ty kết luận rằng trạm đẹp hơn đã thu hút thêm khách.\n\nĐiều nào sau đây làm yếu lập luận trên nhiều nhất?",
+     "choices": [
+      "Nhiều hành khách cho biết họ hầu như không để ý trạm chờ đã được sơn sửa lại.",
+      "Các trạm được chọn để sửa nằm ở những khu có lượng khách đã tăng nhanh từ trước.",
+      "Chi phí sơn sửa mỗi trạm cao hơn số tiền vé thu thêm được ở trạm ấy trong năm.",
+      "Ở các trạm không được sửa, lượng khách lên xe trong cùng năm cũng tăng đôi chút.",
+      "Một số trạm đã sửa bị vẽ bậy trở lại chỉ vài tháng sau khi công trình hoàn tất."
+     ],
+     "answer": "B",
+     "explain": {
+      "dang": "Làm yếu nhân quả.",
+      "ketluan": "Sửa trạm làm tăng khách.",
+      "lohong": "Nhóm được chọn có thể đã khác nhóm còn lại từ trước.",
+      "dapan": "(B): mức tăng cao hơn có sẵn trước khi sửa. Trạm khác tăng đôi chút đã được tính trong so sánh."
+     }
+    },
+    {
+     "id": "V9",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Suy luận",
+     "stem": "Ở một giải chạy, ai nhận huy chương cũng đã hoàn thành cự ly. Mọi người dự buổi tập chung đều được phát áo. Một số người nhận huy chương không được phát áo.\n\nNếu các phát biểu trên đúng, điều nào sau đây cũng phải đúng?",
+     "choices": [
+      "Có người hoàn thành cự ly mà đã không dự buổi tập chung.",
+      "Có người dự buổi tập chung nhưng không nhận huy chương.",
+      "Ai được phát áo cũng là người đã dự buổi tập chung ấy.",
+      "Không ai dự buổi tập chung mà lại bỏ dở giữa cự ly chạy.",
+      "Người hoàn thành cự ly mà có áo đều nhận được huy chương."
+     ],
+     "answer": "A",
+     "explain": {
+      "dang": "Suy luận bắt buộc.",
+      "ketluan": "Suy ra từ người nhận huy chương không có áo.",
+      "lohong": "Dễ đảo chiều mệnh đề điều kiện.",
+      "dapan": "(A): không có áo nên không dự tập; đã nhận huy chương nên đã hoàn thành."
+     }
+    },
+    {
+     "id": "V10",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Hoàn thành lập luận",
+     "stem": "Tại một hội chợ, các gian hàng cho khách nếm thử bán được nhiều hơn các gian khác. Tuy nhiên, việc cho nếm thử là tự nguyện, và những gian đăng ký thường là gian vốn đã đông khách. Vì vậy, muốn biết nếm thử có làm tăng doanh số hay không, ban tổ chức nên ______.\n\nPhần nào sau đây hoàn thành lập luận hợp lý nhất?",
+     "choices": [
+      "hỏi các gian đã cho nếm thử xem họ có tin rằng việc đó giúp mình bán thêm không",
+      "so tổng doanh số hội chợ năm nay với năm mà chưa gian nào cho khách nếm thử cả",
+      "bốc thăm chọn gian được nếm thử rồi so doanh số của họ với các gian còn lại",
+      "yêu cầu mọi gian hàng đều cho nếm thử rồi xem gian nào đạt doanh số cao nhất",
+      "đếm số khách dừng lại ở các gian có nếm thử so với số khách ở những gian khác"
+     ],
+     "answer": "C",
+     "explain": {
+      "dang": "Hoàn thành lập luận.",
+      "ketluan": "Cần tách tác động của nếm thử khỏi độ đông khách sẵn có.",
+      "lohong": "Tự chọn tham gia gây nhiễu.",
+      "dapan": "(C): phân nhóm ngẫu nhiên loại khác biệt có sẵn."
+     }
+    },
+    {
+     "id": "V11",
+     "type": "mc",
+     "kho": 3,
+     "chude": "CR · Đánh giá kế hoạch",
+     "stem": "Một công ty cấp nước muốn giảm lượng nước thất thoát. Công ty định thay toàn bộ đường ống ở quận có nhiều cuộc gọi báo vỡ ống nhất, vì cho rằng đó là nơi mất nhiều nước nhất.\n\nCâu trả lời cho câu hỏi nào sau đây giúp đánh giá kế hoạch này nhất?",
+     "choices": [
+      "Người dân quận đó có sẵn lòng chịu cảnh đào đường trong thời gian thay ống không?",
+      "Giá nước sinh hoạt ở quận đó có cao hơn giá ở những quận còn lại hay không?",
+      "Loại ống mới dự định lắp đặt có được sản xuất bởi một doanh nghiệp trong nước không?",
+      "Số cuộc gọi báo vỡ ống có phản ánh đúng lượng nước bị rò rỉ ở từng quận không?",
+      "Công ty đã từng thay đường ống cho quận nào khác trong vòng mười năm qua hay chưa?"
+     ],
+     "answer": "D",
+     "explain": {
+      "dang": "Đánh giá kế hoạch.",
+      "ketluan": "Thay ống ở quận nhiều cuộc gọi nhất sẽ giảm thất thoát nhiều.",
+      "lohong": "Đồng nhất số cuộc gọi với lượng nước mất.",
+      "dapan": "(D): rò ngầm không ai báo có thể lớn hơn ở quận khác."
+     }
+    }
+   ]
+  },
+  {
+   "key": "DI",
+   "ten": "Data Insights",
+   "ten_en": "Data Insights",
+   "phut": 23,
+   "ghichu": "10 câu, 23 phút. Câu nhiều ý chỉ được tính đúng khi đúng tất cả các ý.",
+   "data": {
+    "ln": {
+     "kind": "line",
+     "title": "Số vé bán mỗi tháng của hai rạp (nghìn vé)",
+     "x": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+     ],
+     "series": [
+      {
+       "name": "Rạp Sao",
+       "values": [
+        24,
+        30,
+        27,
+        36,
+        33,
+        45
+       ]
+      },
+      {
+       "name": "Rạp Trăng",
+       "values": [
+        40,
+        38,
+        36,
+        34,
+        32,
+        30
+       ]
+      }
+     ],
+     "ymin": 0,
+     "ymax": 50,
+     "ynum": 5
+    },
+    "sc": {
+     "kind": "scatter",
+     "title": "Tuổi và chi phí bảo trì năm của 12 máy",
+     "points": [
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       7,
+       14
+      ],
+      [
+       8,
+       13
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "xmin": 0,
+     "xmax": 10,
+     "xnum": 5,
+     "ymin": 0,
+     "ymax": 16,
+     "ynum": 4,
+     "xlabel": "Tuổi máy (năm)",
+     "ylabel": "Chi phí bảo trì (triệu đồng)"
+    },
+    "ta": {
+     "kind": "table",
+     "sort": true,
+     "title": "Mười phòng khám trong một tháng",
+     "head": [
+      "Phòng khám",
+      "Khu",
+      "Số bác sĩ",
+      "Lượt đặt lịch",
+      "Lượt bỏ hẹn",
+      "Chờ trung bình (phút)"
+     ],
+     "rows": [
+      [
+       "P01",
+       "Đông",
+       "3",
+       "600",
+       "48",
+       "18"
+      ],
+      [
+       "P02",
+       "Đông",
+       "4",
+       "900",
+       "54",
+       "22"
+      ],
+      [
+       "P03",
+       "Đông",
+       "2",
+       "500",
+       "60",
+       "12"
+      ],
+      [
+       "P04",
+       "Đông",
+       "5",
+       "1.000",
+       "70",
+       "25"
+      ],
+      [
+       "P05",
+       "Tây",
+       "2",
+       "400",
+       "20",
+       "15"
+      ],
+      [
+       "P06",
+       "Tây",
+       "3",
+       "750",
+       "90",
+       "14"
+      ],
+      [
+       "P07",
+       "Tây",
+       "4",
+       "800",
+       "56",
+       "20"
+      ],
+      [
+       "P08",
+       "Nam",
+       "1",
+       "300",
+       "33",
+       "10"
+      ],
+      [
+       "P09",
+       "Nam",
+       "3",
+       "660",
+       "33",
+       "24"
+      ],
+      [
+       "P10",
+       "Nam",
+       "5",
+       "1.250",
+       "100",
+       "28"
+      ]
+     ],
+     "note": "Tỉ lệ bỏ hẹn bằng lượt bỏ hẹn chia cho lượt đặt lịch."
+    },
+    "ms": {
+     "kind": "tabs",
+     "tabs": [
+      {
+       "name": "Thư của chị Vân",
+       "paras": [
+        "Khóa tập huấn kéo dài 2 ngày liên tiếp, có 48 người kể cả giảng viên. Ta chỉ thuê một địa điểm cho cả hai ngày.",
+        "Phòng phải đủ chỗ cho tất cả, ngày nào cũng cần máy chiếu và một suất trà nước cho mỗi người."
+       ]
+      },
+      {
+       "name": "Bảng giá",
+       "head": [
+        "Địa điểm",
+        "Sức chứa (người)",
+        "Phòng mỗi ngày (nghìn)",
+        "Máy chiếu mỗi ngày (nghìn)",
+        "Trà nước mỗi người mỗi ngày (nghìn)"
+       ],
+       "rows": [
+        [
+         "Hoa Sen",
+         "60",
+         "4.000",
+         "500",
+         "50"
+        ],
+        [
+         "Tre Xanh",
+         "50",
+         "5.200",
+         "Có sẵn",
+         "40"
+        ],
+        [
+         "Bến Sông",
+         "80",
+         "3.500",
+         "800",
+         "70"
+        ],
+        [
+         "Mây Trắng",
+         "45",
+         "3.000",
+         "Có sẵn",
+         "45"
+        ]
+       ],
+       "note": "Giá trên chưa tính ưu đãi."
+      },
+      {
+       "name": "Ghi chú ưu đãi",
+       "paras": [
+        "Hoa Sen giảm 10% tiền phòng khi khách đặt từ 2 ngày liên tiếp; máy chiếu và trà nước không giảm.",
+        "Các địa điểm khác không có ưu đãi."
+       ]
+      }
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "DI1",
+     "type": "ds",
+     "kho": 2,
+     "chude": "DS · Số chai mỗi loại",
+     "stem": "Một quầy đã bán tổng cộng 60 chai nước, gồm chai nhỏ và chai lớn. Quầy đã bán bao nhiêu chai lớn?",
+     "s1": "Số chai nhỏ bán được gấp đôi số chai lớn.",
+     "s2": "Chai nhỏ giá 8 nghìn đồng, chai lớn giá 14 nghìn đồng, và tổng tiền thu được là 600 nghìn đồng.",
+     "answer": "D",
+     "explain": "(1): 3L = 60, L = 20. (2): 8(60 − L) + 14L = 600, L = 20. Mỗi dữ kiện đều đủ. Chọn D."
+    },
+    {
+     "id": "DI2",
+     "type": "blanks",
+     "kho": 2,
+     "data": "ln",
+     "chude": "Đọc biểu đồ · Đường",
+     "stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Tháng đầu tiên Rạp Sao bán được nhiều vé hơn Rạp Trăng là ___.",
+       "options": [
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+       ],
+       "answer": "T4"
+      },
+      {
+       "label": "Trong tổng số vé của cả hai rạp qua sáu tháng, Rạp Sao chiếm khoảng ___.",
+       "options": [
+        "44%",
+        "48%",
+        "52%",
+        "93%"
+       ],
+       "answer": "48%"
+      }
+     ],
+     "explain": "T4 là tháng đầu tiên 36 > 34. Rạp Sao bán 195, Rạp Trăng 210; 195/405 ≈ 48%."
+    },
+    {
+     "id": "DI3",
+     "type": "twopart",
+     "kho": 2,
+     "chude": "Two-part · Chạy quanh hồ",
+     "stem": "Hai người chạy đều quanh một đường vòng quanh hồ dài 1.200 m, xuất phát cùng lúc từ một điểm. Nếu chạy cùng chiều, người nhanh đuổi kịp người chậm lần đầu sau 12 phút. Nếu chạy ngược chiều, họ gặp nhau lần đầu sau 3 phút.\n\nChọn tốc độ của mỗi người, tính bằng mét mỗi phút.",
+     "cols": [
+      "Người nhanh",
+      "Người chậm"
+     ],
+     "options": [
+      "100",
+      "150",
+      "200",
+      "250",
+      "300",
+      "400"
+     ],
+     "answer": [
+      "250",
+      "150"
+     ],
+     "explain": "Hiệu tốc độ 1200/12 = 100, tổng 1200/3 = 400. Vậy 250 và 150."
+    },
+    {
+     "id": "DI4",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Số dư khi chia cho 15",
+     "stem": "n là số nguyên dương. Số dư khi chia n cho 15 là bao nhiêu?",
+     "s1": "n chia cho 5 dư 2.",
+     "s2": "n + 1 chia hết cho 3.",
+     "answer": "C",
+     "explain": "(1): dư 2, 7 hoặc 12. (2): n chia 3 dư 2, số dư 2, 5, 8, 11, 14. Gộp: dư 2. Chọn C."
+    },
+    {
+     "id": "DI5",
+     "type": "tf",
+     "kho": 3,
+     "data": "ta",
+     "chude": "Phân tích bảng",
+     "stem": "Với mỗi nhận định, chọn **Đúng** hoặc **Sai** theo bảng.",
+     "statements": [
+      "Phòng khám có nhiều lượt đặt lịch trên mỗi bác sĩ nhất có tỉ lệ bỏ hẹn dưới 10%.",
+      "Tỉ lệ bỏ hẹn tính gộp của khu Tây cao hơn tỉ lệ bỏ hẹn tính gộp của khu Đông.",
+      "Trung vị thời gian chờ trung bình của mười phòng khám là 19 phút."
+     ],
+     "answer": [
+      "S",
+      "D",
+      "D"
+     ],
+     "explain": "(a) P08 có 300 lượt mỗi bác sĩ, bỏ hẹn 11%. (b) Tây 166/1950 ≈ 8,5%, Đông 232/3000 ≈ 7,7%. (c) Hai giá trị giữa là 18 và 20."
+    },
+    {
+     "id": "DI6",
+     "type": "mc",
+     "kho": 3,
+     "data": "ms",
+     "chude": "Multi-source · Chi phí tổ chức tập huấn",
+     "stem": "Nếu chọn địa điểm đáp ứng mọi yêu cầu với chi phí thấp nhất, tổng chi phí cho khóa tập huấn là bao nhiêu?",
+     "choices": [
+      "10,32 triệu đồng",
+      "13,00 triệu đồng",
+      "13,80 triệu đồng",
+      "14,24 triệu đồng",
+      "15,32 triệu đồng"
+     ],
+     "answer": "B",
+     "explain": "Mây Trắng không đủ chỗ. Hoa Sen: 2 × (3,6 + 0,5 + 2,4) = 13,00. Tre Xanh 14,24; Bến Sông 15,32."
+    },
+    {
+     "id": "DI7",
+     "type": "tf",
+     "kho": 3,
+     "data": "ms",
+     "chude": "Multi-source · Thay đổi điều kiện",
+     "stem": "Các nguồn có cho thấy mỗi nhận định sau là đúng không? Chọn **Có** hoặc **Không**.",
+     "labels": [
+      "Có",
+      "Không"
+     ],
+     "statements": [
+      "Nếu chỉ còn 45 người, Mây Trắng là địa điểm đạt yêu cầu có chi phí thấp nhất.",
+      "Nếu số người tăng lên 50, Tre Xanh có chi phí thấp hơn Hoa Sen.",
+      "Nếu khóa chỉ còn một ngày với 48 người, Hoa Sen vẫn rẻ hơn Tre Xanh."
+     ],
+     "answer": [
+      "D",
+      "S",
+      "D"
+     ],
+     "explain": "(a) Mây Trắng 10,05 triệu, thấp nhất. (b) Hoa Sen 13,2, Tre Xanh 14,4. (c) Một ngày không được giảm: Hoa Sen 6,9 so với Tre Xanh 7,12."
+    },
+    {
+     "id": "DI8",
+     "type": "blanks",
+     "kho": 3,
+     "data": "sc",
+     "chude": "Đọc biểu đồ · Phân tán",
+     "stem": "Dựa vào biểu đồ, chọn đáp án cho từng chỗ trống.",
+     "blanks": [
+      {
+       "label": "Trong các máy trên 4 tuổi, tỉ lệ máy có chi phí bảo trì trên 10 triệu đồng là ___.",
+       "options": [
+        "1/3",
+        "1/2",
+        "2/3",
+        "5/6"
+       ],
+       "answer": "2/3"
+      },
+      {
+       "label": "So với mức “1,5 × số tuổi + 2” (triệu đồng), có ___ máy tốn chi phí cao hơn hẳn mức này.",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "answer": "3"
+      }
+     ],
+     "explain": "Máy trên 4 tuổi: 6 máy, chi phí 8, 11, 10, 14, 13, 15; bốn máy trên 10. Vượt đường: (2;6), (4;9), (7;14). Máy (6;11) nằm đúng trên đường."
+    },
+    {
+     "id": "DI9",
+     "type": "twopart",
+     "kho": 3,
+     "chude": "Two-part · Giả định và làm yếu",
+     "stem": "Ở một hợp tác xã, những ruộng đã bón loại phân hữu cơ mới cho năng suất cao hơn hẳn các ruộng khác. Chủ nhiệm kết luận rằng nếu các ruộng còn lại cũng bón loại phân này, năng suất của chúng sẽ tăng.\n\nChọn một giả định mà lập luận cần đến và một phát hiện làm yếu lập luận nhiều nhất.",
+     "cols": [
+      "Giả định",
+      "Làm yếu"
+     ],
+     "options": [
+      "Những ruộng đã bón phân mới vốn không màu mỡ hơn đáng kể so với những ruộng còn lại.",
+      "Các hộ đã bón phân mới phần lớn cũng là những hộ đầu tư tưới tiêu tốt hơn hẳn hộ khác.",
+      "Mọi ruộng trong hợp tác xã đều đang trồng đúng một giống lúa được mua từ cùng một nơi.",
+      "Giá của loại phân hữu cơ mới không cao hơn đáng kể so với loại phân xã viên đang bón.",
+      "Một số xã viên lo ngại rằng loại phân mới có mùi khó chịu hơn loại phân họ vẫn đang bón.",
+      "Năng suất lúa của cả vùng trong năm nay cao hơn đôi chút so với mức của năm liền trước."
+     ],
+     "answer": [
+      "Những ruộng đã bón phân mới vốn không màu mỡ hơn đáng kể so với những ruộng còn lại.",
+      "Các hộ đã bón phân mới phần lớn cũng là những hộ đầu tư tưới tiêu tốt hơn hẳn hộ khác."
+     ],
+     "explain": "Lập luận cần hai nhóm ruộng không khác nhau sẵn về độ màu mỡ. Tưới tiêu tốt hơn là nguyên nhân khác. “Đúng một giống” quá mạnh; giá và mùi lạc đề."
+    },
+    {
+     "id": "DI10",
+     "type": "ds",
+     "kho": 3,
+     "chude": "DS · Tích ba số nguyên",
+     "stem": "Ba số nguyên dương đôi một khác nhau có tổng bằng 12. Tích của ba số là bao nhiêu?",
+     "s1": "Số lớn nhất trong ba số bằng 6.",
+     "s2": "Số nhỏ nhất trong ba số nhỏ hơn 3.",
+     "answer": "E",
+     "explain": "(1): {1,5,6} hoặc {2,4,6}. (2) một mình có nhiều bộ. Gộp: cả hai bộ đều thỏa, tích 30 hoặc 48. Chọn E."
+    }
+   ]
+  }
+ ]
+}
